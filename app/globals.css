@@ -11,7 +11,7 @@
   --acc:light-dark(#8a5d33,#d8bb7c);
   --serif:var(--f-cormorant),var(--f-amiri),Georgia,serif;
   --sans:var(--f-inter),var(--f-plex-ar),system-ui,sans-serif;
-  --c-family:#b7794a;--c-business:#2f5d8a;--c-owner:#a8893f;--c-indiv:#6d5b8f;
+  --c-family:#b7794a;--c-business:#2f5d8a;--c-owner:#a8893f;--c-gov:#6d5b8f;--c-indiv:#c6a664;
 }
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 :lang(ar){--serif:var(--f-amiri),var(--f-cormorant),serif;--sans:var(--f-plex-ar),var(--f-inter),system-ui,sans-serif}
@@ -85,6 +85,7 @@ nav.main a[aria-current=page]{box-shadow:inset 0 -2px 0 var(--gold)}
 .eco .c:hover circle,.eco .c.on circle{fill-opacity:.55}
 .eco .c text{font-family:var(--serif);font-weight:600}
 .eco.dim .c:not(.on){opacity:.45}
+.eco .ctr{cursor:pointer}.eco.dim .ctr:not(.on){opacity:.75}.eco .ctr.on circle{stroke-width:5}.eco .ctr:focus-visible circle{stroke:#fff}
 @media (prefers-reduced-motion:no-preference){
   .eco .orbit{animation:spin 90s linear infinite;transform-origin:250px 250px}
   .eco .pulse{animation:pulse 5s ease-in-out infinite;transform-origin:250px 250px}

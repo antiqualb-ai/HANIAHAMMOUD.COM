@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 import { DIMC } from './Eco';
 import { answeredLabel, t, type Dict, type Lang } from '@/lib/i18n';
 
-const SAMPLE: Record<string, number> = { family0: 1, family1: 0, family2: 1, family3: 0, business0: 2, business1: 0, business2: 1, business3: 1, owner0: 1, owner1: 0, owner2: 1, owner3: 0, indiv0: 1, indiv1: 1, indiv2: 1, indiv3: 0 };
+const SAMPLE: Record<string, number> = { family0: 1, family1: 0, family2: 1, family3: 0, business0: 2, business1: 0, business2: 1, business3: 1, owner0: 1, owner1: 0, owner2: 1, owner3: 0, gov0: 1, gov1: 0, gov2: 1, gov3: 0, indiv0: 1, indiv1: 1, indiv2: 1, indiv3: 0 };
 
 /** Governance self-assessment. Answers stay in this browser only (localStorage), never sent anywhere. */
 export default function Diagnostic({ lang }: { lang: Lang }) {

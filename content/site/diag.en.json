@@ -1,6 +1,6 @@
 {
   "title": "Family business governance self-assessment",
-  "lead": "Sixteen questions across the four circles. Answer for your family enterprise as it is today, not as you would like it to be.",
+  "lead": "Twenty questions across the four circles and the individual at the center. Answer for your family enterprise as it is today, not as you would like it to be.",
   "disc": "This tool is educational. Its results are general insights, not a legal opinion, a professional diagnosis or advice on your situation. Your answers stay in your browser and are not sent anywhere.",
   "scale": [
     "Not in place",
@@ -44,6 +44,18 @@
       "lo": "Ownership may change in ways no one has chosen, through succession rules or personal events. Mapping the current and future shareholding is an essential first step, with qualified legal advice in the relevant jurisdiction.",
       "mid": "Some ownership rules exist. Checking that the shareholders’ agreement, the articles and the family protocol say the same thing is often revealing.",
       "hi": "Ownership arrangements appear coherent. Review them whenever laws, family composition or the corporate structure change."
+    },
+    {
+      "k": "gov",
+      "qs": [
+        "Important decisions follow agreed rules and are not left to one person alone.",
+        "The family protocol, the shareholders’ agreement and the company’s documents say the same thing.",
+        "There is an agreed way to resolve disagreements, such as a family council or a mediation clause.",
+        "Ethical standards and accountability for family members, owners and managers are written down and applied."
+      ],
+      "lo": "Decisions may depend on informal habits or on one person. Agreeing on who decides what, and how, is usually the first step.",
+      "mid": "Governance bodies and rules exist but are not yet fully connected. Aligning the family, ownership and company documents makes them work together.",
+      "hi": "Governance appears well connected across the circles. Keep it alive through regular review and education."
     },
     {
       "k": "indiv",

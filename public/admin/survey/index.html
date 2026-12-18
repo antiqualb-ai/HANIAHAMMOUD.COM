@@ -11,14 +11,14 @@ h2{font-family:Georgia,serif;margin:0 0 4px} .mut{color:#666} .q{margin:14px 0 6
 .bar{display:grid;grid-template-columns:220px 1fr 60px;gap:10px;align-items:center;font-size:14px;margin:4px 0}
 .bar i{display:block;height:14px;border-radius:7px;background:#c6a664;min-width:2px}
 table{width:100%;border-collapse:collapse;font-size:14px} td,th{border-bottom:1px solid #e6dfcf;padding:8px;text-align:left;vertical-align:top}
-.fam{border-top:5px solid #b7794a}.bus{border-top:5px solid #2f5d8a}.own{border-top:5px solid #a8893f}.ind{border-top:5px solid #6d5b8f}
+.fam{border-top:5px solid #b7794a}.bus{border-top:5px solid #2f5d8a}.own{border-top:5px solid #a8893f}.gov{border-top:5px solid #6d5b8f}.ind{border-top:5px solid #0f1b33}
 @media(max-width:640px){.bar{grid-template-columns:1fr 50px}.bar span:first-child{grid-column:1/-1}}
 </style></head>
 <body><header><b>Circle survey · results</b><div id="act"></div></header>
 <main id="m"><div class="card"><p>Sign in with the GitHub account that manages the website to see the survey answers.</p><button id="si">Sign In with GitHub</button></div></main>
 <script>
 (function(){
-var NAMES={family:'Family',business:'Business',owner:'Ownership',indiv:'Individuals'},CLS={family:'fam',business:'bus',owner:'own',indiv:'ind'};
+var NAMES={family:'Family',business:'Business',owner:'Ownership',gov:'Governance',indiv:'Individuals (center)'},CLS={family:'fam',business:'bus',owner:'own',gov:'gov',indiv:'ind'};
 var m=document.getElementById('m'),act=document.getElementById('act');
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function signIn(){var w=window.open('/api/cms/auth?provider=github','auth','width=600,height=800');if(!w)return alert('Please allow pop-ups for this site.');

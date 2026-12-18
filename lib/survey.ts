@@ -1,6 +1,6 @@
 import en from '@/content/site/survey.en.json';
 
-export const CIRCLES = ['family', 'business', 'owner', 'indiv'] as const;
+export const CIRCLES = ['family', 'business', 'owner', 'gov', 'indiv'] as const;
 export type Circle = (typeof CIRCLES)[number];
 type Q = { id: string; q: string; options?: string[]; scale?: boolean };
 

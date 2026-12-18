@@ -2088,6 +2088,63 @@
          ]
         },
         {
+         "name": "gov",
+         "label": "Gov",
+         "required": false,
+         "i18n": true,
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "name",
+           "label": "Name",
+           "required": false,
+           "i18n": true,
+           "widget": "string"
+          },
+          {
+           "name": "q",
+           "label": "Question",
+           "required": false,
+           "i18n": true,
+           "widget": "text"
+          },
+          {
+           "name": "d",
+           "label": "Description",
+           "required": false,
+           "i18n": true,
+           "widget": "text"
+          },
+          {
+           "name": "issues",
+           "label": "Issues",
+           "required": false,
+           "i18n": true,
+           "widget": "list",
+           "field": {
+            "name": "item",
+            "label": "Item",
+            "widget": "text",
+            "i18n": true
+           }
+          },
+          {
+           "name": "tools",
+           "label": "Tools",
+           "required": false,
+           "i18n": true,
+           "widget": "list",
+           "field": {
+            "name": "item",
+            "label": "Item",
+            "widget": "text",
+            "i18n": true
+           }
+          }
+         ]
+        },
+        {
          "name": "indiv",
          "label": "Indiv",
          "required": false,
@@ -2584,6 +2641,44 @@
         {
          "name": "owner",
          "label": "Owner",
+         "required": false,
+         "i18n": true,
+         "widget": "list",
+         "collapsed": true,
+         "summary": "{{fields.q}}",
+         "fields": [
+          {
+           "name": "id",
+           "label": "Identifier (do not change)",
+           "required": false,
+           "i18n": true,
+           "widget": "string"
+          },
+          {
+           "name": "q",
+           "label": "Question",
+           "required": false,
+           "i18n": true,
+           "widget": "string"
+          },
+          {
+           "name": "options",
+           "label": "Options",
+           "required": false,
+           "i18n": true,
+           "widget": "list",
+           "field": {
+            "name": "item",
+            "label": "Item",
+            "widget": "string",
+            "i18n": true
+           }
+          }
+         ]
+        },
+        {
+         "name": "gov",
+         "label": "Gov",
          "required": false,
          "i18n": true,
          "widget": "list",

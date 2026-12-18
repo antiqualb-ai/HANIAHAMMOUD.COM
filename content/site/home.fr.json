@@ -12,7 +12,7 @@
   ],
   "cta1": "Explorer les quatre cercles",
   "cta2": "Engager la conversation",
-  "ecoCaption": "Famille, Entreprise, Propriété, Individus : quatre cercles reliés par la gouvernance. Sélectionnez un cercle.",
+  "ecoCaption": "Famille, Entreprise, Propriété, Gouvernance : quatre cercles autour de l’individu, au centre. Sélectionnez un cercle.",
   "whoH": "Clarifier la complexité. Renforcer la gouvernance. Faire vivre les héritages.",
   "whoP": [
     "La plupart des conseillers ne voient qu’un cercle. L’avocat d’affaires voit la société, le gestionnaire de patrimoine voit les actifs, le thérapeute familial voit les relations. Les familles en affaires vivent dans tous ces cercles à la fois, et leurs difficultés les plus sérieuses naissent souvent là où ils se chevauchent : une succession qui modifie en silence le contrôle du conseil, un membre de la famille employé sans définition de poste, une promesse verbale du fondateur qu’aucun document ne consigne.",
@@ -25,7 +25,7 @@
     },
     {
       "t": "Ce qu’elle apporte",
-      "d": "Structuration juridique, conception de la gouvernance, médiation et formation, réunies dans une lecture intégrée de la famille, de l’entreprise, de la propriété et de l’individu."
+      "d": "Structuration juridique, conception de la gouvernance, médiation et formation, réunies dans une lecture intégrée de la famille, de l’entreprise, de la propriété et de la gouvernance, avec l’individu au centre."
     },
     {
       "t": "Pourquoi la consulter",
@@ -76,7 +76,7 @@
     {
       "to": "diagnostic",
       "t": "Auto-évaluation de la gouvernance",
-      "d": "Seize questions, dix minutes. Un aperçu pédagogique de la maturité de gouvernance dans les quatre cercles."
+      "d": "Vingt questions, douze minutes. Un aperçu pédagogique de la maturité de gouvernance dans les quatre cercles et pour l’individu au centre."
     }
   ],
   "featH": "Analyses à la une",

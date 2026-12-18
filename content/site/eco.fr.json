@@ -1,8 +1,8 @@
 {
   "title": "L’écosystème de l’entreprise familiale",
-  "lead": "L’entreprise familiale ne se comprend ni par le seul droit des sociétés, ni par le seul management. Le modèle à quatre cercles de la Dre Hammoud la traite comme un écosystème dont les dimensions juridiques, économiques, relationnelles, institutionnelles et individuelles sont interdépendantes.",
-  "centre": "Gouvernance",
-  "pick": "Sélectionnez un cercle pour voir sa question centrale, ses enjeux typiques et les instruments qui y répondent.",
+  "lead": "L’entreprise familiale ne se comprend ni par le seul droit des sociétés, ni par le seul management. Le modèle de la Dre Hammoud la traite comme un écosystème de quatre cercles (Famille, Entreprise, Propriété et Gouvernance), avec l’individu au centre, dont les dimensions juridiques, économiques, relationnelles, institutionnelles et individuelles sont interdépendantes.",
+  "centre": "Individus",
+  "pick": "Sélectionnez un cercle, ou l’individu au centre, pour voir sa question centrale, ses enjeux typiques et les instruments qui y répondent.",
   "issuesH": "Enjeux typiques",
   "toolsH": "Instruments juridiques et de gouvernance",
   "qH": "La question centrale",
@@ -61,10 +61,29 @@
         "Holdings ou structures fiduciaires lorsque la loi le permet"
       ]
     },
+    "gov": {
+      "name": "Gouvernance",
+      "q": "Comment les décisions sont-elles prises, les règles convenues et la responsabilité assurée ?",
+      "d": "Le cercle de la gouvernance relie les trois autres. Il couvre les instances, les règles et les processus par lesquels la famille, l’entreprise et les propriétaires décident, règlent leurs désaccords et se rendent mutuellement des comptes. La gouvernance n’est pas seulement une structure : c’est une culture qui doit être vécue.",
+      "issues": [
+        "Décisions laissées à une seule personne ou à l’habitude",
+        "Aucune instance où famille, conseil et propriétaires s’accordent",
+        "Règles non écrites et documents incohérents",
+        "Désaccords sans voie de résolution convenue",
+        "Éthique et responsabilité laissées implicites"
+      ],
+      "tools": [
+        "Constitution ou protocole familial",
+        "Conseil de famille et assemblée familiale",
+        "Règles du conseil et des associés alignées sur les accords familiaux",
+        "Clauses de règlement des différends et de médiation",
+        "Code de conduite et politique éthique"
+      ]
+    },
     "indiv": {
       "name": "Individus",
       "q": "Comment protéger les droits, les choix et les aspirations de chacun ?",
-      "d": "Les individus ne sont pas seulement membres d’une famille ou détenteurs de parts. Chacun a des droits, une carrière, un conjoint et une vie propre. Une gouvernance qui les ignore finit par perdre leur adhésion.",
+      "d": "Au centre du modèle se trouvent les individus. Ils ne sont pas seulement membres d’une famille ou détenteurs de parts : chacun a des droits, une carrière, un conjoint et une vie propre. Une gouvernance qui les ignore finit par perdre leur adhésion.",
       "issues": [
         "Autonomie personnelle et liberté de partir",
         "Droits et reconnaissance des femmes",

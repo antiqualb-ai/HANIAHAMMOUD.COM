@@ -5,7 +5,7 @@ import Survey from './Survey';
 import settings from '@/content/settings.json';
 import { t, type Lang } from '@/lib/i18n';
 
-const KEYS = ['family', 'business', 'owner', 'indiv'];
+const KEYS = ['family', 'business', 'owner', 'gov', 'indiv'];
 /** Interactive four-circle model: pick a circle or a tab to read that dimension. */
 export default function Explorer({ lang }: { lang: Lang }) {
   const e = t(lang, 'eco');

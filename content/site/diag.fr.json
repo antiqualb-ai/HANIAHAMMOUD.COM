@@ -1,6 +1,6 @@
 {
   "title": "Auto-évaluation de la gouvernance de l’entreprise familiale",
-  "lead": "Seize questions réparties sur les quatre cercles. Répondez pour votre entreprise familiale telle qu’elle est aujourd’hui, et non telle que vous la souhaiteriez.",
+  "lead": "Vingt questions réparties sur les quatre cercles et l’individu au centre. Répondez pour votre entreprise familiale telle qu’elle est aujourd’hui, et non telle que vous la souhaiteriez.",
   "disc": "Cet outil est pédagogique. Ses résultats sont des repères généraux et non un avis juridique, un diagnostic professionnel ou un conseil sur votre situation. Vos réponses restent dans votre navigateur et ne sont transmises nulle part.",
   "scale": [
     "Inexistant",
@@ -44,6 +44,18 @@
       "lo": "La propriété peut évoluer d’une manière que personne n’a choisie, par l’effet des règles successorales ou d’événements personnels. Cartographier l’actionnariat actuel et futur est une première étape essentielle, avec l’avis d’un juriste qualifié dans la juridiction concernée.",
       "mid": "Certaines règles de propriété existent. Vérifier que le pacte, les statuts et le protocole familial disent la même chose est souvent révélateur.",
       "hi": "Les arrangements de propriété paraissent cohérents. Revoyez-les à chaque évolution de la loi, de la composition familiale ou de la structure sociale."
+    },
+    {
+      "k": "gov",
+      "qs": [
+        "Les décisions importantes suivent des règles convenues et ne reposent pas sur une seule personne.",
+        "Le protocole familial, le pacte d’associés et les statuts de la société disent la même chose.",
+        "Il existe une voie convenue pour régler les désaccords, comme un conseil de famille ou une clause de médiation.",
+        "Les règles d’éthique et de responsabilité des membres de la famille, des associés et des dirigeants sont écrites et appliquées."
+      ],
+      "lo": "Les décisions peuvent dépendre d’habitudes informelles ou d’une seule personne. Convenir de qui décide quoi, et comment, est généralement la première étape.",
+      "mid": "Des instances et des règles existent mais ne sont pas encore pleinement reliées. Aligner les documents de la famille, des associés et de la société les fait fonctionner ensemble.",
+      "hi": "La gouvernance semble bien reliée entre les cercles. Entretenez-la par une révision et une formation régulières."
     },
     {
       "k": "indiv",

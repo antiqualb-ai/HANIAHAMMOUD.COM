@@ -1,8 +1,8 @@
 {
   "title": "The family enterprise ecosystem",
-  "lead": "Family enterprises cannot be understood through corporate law or management alone. Dr. Hammoud’s four-circle framework treats them as one ecosystem in which legal, economic, relational, institutional and individual dimensions depend on each other.",
-  "centre": "Governance",
-  "pick": "Select a circle to see its questions, its typical issues and the instruments that address them.",
+  "lead": "Family enterprises cannot be understood through corporate law or management alone. Dr. Hammoud’s framework treats them as one ecosystem of four circles (Family, Business, Ownership and Governance) with the individual at the center, in which legal, economic, relational, institutional and individual dimensions depend on each other.",
+  "centre": "Individuals",
+  "pick": "Select a circle, or the individual at the center, to see its questions, its typical issues and the instruments that address them.",
   "issuesH": "Typical issues",
   "toolsH": "Governance and legal instruments",
   "qH": "The core question",
@@ -61,10 +61,29 @@
         "Holding or trust-like structures where lawful"
       ]
     },
+    "gov": {
+      "name": "Governance",
+      "q": "How are decisions made, rules agreed and accountability ensured?",
+      "d": "The governance circle connects the other three. It covers the bodies, rules and processes through which the family, the business and the owners make decisions, resolve disagreements and hold one another to account. Governance is not only a structure: it is a culture that must be lived.",
+      "issues": [
+        "Decisions left to one person or to informal habit",
+        "No forum where family, board and owners can align",
+        "Unwritten rules and inconsistent documents",
+        "Disagreements without an agreed path to resolution",
+        "Ethics and accountability left implicit"
+      ],
+      "tools": [
+        "Family constitution or protocol",
+        "Family council and family assembly",
+        "Board and shareholder rules aligned with family agreements",
+        "Dispute resolution and mediation clauses",
+        "Code of conduct and ethics policy"
+      ]
+    },
     "indiv": {
       "name": "Individuals",
       "q": "How are each person’s rights, choices and aspirations protected?",
-      "d": "Individuals are not only members of a family or owners of shares. Each has rights, a career, a spouse and a life of their own. Governance that ignores them eventually loses their consent.",
+      "d": "At the center of the model are individuals. They are not only members of a family or owners of shares: each has rights, a career, a spouse and a life of their own. Governance that ignores them eventually loses their consent.",
       "issues": [
         "Personal agency and freedom to leave",
         "Women’s rights and recognition",
