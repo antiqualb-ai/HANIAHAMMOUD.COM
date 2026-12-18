@@ -167,8 +167,9 @@ export default async function Page({ params }: PageProps<'/[lang]/[slug]'>) {
     case 'cv': {
       const p = t(lang, 'pages.cv'), sec = t(lang, 'ui.cvSec'), rl = t(lang, 'ui.roles');
       const lib = [...(data.library as Dict[])].sort((a, b) => b.y - a.y).map((i) => ({ d: String(i.y), t: i.t, o: i.v }));
-      const talks = (cv.speak as Dict[]).filter((s) => s.k === 'talk').map((s) => ({ d: fmtYM(lang, s.d), t: s.t, o: (rl[s.r] || '') + ' · ' + s.o }));
-      const media = (cv.speak as Dict[]).filter((s) => s.k === 'media').map((s) => ({ d: fmtYM(lang, s.d), t: s.t, o: s.o }));
+      const byDate = [...(cv.speak as Dict[])].sort((a, b) => String(b.d).localeCompare(String(a.d)));
+      const talks = byDate.filter((s) => s.k === 'talk').map((s) => ({ d: fmtYM(lang, s.d), t: s.t, o: (rl[s.r] || '') + ' · ' + s.o }));
+      const media = byDate.filter((s) => s.k === 'media').map((s) => ({ d: fmtYM(lang, s.d), t: s.t, o: s.o }));
       const parts: [string, React.ReactNode][] = [
         ['academic', <CvList key="a" lang={lang} arr={cv.academic as E[]} />], ['legal', <CvList key="l" lang={lang} arr={cv.legal as E[]} />],
         ['service', <CvList key="s" lang={lang} arr={cv.service as E[]} />], ['training', <CvList key="t" lang={lang} arr={cv.training as E[]} />],

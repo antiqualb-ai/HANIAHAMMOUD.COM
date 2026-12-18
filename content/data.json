@@ -15,40 +15,78 @@
   ],
   "library": [
     {
-      "y": 2017,
-      "type": "doctoral",
+      "y": 2025,
+      "type": "case",
       "th": [
-        "fbl",
+        "succ",
         "gov"
       ],
       "lang": "",
       "t": {
-        "en": "Clearing Away the Legal Mist of the Family Business",
-        "fr": "Clearing Away the Legal Mist of the Family Business (dissipation du flou juridique entourant l’entreprise familiale)",
-        "ar": "إزالة الضباب القانوني عن المؤسسة العائلية"
+        "en": "Family Business Evolution and Ecosystem: Case Studies",
+        "fr": "Évolution et écosystème de l’entreprise familiale : études de cas",
+        "ar": "تطوّر المؤسسة العائلية ومنظومتها: دراسات حالة"
       },
       "v": {
-        "en": "Doctoral dissertation (LL.D.), Université de Montréal, awarded with honor and distinction. A transnational comparative study of civil law and common law systems.",
-        "fr": "Thèse de doctorat (LL.D.), Université de Montréal, mention honneur et distinction. Étude comparative transnationale entre systèmes de droit civil et de common law.",
-        "ar": "أطروحة دكتوراه في القانون (LL.D.)، جامعة مونتريال، بدرجة الشرف والتميّز. دراسة مقارنة عابرة للحدود بين نظامَي القانون المدني والقانون العام (Common Law)."
+        "en": "Catalyst of Growth program, Suliman S. Olayan School of Business, AUB. Case studies built from interviews with founders, successors and governance officers.",
+        "fr": "Programme Catalyst of Growth, Suliman S. Olayan School of Business, AUB. Cas fondés sur des entretiens avec fondateurs, successeurs et responsables de gouvernance.",
+        "ar": "برنامج Catalyst of Growth، كلية سليمان العليان لإدارة الأعمال، الجامعة الأميركية في بيروت. دراسات مبنية على مقابلات مع مؤسسين وخلفاء ومسؤولي حوكمة."
       }
     },
     {
-      "y": 2007,
-      "type": "thesis",
+      "y": 2025,
+      "type": "talk",
       "th": [
-        "fbl"
+        "agri",
+        "esg"
       ],
       "lang": "",
       "t": {
-        "en": "The Earlier Limitation of the Banking Credit Legal Risk: Counterparty Risk",
-        "fr": "La limitation anticipée du risque juridique du crédit bancaire : le risque de contrepartie",
-        "ar": "الحدّ المبكر من المخاطر القانونية للائتمان المصرفي: مخاطر الطرف المقابل"
+        "en": "Shaping Lebanon’s Agricultural Future: Legal Reforms, Land Tenure and Sustainable Investment",
+        "fr": "Façonner l’avenir agricole du Liban : réformes juridiques, tenure foncière et investissement durable",
+        "ar": "رسم مستقبل الزراعة في لبنان: الإصلاحات القانونية والحيازة العقارية والاستثمار المستدام"
       },
       "v": {
-        "en": "LL.M. thesis in Business Law, Lebanese University, awarded with high honors.",
-        "fr": "Mémoire de LL.M. en droit des affaires, Université libanaise, mention très bien.",
-        "ar": "رسالة ماجستير في قانون الأعمال، الجامعة اللبنانية، بتقدير ممتاز."
+        "en": "ESDU, Faculty of Agricultural and Food Sciences, AUB, with Ardi Ardak S.A.L., Beirut.",
+        "fr": "ESDU, Faculté des sciences agricoles et alimentaires, AUB, avec Ardi Ardak S.A.L., Beyrouth.",
+        "ar": "وحدة البيئة والتنمية المستدامة، كلية العلوم الزراعية والغذائية، الجامعة الأميركية في بيروت، بالشراكة مع أرضي أرضك ش.م.ل.، بيروت."
+      }
+    },
+    {
+      "y": 2023,
+      "type": "consult",
+      "th": [
+        "agri",
+        "esg"
+      ],
+      "lang": "",
+      "t": {
+        "en": "Agricultural land tenure templates for CARE International (BASATINE project)",
+        "fr": "Modèles de contrats fonciers agricoles pour CARE International (projet BASATINE)",
+        "ar": "نماذج عقود الحيازة الزراعية لمنظمة كير الدولية (مشروع بساتين)"
+      },
+      "v": {
+        "en": "Agricultural land tenure consultancy, November 2022 to June 2023. Methodology and two standardized templates for long-term agricultural land agreements (leasing and sharecropping), developed after public and private consultations.",
+        "fr": "Mission de conseil en tenure foncière agricole, novembre 2022 à juin 2023. Méthodologie et deux modèles standardisés de contrats fonciers agricoles à long terme (bail et métayage), élaborés après des consultations publiques et privées.",
+        "ar": "استشارة في الحيازة الزراعية، من تشرين الثاني 2022 إلى حزيران 2023. منهجية ونموذجان موحّدان لعقود الأراضي الزراعية الطويلة الأمد (الإيجار والمزارعة)، أُعدّا بعد مشاورات مع القطاعين العام والخاص."
+      }
+    },
+    {
+      "y": 2022,
+      "type": "talk",
+      "th": [
+        "women"
+      ],
+      "lang": "",
+      "t": {
+        "en": "The Role of Women in Family Business",
+        "fr": "Le rôle des femmes dans l’entreprise familiale",
+        "ar": "دور المرأة في المؤسسات العائلية"
+      },
+      "v": {
+        "en": "National Center for Family Enterprises, Saudi Arabia.",
+        "fr": "Centre national des entreprises familiales, Arabie saoudite.",
+        "ar": "المركز الوطني للمنشآت العائلية، المملكة العربية السعودية."
       }
     },
     {
@@ -125,44 +163,6 @@
       }
     },
     {
-      "y": 2023,
-      "type": "consult",
-      "th": [
-        "agri",
-        "esg"
-      ],
-      "lang": "",
-      "t": {
-        "en": "Agricultural land tenure templates for CARE International (BASATINE project)",
-        "fr": "Modèles de contrats fonciers agricoles pour CARE International (projet BASATINE)",
-        "ar": "نماذج عقود الحيازة الزراعية لمنظمة كير الدولية (مشروع بساتين)"
-      },
-      "v": {
-        "en": "Agricultural land tenure consultancy, November 2022 to June 2023. Methodology and two standardized templates for long-term agricultural land agreements (leasing and sharecropping), developed after public and private consultations.",
-        "fr": "Mission de conseil en tenure foncière agricole, novembre 2022 à juin 2023. Méthodologie et deux modèles standardisés de contrats fonciers agricoles à long terme (bail et métayage), élaborés après des consultations publiques et privées.",
-        "ar": "استشارة في الحيازة الزراعية، من تشرين الثاني 2022 إلى حزيران 2023. منهجية ونموذجان موحّدان لعقود الأراضي الزراعية الطويلة الأمد (الإيجار والمزارعة)، أُعدّا بعد مشاورات مع القطاعين العام والخاص."
-      }
-    },
-    {
-      "y": 2025,
-      "type": "case",
-      "th": [
-        "succ",
-        "gov"
-      ],
-      "lang": "",
-      "t": {
-        "en": "Family Business Evolution and Ecosystem: Case Studies",
-        "fr": "Évolution et écosystème de l’entreprise familiale : études de cas",
-        "ar": "تطوّر المؤسسة العائلية ومنظومتها: دراسات حالة"
-      },
-      "v": {
-        "en": "Catalyst of Growth program, Suliman S. Olayan School of Business, AUB. Case studies built from interviews with founders, successors and governance officers.",
-        "fr": "Programme Catalyst of Growth, Suliman S. Olayan School of Business, AUB. Cas fondés sur des entretiens avec fondateurs, successeurs et responsables de gouvernance.",
-        "ar": "برنامج Catalyst of Growth، كلية سليمان العليان لإدارة الأعمال، الجامعة الأميركية في بيروت. دراسات مبنية على مقابلات مع مؤسسين وخلفاء ومسؤولي حوكمة."
-      }
-    },
-    {
       "y": 2017,
       "type": "talk",
       "th": [
@@ -178,6 +178,25 @@
         "en": "1st International Conference on Family Business and Entrepreneurship (ICFBE), Bali, Indonesia.",
         "fr": "1re Conférence internationale sur l’entreprise familiale et l’entrepreneuriat (ICFBE), Bali, Indonésie.",
         "ar": "المؤتمر الدولي الأول للمؤسسات العائلية وريادة الأعمال (ICFBE)، بالي، إندونيسيا."
+      }
+    },
+    {
+      "y": 2017,
+      "type": "doctoral",
+      "th": [
+        "fbl",
+        "gov"
+      ],
+      "lang": "",
+      "t": {
+        "en": "Clearing Away the Legal Mist of the Family Business",
+        "fr": "Clearing Away the Legal Mist of the Family Business (dissipation du flou juridique entourant l’entreprise familiale)",
+        "ar": "إزالة الضباب القانوني عن المؤسسة العائلية"
+      },
+      "v": {
+        "en": "Doctoral dissertation (LL.D.), Université de Montréal, awarded with honor and distinction. A transnational comparative study of civil law and common law systems.",
+        "fr": "Thèse de doctorat (LL.D.), Université de Montréal, mention honneur et distinction. Étude comparative transnationale entre systèmes de droit civil et de common law.",
+        "ar": "أطروحة دكتوراه في القانون (LL.D.)، جامعة مونتريال، بدرجة الشرف والتميّز. دراسة مقارنة عابرة للحدود بين نظامَي القانون المدني والقانون العام (Common Law)."
       }
     },
     {
@@ -199,40 +218,21 @@
       }
     },
     {
-      "y": 2022,
-      "type": "talk",
+      "y": 2007,
+      "type": "thesis",
       "th": [
-        "women"
+        "fbl"
       ],
       "lang": "",
       "t": {
-        "en": "The Role of Women in Family Business",
-        "fr": "Le rôle des femmes dans l’entreprise familiale",
-        "ar": "دور المرأة في المؤسسات العائلية"
+        "en": "The Earlier Limitation of the Banking Credit Legal Risk: Counterparty Risk",
+        "fr": "La limitation anticipée du risque juridique du crédit bancaire : le risque de contrepartie",
+        "ar": "الحدّ المبكر من المخاطر القانونية للائتمان المصرفي: مخاطر الطرف المقابل"
       },
       "v": {
-        "en": "National Center for Family Enterprises, Saudi Arabia.",
-        "fr": "Centre national des entreprises familiales, Arabie saoudite.",
-        "ar": "المركز الوطني للمنشآت العائلية، المملكة العربية السعودية."
-      }
-    },
-    {
-      "y": 2025,
-      "type": "talk",
-      "th": [
-        "agri",
-        "esg"
-      ],
-      "lang": "",
-      "t": {
-        "en": "Shaping Lebanon’s Agricultural Future: Legal Reforms, Land Tenure and Sustainable Investment",
-        "fr": "Façonner l’avenir agricole du Liban : réformes juridiques, tenure foncière et investissement durable",
-        "ar": "رسم مستقبل الزراعة في لبنان: الإصلاحات القانونية والحيازة العقارية والاستثمار المستدام"
-      },
-      "v": {
-        "en": "ESDU, Faculty of Agricultural and Food Sciences, AUB, with Ardi Ardak S.A.L., Beirut.",
-        "fr": "ESDU, Faculté des sciences agricoles et alimentaires, AUB, avec Ardi Ardak S.A.L., Beyrouth.",
-        "ar": "وحدة البيئة والتنمية المستدامة، كلية العلوم الزراعية والغذائية، الجامعة الأميركية في بيروت، بالشراكة مع أرضي أرضك ش.م.ل.، بيروت."
+        "en": "LL.M. thesis in Business Law, Lebanese University, awarded with high honors.",
+        "fr": "Mémoire de LL.M. en droit des affaires, Université libanaise, mention très bien.",
+        "ar": "رسالة ماجستير في قانون الأعمال، الجامعة اللبنانية، بتقدير ممتاز."
       }
     }
   ],

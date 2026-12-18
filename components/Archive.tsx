@@ -8,7 +8,7 @@ type Sp = { d: string; t: string; o: string; r: string; k: string };
 export default function Archive({ lang }: { lang: Lang }) {
   const u = t(lang, 'ui.arch'), rl = t(lang, 'ui.roles');
   const [k, setK] = useState('all'), [q, setQ] = useState('');
-  const rows = useMemo(() => (cv.speak as Sp[]).filter((s) => (k === 'all' || s.k === k) && (!q || (s.t + ' ' + s.o + ' ' + s.d).toLowerCase().includes(q.toLowerCase()))), [k, q]);
+  const rows = useMemo(() => [...(cv.speak as Sp[])].sort((a, b) => b.d.localeCompare(a.d)).filter((s) => (k === 'all' || s.k === k) && (!q || (s.t + ' ' + s.o + ' ' + s.d).toLowerCase().includes(q.toLowerCase()))), [k, q]);
   return (
     <>
       <div className="filters">

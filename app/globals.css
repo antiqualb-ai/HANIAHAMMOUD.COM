@@ -168,11 +168,11 @@ a.card:hover{transform:translateY(-2px);border-color:var(--gold)}
 .filters input,.filters select{min-height:46px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
 .filters input{flex:1 1 260px}
 .lib{display:grid;gap:12px}
-.lib article{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 20px;display:grid;grid-template-columns:5em minmax(0,1fr);gap:16px}
+.lib article{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 20px}
+.lib .lib-year{font-family:var(--serif);font-size:28px;color:var(--acc);margin:18px 0 0;padding-bottom:4px;border-bottom:1px solid var(--line)}.lib .lib-year:first-child{margin-top:0}
 .lib .yr{font-family:var(--serif);font-size:26px;color:var(--acc);font-weight:600}
 .lib h3{font-size:20px;margin:0 0 4px}
 .lib p{margin:0 0 6px;color:var(--mut);font-size:15px}
-@media(max-width:520px){.lib article{grid-template-columns:minmax(0,1fr)}}
 
 /* forms */
 .paths{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));margin-bottom:24px}
