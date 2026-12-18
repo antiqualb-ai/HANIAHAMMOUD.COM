@@ -8,6 +8,7 @@ import Explorer from '@/components/Explorer';
 import Library from '@/components/Library';
 import Newsletter from '@/components/Newsletter';
 import Booking from '@/components/Booking';
+import { BLOGS, latestPosts } from '@/lib/blogs';
 import { DIMC } from '@/components/Eco';
 import cv from '@/content/cv.json';
 import data from '@/content/data.json';
@@ -116,6 +117,40 @@ export default async function Page({ params }: PageProps<'/[lang]/[slug]'>) {
             </div>
             <p className="mut" style={{ marginTop: 20, fontSize: 14.5 }}>{c.privacy}</p>
           </Band>
+        </>
+      );
+    }
+    case 'blogs': {
+      const p = t(lang, 'pages.blogs');
+      const feeds = await Promise.all(BLOGS.map((b) => latestPosts(b)));
+      const fmt = (d: string) => { const x = new Date(d); return isNaN(+x) ? '' : x.toLocaleDateString(lang === 'ar' ? 'ar-AE' : lang, { year: 'numeric', month: 'long', day: 'numeric' }); };
+      return (
+        <>
+          <PageHead crumb={p.crumb} title={p.title} lead={p.lead} />
+          {BLOGS.map((b, i) => {
+            const info = p.blogs[b.id], posts = feeds[i];
+            return (
+              <Band key={b.id} bg={i % 2 ? 'alt' : ''}>
+                <div className="sec-h">
+                  <div><h2 lang="en" dir="ltr" style={{ textAlign: 'start' }}>{info.t}</h2>{info.d ? <p className="lead" style={{ margin: 0 }}>{info.d}</p> : null}<p className="mut" dir="ltr" style={{ textAlign: 'start', margin: '6px 0 0' }}>{b.url.replace(/^https?:\/\//, '').replace(/\/$/, '')}</p></div>
+                  <a className="btn" href={b.url} target="_blank" rel="noopener">{p.visit} ↗</a>
+                </div>
+                {posts ? (
+                  <>
+                    <h3>{p.latest}</h3>
+                    <div className="lib">
+                      {posts.map((x) => (
+                        <article key={x.link}>
+                          <div className="yr" style={{ fontSize: 16 }}>{fmt(x.date)}</div>
+                          <div><h3 dir="auto"><a href={x.link} target="_blank" rel="noopener">{x.title} ↗</a></h3></div>
+                        </article>
+                      ))}
+                    </div>
+                  </>
+                ) : <p className="mut">{p.none}</p>}
+              </Band>
+            );
+          })}
         </>
       );
     }

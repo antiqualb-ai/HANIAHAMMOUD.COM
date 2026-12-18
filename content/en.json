@@ -1,1989 +1,2016 @@
 {
- "ui": {
-  "draft": "Draft articles prepared for Dr. Hammoud’s review and approval before publication.",
-  "nav": {
-   "home": "Home",
-   "about": "About",
-   "family": "Family enterprise",
-   "legal": "Legal practice",
-   "mediation": "Mediation",
-   "academia": "Academia",
-   "research": "Research",
-   "speaking": "Speaking",
-   "initiatives": "Initiatives",
-   "insights": "Insights",
-   "contact": "Contact",
-   "svc-consultancy": "Consultancy",
-   "services": "Services",
-   "partnerships": "Partnerships",
-   "booking": "Book a meeting"
+  "ui": {
+    "draft": "Draft articles prepared for Dr. Hammoud’s review and approval before publication.",
+    "nav": {
+      "home": "Home",
+      "about": "About",
+      "family": "Family enterprise",
+      "legal": "Legal practice",
+      "mediation": "Mediation",
+      "academia": "Academia",
+      "research": "Research",
+      "speaking": "Speaking",
+      "initiatives": "Initiatives",
+      "insights": "Insights",
+      "contact": "Contact",
+      "svc-consultancy": "Consultancy",
+      "services": "Services",
+      "partnerships": "Partnerships",
+      "booking": "Book a meeting",
+      "blogs": "Blogs",
+      "svc-translation": "Translation"
+    },
+    "sub": "Law · Family enterprise · Governance · Legacy",
+    "skip": "Skip to content",
+    "more": "Read more",
+    "explore": "Explore",
+    "back": "Back to insights",
+    "ecoLink": "Explore the ecosystem",
+    "diagLink": "Take the governance self-assessment",
+    "themes": {
+      "fbl": "Family business law",
+      "gov": "Family enterprise governance",
+      "succ": "Succession and continuity",
+      "wealth": "Family wealth and ownership",
+      "women": "Women and family enterprises",
+      "med": "Mediation and conflict resolution",
+      "inf": "Informal economies and institutional development",
+      "ai": "AI, technology and legal transformation",
+      "esg": "ESG, sustainability and the SDGs",
+      "orange": "Orange economy and creative entrepreneurship"
+    },
+    "types": {
+      "doctoral": "Doctoral research",
+      "thesis": "Thesis",
+      "study": "Study",
+      "paper": "Policy paper",
+      "brief": "Research brief",
+      "project": "Research project",
+      "case": "Case studies",
+      "talk": "Conference presentation",
+      "article": "Article"
+    },
+    "langs": {
+      "en": "English",
+      "ar": "Arabic",
+      "fr": "French",
+      "": "—"
+    },
+    "lib": {
+      "search": "Search the library",
+      "allThemes": "All themes",
+      "allTypes": "All types",
+      "none": "Nothing matches these filters yet.",
+      "lang": "Language"
+    },
+    "form": {
+      "name": "Full name",
+      "email": "Email",
+      "org": "Organisation",
+      "country": "Country",
+      "lang": "Preferred language",
+      "msg": "How can Dr. Hammoud help?",
+      "consent": "I agree that my details are used only to answer this inquiry, as set out in the privacy notice.",
+      "send": "Send inquiry",
+      "sent": "Thank you. In the live site this inquiry is delivered securely to the right desk and you receive a confirmation email. In this demonstration nothing has been sent.",
+      "event": "Event name and date",
+      "audience": "Audience and expected size",
+      "format": "Format (keynote, panel, workshop)",
+      "sub": "Subscribe",
+      "subOk": "Thank you. In the live site you would now receive a confirmation email to complete your subscription (double opt-in). Nothing was sent from this demonstration.",
+      "required": "Please complete the required fields and the consent box."
+    },
+    "ai": {
+      "fab": "Ask the knowledge assistant",
+      "title": "Knowledge assistant",
+      "ph": "Ask about governance, succession, mediation…",
+      "send": "Ask",
+      "hello": "I can guide you through the public materials on this website: articles, research, and explanations of family enterprise governance, succession and mediation. I answer only from published content and always show my sources.",
+      "disc": "Educational guidance only. Not legal advice, and no lawyer-client relationship is created. Please do not share confidential or personal information.",
+      "none": "I could not find this in the published materials. You may wish to browse the research library or send an inquiry.",
+      "found": "Here is what the published materials say:",
+      "src": "Source",
+      "personal": "Your question seems to concern a specific personal or family situation. I can only share general educational material. For advice on your own matter, please use the inquiry form so that it can be handled confidentially.",
+      "sugg": [
+        "What is a family constitution?",
+        "How does succession planning start?",
+        "What is family business mediation?",
+        "What are the four circles?"
+      ]
+    },
+    "diag": {
+      "run": "See my results",
+      "reset": "Start again",
+      "score": "Overall governance maturity",
+      "print": "Copy summary",
+      "copied": "Summary copied.",
+      "sample": "Example answers for an illustrative family are shown. Change any answer, or start again, to assess your own enterprise."
+    },
+    "foot": {
+      "about": "Dr. Hania M. Hammoud, LL.D. Lawyer (Beirut Bar Association), certified family business and wealth advisor (CFBA, CFWA), certified mediator and university assistant professor.",
+      "explore": "Explore",
+      "engage": "Engage",
+      "legal": "Legal information",
+      "disc": "The content of this website is general information and educational material. It is not legal advice and does not create a lawyer-client relationship. Legal services are provided only through Hammoud Law Firm and are subject to the professional rules of the jurisdictions in which its lawyers are admitted. Admission in one jurisdiction does not authorise practice in another. Advisory and mediation services are distinct from legal representation and from financial, investment or tax advice.",
+      "privacy": "Privacy notice",
+      "cookies": "Cookie preferences",
+      "access": "Accessibility statement",
+      "demo": "Demonstration build. Forms, subscriptions and bookings are simulated and send nothing."
+    },
+    "cvLink": "Full curriculum vitae",
+    "boardLink": "Board and public service",
+    "cvSec": {
+      "academic": "Academic appointments",
+      "legal": "Legal practice",
+      "service": "Board and public service",
+      "training": "Training and facilitation",
+      "research": "Research and publications",
+      "education": "Education",
+      "certs": "Certifications",
+      "honours": "Honours and awards",
+      "speak": "Speaking engagements",
+      "media": "Media appearances",
+      "mentor": "Mentorship",
+      "languages": "Languages and nationality"
+    },
+    "roles": {
+      "speaker": "Speaker",
+      "panelist": "Panellist",
+      "guest": "Guest",
+      "expert": "Guest expert",
+      "facilitator": "Facilitator",
+      "rapporteur": "Rapporteur and facilitator",
+      "committee": "Organising committee member"
+    },
+    "arch": {
+      "all": "All",
+      "talk": "Conferences and talks",
+      "media": "Media",
+      "search": "Search the archive"
+    },
+    "cvDl": "Download CV (PDF)",
+    "cvDlNote": "On the live site this button downloads the current CV as a PDF generated from the same content. In this demonstration downloads are disabled.",
+    "svcAsk": "Send an inquiry",
+    "svcIncl": "What it includes",
+    "svcFor": "For",
+    "svcEx": "Experience",
+    "contactDirect": "Direct contact",
+    "email": "Email",
+    "linkedin": "LinkedIn",
+    "firmContact": "Hammoud Law Firm",
+    "vmoDraft": "Draft for Dr. Hammoud’s review: this vision, mission and objectives were drafted from her background, expertise and initiatives and will be published once she approves them."
   },
-  "sub": "Law · Family enterprise · Governance · Legacy",
-  "skip": "Skip to content",
-  "more": "Read more",
-  "explore": "Explore",
-  "back": "Back to insights",
-  "ecoLink": "Explore the ecosystem",
-  "diagLink": "Take the governance self-assessment",
-  "themes": {
-   "fbl": "Family business law",
-   "gov": "Family enterprise governance",
-   "succ": "Succession and continuity",
-   "wealth": "Family wealth and ownership",
-   "women": "Women and family enterprises",
-   "med": "Mediation and conflict resolution",
-   "inf": "Informal economies and institutional development",
-   "ai": "AI, technology and legal transformation",
-   "esg": "ESG, sustainability and the SDGs",
-   "orange": "Orange economy and creative entrepreneurship"
+  "home": {
+    "kicker": "Dr. Hania M. Hammoud, LL.D.",
+    "h1": "Where law meets family, business, governance and the future.",
+    "lead": "A family enterprise is more than a company. It is a legal structure, a family system, an ownership ecosystem and a human legacy. Dr. Hammoud works where these meet: as a lawyer, a governance advisor, a mediator and an educator.",
+    "creds": [
+      "Lawyer",
+      "University Assistant Professor",
+      "Certified Family Business & Wealth Advisor (CFBA, CFWA)",
+      "Certified Mediator",
+      "LL.D., Civil and Common Law",
+      "LL.M."
+    ],
+    "cta1": "Explore the four circles",
+    "cta2": "Start a conversation",
+    "ecoCaption": "Family, Business, Ownership, Individuals: four circles held together by governance. Select a circle.",
+    "whoH": "Clarifying complexity. Strengthening governance. Nurturing legacies.",
+    "whoP": [
+      "Most advisers see one circle. Corporate lawyers see the company, wealth managers see the assets, family therapists see the relationships. Business families live in all of them at once, and their most serious difficulties usually begin where the circles overlap: an inheritance that silently changes who controls the board, a sibling employed without a role description, a verbal promise made by a founder that no document records.",
+      "Dr. Hammoud’s work starts from that overlap. Trained in both civil and common law and certified in family business and family wealth advising, she combines legal precision with an understanding of how families actually decide, disagree and hand over."
+    ],
+    "q3": [
+      {
+        "t": "What is often overlooked",
+        "d": "The unwritten rules. Verbal understandings, trust-based obligations and family customs often govern a family enterprise more than its articles of association do."
+      },
+      {
+        "t": "What she brings",
+        "d": "Legal structuring, governance design, mediation and education under one integrated view of the family, the business, ownership and the individual."
+      },
+      {
+        "t": "Why engage",
+        "d": "To turn informal arrangements into clear, fair and durable structures before a transition or a dispute forces the question."
+      }
+    ],
+    "pathH": "How Dr. Hammoud works with you",
+    "pathP": "Each pathway is distinct, with its own professional rules and engagement terms.",
+    "paths": [
+      {
+        "to": "family",
+        "t": "Family enterprise and wealth governance",
+        "d": "Family constitutions, councils, ownership and succession frameworks."
+      },
+      {
+        "to": "legal",
+        "t": "Legal practice",
+        "d": "Through Hammoud Law Firm: structuring, shareholder arrangements, succession and estate matters."
+      },
+      {
+        "to": "mediation",
+        "t": "Mediation and conciliation",
+        "d": "Structured dialogue for intergenerational, shareholder and partnership disputes."
+      },
+      {
+        "to": "academia",
+        "t": "Academia and executive education",
+        "d": "University teaching, executive programmes, workshops and academic collaboration."
+      },
+      {
+        "to": "research",
+        "t": "Research and publications",
+        "d": "Doctoral research, studies, policy papers and case studies in a searchable library."
+      },
+      {
+        "to": "speaking",
+        "t": "Speaking and media",
+        "d": "Keynotes, panels and interviews in Arabic, English and French."
+      }
+    ],
+    "toolsH": "Tools for business families",
+    "tools": [
+      {
+        "to": "ecosystem",
+        "t": "The family enterprise ecosystem",
+        "d": "An interactive map of the four circles and the legal and governance questions that arise where they meet."
+      },
+      {
+        "to": "diagnostic",
+        "t": "Governance self-assessment",
+        "d": "Sixteen questions, ten minutes. An educational picture of governance maturity across the four circles."
+      }
+    ],
+    "featH": "Featured insights",
+    "credH": "Appointments and credentials",
+    "creds2": [
+      {
+        "t": "American University of Sharjah",
+        "d": "Visiting Assistant Professor, School of Business Administration"
+      },
+      {
+        "t": "American University of Beirut",
+        "d": "EMBA Senior Lecturer in Corporate Governance, Suliman S. Olayan School of Business"
+      },
+      {
+        "t": "Hammoud Law Firm",
+        "d": "Managing Partner since 1996 of the family law firm founded in 1972"
+      },
+      {
+        "t": "Université de Montréal",
+        "d": "Doctor of Laws (LL.D.), civil and common law, with honour and distinction"
+      },
+      {
+        "t": "Family Firm Institute",
+        "d": "Certificate in Family Business Advising (CFBA) and Family Wealth Advising (CFWA)"
+      },
+      {
+        "t": "Saint Joseph University",
+        "d": "Certificate in Mediation"
+      }
+    ],
+    "ctaH": "Begin with a conversation.",
+    "ctaP": "Whether you are a business family preparing a transition, an institution planning a programme or an organiser building an agenda, choose the pathway that fits and your inquiry will reach the right desk.",
+    "ctaB": "Choose an inquiry pathway",
+    "trans": {
+      "k": "Arabic · English · French",
+      "h": "Legal translation and documentation",
+      "p": "Legal translation, proofreading and editing of contracts, policies and governance documents, and official record keeping (board minutes, resolutions, registers), across Arabic, English and French.",
+      "b1": "See the service",
+      "b2": "Request a translation"
+    }
   },
-  "types": {
-   "doctoral": "Doctoral research",
-   "thesis": "Thesis",
-   "study": "Study",
-   "paper": "Policy paper",
-   "brief": "Research brief",
-   "project": "Research project",
-   "case": "Case studies",
-   "talk": "Conference presentation",
-   "article": "Article"
-  },
-  "langs": {
-   "en": "English",
-   "ar": "Arabic",
-   "fr": "French",
-   "": "—"
-  },
-  "lib": {
-   "search": "Search the library",
-   "allThemes": "All themes",
-   "allTypes": "All types",
-   "none": "Nothing matches these filters yet.",
-   "lang": "Language"
-  },
-  "form": {
-   "name": "Full name",
-   "email": "Email",
-   "org": "Organisation",
-   "country": "Country",
-   "lang": "Preferred language",
-   "msg": "How can Dr. Hammoud help?",
-   "consent": "I agree that my details are used only to answer this inquiry, as set out in the privacy notice.",
-   "send": "Send inquiry",
-   "sent": "Thank you. In the live site this inquiry is delivered securely to the right desk and you receive a confirmation email. In this demonstration nothing has been sent.",
-   "event": "Event name and date",
-   "audience": "Audience and expected size",
-   "format": "Format (keynote, panel, workshop)",
-   "sub": "Subscribe",
-   "subOk": "Thank you. In the live site you would now receive a confirmation email to complete your subscription (double opt-in). Nothing was sent from this demonstration.",
-   "required": "Please complete the required fields and the consent box."
-  },
-  "ai": {
-   "fab": "Ask the knowledge assistant",
-   "title": "Knowledge assistant",
-   "ph": "Ask about governance, succession, mediation…",
-   "send": "Ask",
-   "hello": "I can guide you through the public materials on this website: articles, research, and explanations of family enterprise governance, succession and mediation. I answer only from published content and always show my sources.",
-   "disc": "Educational guidance only. Not legal advice, and no lawyer-client relationship is created. Please do not share confidential or personal information.",
-   "none": "I could not find this in the published materials. You may wish to browse the research library or send an inquiry.",
-   "found": "Here is what the published materials say:",
-   "src": "Source",
-   "personal": "Your question seems to concern a specific personal or family situation. I can only share general educational material. For advice on your own matter, please use the inquiry form so that it can be handled confidentially.",
-   "sugg": [
-    "What is a family constitution?",
-    "How does succession planning start?",
-    "What is family business mediation?",
-    "What are the four circles?"
-   ]
+  "eco": {
+    "title": "The family enterprise ecosystem",
+    "lead": "Family enterprises cannot be understood through corporate law or management alone. Dr. Hammoud’s four-circle framework treats them as one ecosystem in which legal, economic, relational, institutional and individual dimensions depend on each other.",
+    "centre": "Governance",
+    "pick": "Select a circle to see its questions, its typical issues and the instruments that address them.",
+    "issuesH": "Typical issues",
+    "toolsH": "Governance and legal instruments",
+    "qH": "The core question",
+    "dims": {
+      "family": {
+        "name": "Family",
+        "q": "How does the family stay united while its members grow, marry, move and disagree?",
+        "d": "The family circle holds values, relationships, history and expectations. It is where loyalty is built and where conflict is most personal.",
+        "issues": [
+          "Communication between generations and branches",
+          "Shared values and a common narrative",
+          "Family employment and entitlement",
+          "Marriage, divorce and in-laws",
+          "Unwritten rules and verbal promises"
+        ],
+        "tools": [
+          "Family constitution or protocol",
+          "Family assembly and family council",
+          "Code of conduct and conflict procedure",
+          "Family employment policy"
+        ]
+      },
+      "business": {
+        "name": "Business",
+        "q": "How is the company run professionally, whoever is family?",
+        "d": "The business circle concerns strategy, management and performance. It needs competence, accountability and decisions that are not hostage to family dynamics.",
+        "issues": [
+          "Role confusion between owners, directors and managers",
+          "Board without independent perspective",
+          "Related-party dealings",
+          "Professionalising management",
+          "Crisis resilience"
+        ],
+        "tools": [
+          "Board charter and board composition",
+          "Delegation of authority",
+          "Related-party policy",
+          "Management succession plan"
+        ]
+      },
+      "owner": {
+        "name": "Ownership",
+        "q": "Who owns what, who decides, and how can shares move?",
+        "d": "The ownership circle covers shares, voting, dividends and transfer. Under succession law it often changes without anyone deciding it should.",
+        "issues": [
+          "Fragmentation of shares across generations",
+          "Control versus economic rights",
+          "Transfer restrictions and exits",
+          "Interaction with inheritance rules",
+          "Holding structures and waqf"
+        ],
+        "tools": [
+          "Shareholders’ agreement",
+          "Articles of association aligned with the protocol",
+          "Pre-emption, buy-sell and valuation clauses",
+          "Holding or trust-like structures where lawful"
+        ]
+      },
+      "indiv": {
+        "name": "Individuals",
+        "q": "How are each person’s rights, choices and aspirations protected?",
+        "d": "Individuals are not only members of a family or owners of shares. Each has rights, a career, a spouse and a life of their own. Governance that ignores them eventually loses their consent.",
+        "issues": [
+          "Personal agency and freedom to leave",
+          "Women’s rights and recognition",
+          "Next-generation career paths",
+          "Fair treatment of non-active members",
+          "Capacity, health and incapacity"
+        ],
+        "tools": [
+          "Next-generation development plan",
+          "Exit and liquidity mechanisms",
+          "Clear entitlement and remuneration rules",
+          "Individual estate planning coordinated with the family framework"
+        ]
+      }
+    },
+    "overH": "Where the circles meet",
+    "over": [
+      {
+        "a": "family",
+        "b": "business",
+        "t": "Family employment",
+        "d": "Who may work in the business, on what terms, and who evaluates them."
+      },
+      {
+        "a": "family",
+        "b": "owner",
+        "t": "Inheritance and transfer",
+        "d": "How succession law, gifts and marriages change the shareholder register."
+      },
+      {
+        "a": "business",
+        "b": "owner",
+        "t": "Boards and shareholder rights",
+        "d": "How owners oversee management without running it."
+      },
+      {
+        "a": "indiv",
+        "b": "family",
+        "t": "Belonging and autonomy",
+        "d": "Recognising personal choices without fracturing family unity."
+      },
+      {
+        "a": "indiv",
+        "b": "owner",
+        "t": "Exit and liquidity",
+        "d": "Allowing an owner to leave fairly without destabilising the company."
+      },
+      {
+        "a": "indiv",
+        "b": "business",
+        "t": "Merit and career",
+        "d": "Developing talent, family or not, on transparent criteria."
+      }
+    ]
   },
   "diag": {
-   "run": "See my results",
-   "reset": "Start again",
-   "score": "Overall governance maturity",
-   "print": "Copy summary",
-   "copied": "Summary copied.",
-   "sample": "Example answers for an illustrative family are shown. Change any answer, or start again, to assess your own enterprise."
-  },
-  "foot": {
-   "about": "Dr. Hania M. Hammoud, LL.D. Lawyer (Beirut Bar Association), certified family business and wealth advisor (CFBA, CFWA), certified mediator and university assistant professor.",
-   "explore": "Explore",
-   "engage": "Engage",
-   "legal": "Legal information",
-   "disc": "The content of this website is general information and educational material. It is not legal advice and does not create a lawyer-client relationship. Legal services are provided only through Hammoud Law Firm and are subject to the professional rules of the jurisdictions in which its lawyers are admitted. Admission in one jurisdiction does not authorise practice in another. Advisory and mediation services are distinct from legal representation and from financial, investment or tax advice.",
-   "privacy": "Privacy notice",
-   "cookies": "Cookie preferences",
-   "access": "Accessibility statement",
-   "demo": "Demonstration build. Forms, subscriptions and bookings are simulated and send nothing."
-  },
-  "cvLink": "Full curriculum vitae",
-  "boardLink": "Board and public service",
-  "cvSec": {
-   "academic": "Academic appointments",
-   "legal": "Legal practice",
-   "service": "Board and public service",
-   "training": "Training and facilitation",
-   "research": "Research and publications",
-   "education": "Education",
-   "certs": "Certifications",
-   "honours": "Honours and awards",
-   "speak": "Speaking engagements",
-   "media": "Media appearances",
-   "mentor": "Mentorship",
-   "languages": "Languages and nationality"
-  },
-  "roles": {
-   "speaker": "Speaker",
-   "panelist": "Panellist",
-   "guest": "Guest",
-   "expert": "Guest expert",
-   "facilitator": "Facilitator",
-   "rapporteur": "Rapporteur and facilitator",
-   "committee": "Organising committee member"
-  },
-  "arch": {
-   "all": "All",
-   "talk": "Conferences and talks",
-   "media": "Media",
-   "search": "Search the archive"
-  },
-  "cvDl": "Download CV (PDF)",
-  "cvDlNote": "On the live site this button downloads the current CV as a PDF generated from the same content. In this demonstration downloads are disabled.",
-  "svcAsk": "Send an inquiry",
-  "svcIncl": "What it includes",
-  "svcFor": "For",
-  "svcEx": "Experience",
-  "contactDirect": "Direct contact",
-  "email": "Email",
-  "linkedin": "LinkedIn",
-  "firmContact": "Hammoud Law Firm",
-  "vmoDraft": "Draft for Dr. Hammoud’s review: this vision, mission and objectives were drafted from her background, expertise and initiatives and will be published once she approves them."
- },
- "home": {
-  "kicker": "Dr. Hania M. Hammoud, LL.D.",
-  "h1": "Where law meets family, business, governance and the future.",
-  "lead": "A family enterprise is more than a company. It is a legal structure, a family system, an ownership ecosystem and a human legacy. Dr. Hammoud works where these meet: as a lawyer, a governance advisor, a mediator and an educator.",
-  "creds": [
-   "Lawyer",
-   "University Assistant Professor",
-   "Certified Family Business & Wealth Advisor (CFBA, CFWA)",
-   "Certified Mediator",
-   "LL.D., Civil and Common Law",
-   "LL.M."
-  ],
-  "cta1": "Explore the four circles",
-  "cta2": "Start a conversation",
-  "ecoCaption": "Family, Business, Ownership, Individuals: four circles held together by governance. Select a circle.",
-  "whoH": "Clarifying complexity. Strengthening governance. Nurturing legacies.",
-  "whoP": [
-   "Most advisers see one circle. Corporate lawyers see the company, wealth managers see the assets, family therapists see the relationships. Business families live in all of them at once, and their most serious difficulties usually begin where the circles overlap: an inheritance that silently changes who controls the board, a sibling employed without a role description, a verbal promise made by a founder that no document records.",
-   "Dr. Hammoud’s work starts from that overlap. Trained in both civil and common law and certified in family business and family wealth advising, she combines legal precision with an understanding of how families actually decide, disagree and hand over."
-  ],
-  "q3": [
-   {
-    "t": "What is often overlooked",
-    "d": "The unwritten rules. Verbal understandings, trust-based obligations and family customs often govern a family enterprise more than its articles of association do."
-   },
-   {
-    "t": "What she brings",
-    "d": "Legal structuring, governance design, mediation and education under one integrated view of the family, the business, ownership and the individual."
-   },
-   {
-    "t": "Why engage",
-    "d": "To turn informal arrangements into clear, fair and durable structures before a transition or a dispute forces the question."
-   }
-  ],
-  "pathH": "How Dr. Hammoud works with you",
-  "pathP": "Each pathway is distinct, with its own professional rules and engagement terms.",
-  "paths": [
-   {
-    "to": "family",
-    "t": "Family enterprise and wealth governance",
-    "d": "Family constitutions, councils, ownership and succession frameworks."
-   },
-   {
-    "to": "legal",
-    "t": "Legal practice",
-    "d": "Through Hammoud Law Firm: structuring, shareholder arrangements, succession and estate matters."
-   },
-   {
-    "to": "mediation",
-    "t": "Mediation and conciliation",
-    "d": "Structured dialogue for intergenerational, shareholder and partnership disputes."
-   },
-   {
-    "to": "academia",
-    "t": "Academia and executive education",
-    "d": "University teaching, executive programmes, workshops and academic collaboration."
-   },
-   {
-    "to": "research",
-    "t": "Research and publications",
-    "d": "Doctoral research, studies, policy papers and case studies in a searchable library."
-   },
-   {
-    "to": "speaking",
-    "t": "Speaking and media",
-    "d": "Keynotes, panels and interviews in Arabic, English and French."
-   }
-  ],
-  "toolsH": "Tools for business families",
-  "tools": [
-   {
-    "to": "ecosystem",
-    "t": "The family enterprise ecosystem",
-    "d": "An interactive map of the four circles and the legal and governance questions that arise where they meet."
-   },
-   {
-    "to": "diagnostic",
-    "t": "Governance self-assessment",
-    "d": "Sixteen questions, ten minutes. An educational picture of governance maturity across the four circles."
-   }
-  ],
-  "featH": "Featured insights",
-  "credH": "Appointments and credentials",
-  "creds2": [
-   {
-    "t": "American University of Sharjah",
-    "d": "Visiting Assistant Professor, School of Business Administration"
-   },
-   {
-    "t": "American University of Beirut",
-    "d": "EMBA Senior Lecturer in Corporate Governance, Suliman S. Olayan School of Business"
-   },
-   {
-    "t": "Hammoud Law Firm",
-    "d": "Managing Partner since 1996 of the family law firm founded in 1972"
-   },
-   {
-    "t": "Université de Montréal",
-    "d": "Doctor of Laws (LL.D.), civil and common law, with honour and distinction"
-   },
-   {
-    "t": "Family Firm Institute",
-    "d": "Certificate in Family Business Advising (CFBA) and Family Wealth Advising (CFWA)"
-   },
-   {
-    "t": "Saint Joseph University",
-    "d": "Certificate in Mediation"
-   }
-  ],
-  "ctaH": "Begin with a conversation.",
-  "ctaP": "Whether you are a business family preparing a transition, an institution planning a programme or an organiser building an agenda, choose the pathway that fits and your inquiry will reach the right desk.",
-  "ctaB": "Choose an inquiry pathway"
- },
- "eco": {
-  "title": "The family enterprise ecosystem",
-  "lead": "Family enterprises cannot be understood through corporate law or management alone. Dr. Hammoud’s four-circle framework treats them as one ecosystem in which legal, economic, relational, institutional and individual dimensions depend on each other.",
-  "centre": "Governance",
-  "pick": "Select a circle to see its questions, its typical issues and the instruments that address them.",
-  "issuesH": "Typical issues",
-  "toolsH": "Governance and legal instruments",
-  "qH": "The core question",
-  "dims": {
-   "family": {
-    "name": "Family",
-    "q": "How does the family stay united while its members grow, marry, move and disagree?",
-    "d": "The family circle holds values, relationships, history and expectations. It is where loyalty is built and where conflict is most personal.",
-    "issues": [
-     "Communication between generations and branches",
-     "Shared values and a common narrative",
-     "Family employment and entitlement",
-     "Marriage, divorce and in-laws",
-     "Unwritten rules and verbal promises"
+    "title": "Family business governance self-assessment",
+    "lead": "Sixteen questions across the four circles. Answer for your family enterprise as it is today, not as you would like it to be.",
+    "disc": "This tool is educational. Its results are general insights, not a legal opinion, a professional diagnosis or advice on your situation. Your answers stay in your browser and are not sent anywhere.",
+    "scale": [
+      "Not in place",
+      "Informal or partial",
+      "Defined, not consistently applied",
+      "Established and reviewed"
     ],
-    "tools": [
-     "Family constitution or protocol",
-     "Family assembly and family council",
-     "Code of conduct and conflict procedure",
-     "Family employment policy"
-    ]
-   },
-   "business": {
-    "name": "Business",
-    "q": "How is the company run professionally, whoever is family?",
-    "d": "The business circle concerns strategy, management and performance. It needs competence, accountability and decisions that are not hostage to family dynamics.",
-    "issues": [
-     "Role confusion between owners, directors and managers",
-     "Board without independent perspective",
-     "Related-party dealings",
-     "Professionalising management",
-     "Crisis resilience"
+    "groups": [
+      {
+        "k": "family",
+        "qs": [
+          "The family has a shared, written statement of its values and its intentions for the enterprise.",
+          "There is a regular forum (assembly or council) where family matters are discussed separately from business matters.",
+          "Clear rules govern whether and how family members may work in the business.",
+          "There is an agreed process for raising and resolving disagreements before they escalate."
+        ],
+        "lo": "Family matters are probably being managed through goodwill and personal relationships. That works until a death, a marriage or a disagreement tests it. A first step is often a facilitated family conversation leading to a statement of shared intentions.",
+        "mid": "Foundations exist but may depend on a few individuals. Formalising them in a family protocol and setting a rhythm for family meetings makes them durable.",
+        "hi": "The family dimension appears well structured. Periodic review, especially at generational transitions, keeps it relevant."
+      },
+      {
+        "k": "business",
+        "qs": [
+          "The company has a board with defined responsibilities that meets regularly.",
+          "The board includes at least one independent or non-family perspective.",
+          "Roles of owners, directors and managers are clearly distinguished.",
+          "Transactions between the company and family members follow a written policy."
+        ],
+        "lo": "Ownership, direction and management may be merged in the same people and the same conversations. Distinguishing these roles is usually the most practical first governance step.",
+        "mid": "A governance structure exists. The next gains often come from independent perspectives on the board and clear rules for related-party dealings.",
+        "hi": "Business governance appears mature. Attention can shift to board evaluation and to aligning the board with the family framework."
+      },
+      {
+        "k": "owner",
+        "qs": [
+          "A shareholders’ agreement sets out voting, dividends and transfer of shares.",
+          "The company’s legal documents are consistent with the family’s agreed rules.",
+          "Owners understand how inheritance rules will affect shareholding.",
+          "There is an agreed mechanism and valuation method for an owner who wishes to exit."
+        ],
+        "lo": "Ownership may change in ways no one has chosen, through succession rules or personal events. Mapping the current and future shareholding is an essential first step, with qualified legal advice in the relevant jurisdiction.",
+        "mid": "Some ownership rules exist. Checking that the shareholders’ agreement, the articles and the family protocol say the same thing is often revealing.",
+        "hi": "Ownership arrangements appear coherent. Review them whenever laws, family composition or the corporate structure change."
+      },
+      {
+        "k": "indiv",
+        "qs": [
+          "Next-generation members have a development path that includes options outside the business.",
+          "Non-active family members are informed and treated fairly.",
+          "Women in the family have equal access to information, roles and ownership decisions.",
+          "Successors for key leadership and ownership roles have been identified and prepared."
+        ],
+        "lo": "Individual expectations may be unspoken and therefore unmet. Listening to each generation separately, and to women members in particular, often reveals what governance must address.",
+        "mid": "Individuals are considered but not yet in a systematic way. A next-generation plan and a written succession timetable make expectations visible.",
+        "hi": "Individual rights and succession appear well considered. Keep the dialogue open as each person’s circumstances change."
+      }
     ],
-    "tools": [
-     "Board charter and board composition",
-     "Delegation of authority",
-     "Related-party policy",
-     "Management succession plan"
-    ]
-   },
-   "owner": {
-    "name": "Ownership",
-    "q": "Who owns what, who decides, and how can shares move?",
-    "d": "The ownership circle covers shares, voting, dividends and transfer. Under succession law it often changes without anyone deciding it should.",
-    "issues": [
-     "Fragmentation of shares across generations",
-     "Control versus economic rights",
-     "Transfer restrictions and exits",
-     "Interaction with inheritance rules",
-     "Holding structures and waqf"
+    "bands": [
+      {
+        "t": "Foundational",
+        "d": "Governance is largely informal. This is common and not a failure: many successful families operate this way for a generation. The risk lies in transitions."
+      },
+      {
+        "t": "Developing",
+        "d": "Important structures exist but are uneven across the four circles. Aligning them is the main task."
+      },
+      {
+        "t": "Established",
+        "d": "Governance is defined across the four circles. The task now is review, education and renewal."
+      }
     ],
-    "tools": [
-     "Shareholders’ agreement",
-     "Articles of association aligned with the protocol",
-     "Pre-emption, buy-sell and valuation clauses",
-     "Holding or trust-like structures where lawful"
-    ]
-   },
-   "indiv": {
-    "name": "Individuals",
-    "q": "How are each person’s rights, choices and aspirations protected?",
-    "d": "Individuals are not only members of a family or owners of shares. Each has rights, a career, a spouse and a life of their own. Governance that ignores them eventually loses their consent.",
-    "issues": [
-     "Personal agency and freedom to leave",
-     "Women’s rights and recognition",
-     "Next-generation career paths",
-     "Fair treatment of non-active members",
-     "Capacity, health and incapacity"
-    ],
-    "tools": [
-     "Next-generation development plan",
-     "Exit and liquidity mechanisms",
-     "Clear entitlement and remuneration rules",
-     "Individual estate planning coordinated with the family framework"
-    ]
-   }
+    "next": "If you would like to discuss your results in confidence, you may request a family business advisory conversation."
   },
-  "overH": "Where the circles meet",
-  "over": [
-   {
-    "a": "family",
-    "b": "business",
-    "t": "Family employment",
-    "d": "Who may work in the business, on what terms, and who evaluates them."
-   },
-   {
-    "a": "family",
-    "b": "owner",
-    "t": "Inheritance and transfer",
-    "d": "How succession law, gifts and marriages change the shareholder register."
-   },
-   {
-    "a": "business",
-    "b": "owner",
-    "t": "Boards and shareholder rights",
-    "d": "How owners oversee management without running it."
-   },
-   {
-    "a": "indiv",
-    "b": "family",
-    "t": "Belonging and autonomy",
-    "d": "Recognising personal choices without fracturing family unity."
-   },
-   {
-    "a": "indiv",
-    "b": "owner",
-    "t": "Exit and liquidity",
-    "d": "Allowing an owner to leave fairly without destabilising the company."
-   },
-   {
-    "a": "indiv",
-    "b": "business",
-    "t": "Merit and career",
-    "d": "Developing talent, family or not, on transparent criteria."
-   }
-  ]
- },
- "diag": {
-  "title": "Family business governance self-assessment",
-  "lead": "Sixteen questions across the four circles. Answer for your family enterprise as it is today, not as you would like it to be.",
-  "disc": "This tool is educational. Its results are general insights, not a legal opinion, a professional diagnosis or advice on your situation. Your answers stay in your browser and are not sent anywhere.",
-  "scale": [
-   "Not in place",
-   "Informal or partial",
-   "Defined, not consistently applied",
-   "Established and reviewed"
-  ],
-  "groups": [
-   {
-    "k": "family",
-    "qs": [
-     "The family has a shared, written statement of its values and its intentions for the enterprise.",
-     "There is a regular forum (assembly or council) where family matters are discussed separately from business matters.",
-     "Clear rules govern whether and how family members may work in the business.",
-     "There is an agreed process for raising and resolving disagreements before they escalate."
-    ],
-    "lo": "Family matters are probably being managed through goodwill and personal relationships. That works until a death, a marriage or a disagreement tests it. A first step is often a facilitated family conversation leading to a statement of shared intentions.",
-    "mid": "Foundations exist but may depend on a few individuals. Formalising them in a family protocol and setting a rhythm for family meetings makes them durable.",
-    "hi": "The family dimension appears well structured. Periodic review, especially at generational transitions, keeps it relevant."
-   },
-   {
-    "k": "business",
-    "qs": [
-     "The company has a board with defined responsibilities that meets regularly.",
-     "The board includes at least one independent or non-family perspective.",
-     "Roles of owners, directors and managers are clearly distinguished.",
-     "Transactions between the company and family members follow a written policy."
-    ],
-    "lo": "Ownership, direction and management may be merged in the same people and the same conversations. Distinguishing these roles is usually the most practical first governance step.",
-    "mid": "A governance structure exists. The next gains often come from independent perspectives on the board and clear rules for related-party dealings.",
-    "hi": "Business governance appears mature. Attention can shift to board evaluation and to aligning the board with the family framework."
-   },
-   {
-    "k": "owner",
-    "qs": [
-     "A shareholders’ agreement sets out voting, dividends and transfer of shares.",
-     "The company’s legal documents are consistent with the family’s agreed rules.",
-     "Owners understand how inheritance rules will affect shareholding.",
-     "There is an agreed mechanism and valuation method for an owner who wishes to exit."
-    ],
-    "lo": "Ownership may change in ways no one has chosen, through succession rules or personal events. Mapping the current and future shareholding is an essential first step, with qualified legal advice in the relevant jurisdiction.",
-    "mid": "Some ownership rules exist. Checking that the shareholders’ agreement, the articles and the family protocol say the same thing is often revealing.",
-    "hi": "Ownership arrangements appear coherent. Review them whenever laws, family composition or the corporate structure change."
-   },
-   {
-    "k": "indiv",
-    "qs": [
-     "Next-generation members have a development path that includes options outside the business.",
-     "Non-active family members are informed and treated fairly.",
-     "Women in the family have equal access to information, roles and ownership decisions.",
-     "Successors for key leadership and ownership roles have been identified and prepared."
-    ],
-    "lo": "Individual expectations may be unspoken and therefore unmet. Listening to each generation separately, and to women members in particular, often reveals what governance must address.",
-    "mid": "Individuals are considered but not yet in a systematic way. A next-generation plan and a written succession timetable make expectations visible.",
-    "hi": "Individual rights and succession appear well considered. Keep the dialogue open as each person’s circumstances change."
-   }
-  ],
-  "bands": [
-   {
-    "t": "Foundational",
-    "d": "Governance is largely informal. This is common and not a failure: many successful families operate this way for a generation. The risk lies in transitions."
-   },
-   {
-    "t": "Developing",
-    "d": "Important structures exist but are uneven across the four circles. Aligning them is the main task."
-   },
-   {
-    "t": "Established",
-    "d": "Governance is defined across the four circles. The task now is review, education and renewal."
-   }
-  ],
-  "next": "If you would like to discuss your results in confidence, you may request a family business advisory conversation."
- },
- "pages": {
-  "about": {
-   "crumb": "About",
-   "title": "The person behind the expertise",
-   "lead": "A lawyer’s precision, an educator’s patience and a mediator’s ear, applied to the families and institutions that carry a legacy forward.",
-   "blocks": [
-    {
-     "type": "bio",
-     "h": "A practice shaped by two generations",
-     "p": [
-      "Dr. Hania M. Hammoud grew up inside a family enterprise of a particular kind: Hammoud Law Firm, founded in Beirut in 1972 by her father, Mustafa Y. Hammoud (1940 to 2010). As a second-generation lawyer and today the Managing Partner of Hammoud Law Firm in Beirut, she has seen from the inside what she now studies and teaches: that continuity depends as much on relationships, trust and unwritten understandings as on contracts.",
-      "Her doctoral research at the Université de Montréal, completed with honour and distinction, set out to clarify that problem. Her dissertation, “Clearing Away the Legal Mist of the Family Business”, compares how civil law and common law systems understand the family business, an entity that most legal systems do not formally recognise even though it dominates their economies.",
-      "Certified by the Family Firm Institute in family business advising (CFBA) and family wealth advising (CFWA), and certified as a mediator by Saint Joseph University, she brings those strands together in advisory work with business families and in mediation of the disputes that arise between generations, branches and partners.",
-      "She teaches at the American University of Sharjah, where she is Visiting Assistant Professor at the School of Business Administration, and at the Suliman S. Olayan School of Business of the American University of Beirut, where she is EMBA Senior Lecturer in Corporate Governance.",
-      "Canadian-Lebanese, a native Arabic speaker working professionally in English and French, she has worked across Lebanon, the United Arab Emirates, Saudi Arabia, Qatar, Kuwait, Oman and the wider region, and in North American academic settings."
-     ]
+  "pages": {
+    "about": {
+      "crumb": "About",
+      "title": "The person behind the expertise",
+      "lead": "A lawyer’s precision, an educator’s patience and a mediator’s ear, applied to the families and institutions that carry a legacy forward.",
+      "blocks": [
+        {
+          "type": "bio",
+          "h": "A practice shaped by two generations",
+          "p": [
+            "Dr. Hania M. Hammoud grew up inside a family enterprise of a particular kind: Hammoud Law Firm, founded in Beirut in 1972 by her father, Mustafa Y. Hammoud (1940 to 2010). As a second-generation lawyer and today the Managing Partner of Hammoud Law Firm in Beirut, she has seen from the inside what she now studies and teaches: that continuity depends as much on relationships, trust and unwritten understandings as on contracts.",
+            "Her doctoral research at the Université de Montréal, completed with honour and distinction, set out to clarify that problem. Her dissertation, “Clearing Away the Legal Mist of the Family Business”, compares how civil law and common law systems understand the family business, an entity that most legal systems do not formally recognise even though it dominates their economies.",
+            "Certified by the Family Firm Institute in family business advising (CFBA) and family wealth advising (CFWA), and certified as a mediator by Saint Joseph University, she brings those strands together in advisory work with business families and in mediation of the disputes that arise between generations, branches and partners.",
+            "She teaches at the American University of Sharjah, where she is Visiting Assistant Professor at the School of Business Administration, and at the Suliman S. Olayan School of Business of the American University of Beirut, where she is EMBA Senior Lecturer in Corporate Governance.",
+            "Canadian-Lebanese, a native Arabic speaker working professionally in English and French, she has worked across Lebanon, the United Arab Emirates, Saudi Arabia, Qatar, Kuwait, Oman and the wider region, and in North American academic settings."
+          ]
+        },
+        {
+          "type": "vmo",
+          "bg": "dark"
+        },
+        {
+          "type": "q3",
+          "bg": "alt",
+          "items": [
+            {
+              "t": "What she understands",
+              "d": "That in a family enterprise the legal question is rarely only legal. Ownership, family relationships and individual lives shape the answer."
+            },
+            {
+              "t": "The value she brings",
+              "d": "An integrated reading of law, governance and family dynamics, across civil and common law traditions and across cultures."
+            },
+            {
+              "t": "Why engage",
+              "d": "For advice that is legally precise, culturally intelligent and designed to last beyond the current generation."
+            }
+          ]
+        },
+        {
+          "type": "grid",
+          "h": "Philosophy",
+          "items": [
+            {
+              "t": "Clarify complexity",
+              "d": "Make visible the rules a family already lives by, written or not, before redesigning them."
+            },
+            {
+              "t": "Strengthen governance",
+              "d": "Build structures that fit the family’s culture and the applicable law, rather than importing templates."
+            },
+            {
+              "t": "Protect individual agency",
+              "d": "Every family member is also an individual with rights. Durable governance earns their consent."
+            },
+            {
+              "t": "Facilitate dialogue",
+              "d": "Most governance failures are communication failures first. Structured dialogue comes before structure."
+            },
+            {
+              "t": "Nurture legacy",
+              "d": "The aim is continuity across generations: of the enterprise, of family relationships and of shared values."
+            }
+          ]
+        },
+        {
+          "type": "timeline",
+          "bg": "alt",
+          "h": "Selected milestones",
+          "items": [
+            {
+              "y": "1972",
+              "t": "Hammoud Law Firm founded",
+              "d": "The family law practice in which Dr. Hammoud is the second generation."
+            },
+            {
+              "y": "1996",
+              "t": "Managing Partner, Hammoud Law Firm",
+              "d": "Takes the lead of the family law firm in Beirut, where she later heads the Family Business and Wealth Division."
+            },
+            {
+              "y": "1995",
+              "t": "LL.B., Lebanese University",
+              "d": "Begins teaching law in technical and vocational education (1995 to 2006), co-authoring a new law curriculum."
+            },
+            {
+              "y": "2007",
+              "t": "LL.M. in Business Law, high honours",
+              "d": "Lebanese University. Thesis on the legal risk of banking credit."
+            },
+            {
+              "y": "2013–14",
+              "t": "CFBA and CFWA",
+              "d": "Family Firm Institute certifications in family business and family wealth advising."
+            },
+            {
+              "y": "2017",
+              "t": "Doctor of Laws (LL.D.)",
+              "d": "Université de Montréal, with honour and distinction. Same year: speaker at the 1st International Conference on Family Business and Entrepreneurship, Bali."
+            },
+            {
+              "y": "2017–20",
+              "t": "National Commission for Lebanese Women",
+              "d": "Executive Board Member and Treasurer; legal committee work on nationality, child marriage and sexual harassment legislation."
+            },
+            {
+              "y": "2020",
+              "t": "Usuluna",
+              "d": "Center for Family, Family Enterprises and Wealth, founded by Dr. Hammoud in May 2020; Executive Director."
+            },
+            {
+              "y": "2021",
+              "t": "AUB Executive MBA",
+              "d": "Begins lecturing in Corporate Governance at the Suliman S. Olayan School of Business."
+            },
+            {
+              "y": "2022",
+              "t": "Ardi Ardak S.A.L.",
+              "d": "Executive Board Member and Board Secretary of an agricultural social enterprise."
+            },
+            {
+              "y": "2023",
+              "t": "Mediation and Tasweya",
+              "d": "Certificate in Mediation, Saint Joseph University; Tasweya mediation and conciliation initiative established."
+            },
+            {
+              "y": "2025",
+              "t": "American University of Sharjah",
+              "d": "Visiting Assistant Professor, School of Business Administration."
+            }
+          ]
+        },
+        {
+          "type": "grid",
+          "h": "Qualifications and certifications",
+          "items": [
+            {
+              "t": "Doctor of Laws (LL.D.)",
+              "d": "Civil and common law, Université de Montréal"
+            },
+            {
+              "t": "LL.M. in Business Law",
+              "d": "Lebanese University, high honours"
+            },
+            {
+              "t": "LL.B.",
+              "d": "Lebanese University"
+            },
+            {
+              "t": "CFBA and CFWA",
+              "d": "Family Firm Institute"
+            },
+            {
+              "t": "Certificate in Mediation",
+              "d": "Saint Joseph University"
+            },
+            {
+              "t": "Technology Transfer and IP",
+              "d": "Berytech and EBN, 2024"
+            },
+            {
+              "t": "Trade and Security",
+              "d": "UNITAR and FAO, 2024"
+            },
+            {
+              "t": "Arbitration as ADR",
+              "d": "Chamber of Commerce, Industry and Agriculture of Beirut and Mount Lebanon"
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "bg": "dark",
+          "items": [
+            {
+              "k": "ui.cvLink",
+              "to": "cv"
+            },
+            {
+              "k": "ui.boardLink",
+              "to": "board",
+              "ghost": 1
+            },
+            {
+              "k": "ui.nav.services",
+              "to": "services",
+              "ghost": 1
+            }
+          ]
+        }
+      ]
     },
-    {
-     "type": "vmo",
-     "bg": "dark"
+    "family": {
+      "crumb": "Family enterprise",
+      "title": "Family business and wealth governance",
+      "lead": "For business families who want their enterprise, their wealth and their relationships to outlast the current generation.",
+      "blocks": [
+        {
+          "type": "q3",
+          "items": [
+            {
+              "t": "What is often overlooked",
+              "d": "Governance documents fail when they ignore how the family really decides. The informal system has to be understood before the formal one is designed."
+            },
+            {
+              "t": "What she brings",
+              "d": "Legal, governance and relational expertise in one engagement, sensitive to regional law, including inheritance rules and waqf."
+            },
+            {
+              "t": "Why engage",
+              "d": "Because the best time to design governance is before a transition or a dispute makes it urgent."
+            }
+          ]
+        },
+        {
+          "type": "eco",
+          "bg": "alt"
+        },
+        {
+          "type": "grid",
+          "h": "Advisory areas",
+          "items": [
+            {
+              "t": "Family governance",
+              "d": "Family assemblies, councils and committees: who meets, about what, and with what authority."
+            },
+            {
+              "t": "Family constitutions and protocols",
+              "d": "A written expression of values, rules and procedures, aligned with the company’s legal documents."
+            },
+            {
+              "t": "Ownership and control",
+              "d": "Voting, dividends, transfer and exit, and how they interact with succession law."
+            },
+            {
+              "t": "Succession and continuity",
+              "d": "Leadership and ownership succession treated as a multi-year process, not a single event."
+            },
+            {
+              "t": "Family wealth governance",
+              "d": "Governance of shared assets and family structures. Dr. Hammoud does not provide investment or financial planning advice."
+            },
+            {
+              "t": "Restructuring",
+              "d": "Reorganising family holdings, branches and entities when the family or the business has outgrown its structure."
+            },
+            {
+              "t": "Next generation",
+              "d": "Family employment policies, development paths and preparation for responsible ownership."
+            },
+            {
+              "t": "Women in family enterprises",
+              "d": "Recognising contribution, securing rights and opening governance roles."
+            },
+            {
+              "t": "Family and business boundaries",
+              "d": "Separating household and company finances, roles and decisions."
+            },
+            {
+              "t": "Informal arrangements",
+              "d": "Identifying unwritten rules and verbal promises, and deciding which to formalise."
+            },
+            {
+              "t": "Conflict prevention",
+              "d": "Procedures that let disagreements surface early and be resolved fairly."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "bg": "dark",
+          "h": "How an engagement unfolds",
+          "items": [
+            {
+              "t": "Listen and map",
+              "d": "Confidential conversations with family members and leaders, across generations and branches."
+            },
+            {
+              "t": "Read the four circles",
+              "d": "A structured review of family, business, ownership and individual issues, including existing legal documents."
+            },
+            {
+              "t": "Design together",
+              "d": "Options discussed with the family, with explanation of legal implications in the relevant jurisdiction."
+            },
+            {
+              "t": "Formalise",
+              "d": "Protocol, policies and, where needed, legal documents prepared through the appropriate legal channel."
+            },
+            {
+              "t": "Accompany and review",
+              "d": "Support for first meetings, education for the next generation and periodic review."
+            }
+          ]
+        },
+        {
+          "type": "grid",
+          "h": "Family advisory",
+          "intro": "Business families are families first. Advisory work also covers the family relationships and personal planning that shape the enterprise.",
+          "items": [
+            {
+              "t": "Marital and parental relations",
+              "d": "How marriage, divorce, guardianship and parental responsibilities affect family members’ positions and the enterprise."
+            },
+            {
+              "t": "Inheritance planning",
+              "d": "Anticipating how succession rules will apply and coordinating lawful arrangements with the family’s intentions."
+            },
+            {
+              "t": "Family wealth guidance",
+              "d": "Governance of shared family assets, decision rules and transfer across generations. No investment or portfolio advice is given."
+            },
+            {
+              "t": "Estate and exit planning",
+              "d": "Orderly exit for owners who wish to leave, and estate plans that protect beneficiaries and continuity."
+            },
+            {
+              "t": "Family employment and entitlement",
+              "d": "Fair rules for working in the business, remuneration and benefits for active and non-active members."
+            },
+            {
+              "t": "Next-generation preparation",
+              "d": "Education, development paths and responsible ownership for heirs and successors."
+            }
+          ]
+        },
+        {
+          "type": "grid",
+          "bg": "alt",
+          "h": "Credentials in family enterprise",
+          "items": [
+            {
+              "t": "CFBA, 2013",
+              "d": "Certificate in Family Business Advising, Family Firm Institute, USA."
+            },
+            {
+              "t": "CFWA, 2014",
+              "d": "Certificate in Family Wealth Advising, Family Firm Institute, USA."
+            },
+            {
+              "t": "GEN Scholarship, 2013",
+              "d": "Global Education Network scholarship, Family Firm Institute and Business Families Foundation."
+            },
+            {
+              "t": "Doctoral research",
+              "d": "LL.D. dissertation “Clearing Away the Legal Mist of the Family Business”, Université de Montréal; doctoral consortium at the Family Enterprise Research Conference, 2011."
+            },
+            {
+              "t": "Family Business and Wealth Division",
+              "d": "Head of the division at Hammoud Law Firm, a second-generation family firm."
+            },
+            {
+              "t": "Usuluna",
+              "d": "Founder and Executive Director of Usuluna, Center for Family, Family Enterprises and Wealth (2020)."
+            }
+          ]
+        },
+        {
+          "type": "timeline",
+          "h": "Family enterprise research and engagement",
+          "items": [
+            {
+              "y": "2025",
+              "t": "Catalyst of Growth case studies",
+              "d": "Session on family business evolution and the family business ecosystem, OSB, AUB; case studies from interviews with founders, successors and governance officers."
+            },
+            {
+              "y": "2023",
+              "t": "Resilience of Lebanese family businesses during crises",
+              "d": "Organising committee member of the roundtable, OSB, AUB and FBN Levant."
+            },
+            {
+              "y": "2022",
+              "t": "The Role of Women in Family Business",
+              "d": "Speaker, National Center for Family Enterprises, Saudi Arabia."
+            },
+            {
+              "y": "2019",
+              "t": "Women in Family Business: Navigating Legal Rights and Family Dynamics",
+              "d": "Study and presentation, Arab Women Organization (Arabic)."
+            },
+            {
+              "y": "2019",
+              "t": "The Challenges of Family Businesses: Source of Conflicts",
+              "d": "Television guest, Bala Toul Sire, Future TV."
+            },
+            {
+              "y": "2018",
+              "t": "Women in family business, between legal right and family duties",
+              "d": "Speaker, Arab Women Organization, Muscat; and the economic and social impact of family businesses, Beirut."
+            },
+            {
+              "y": "2017",
+              "t": "The Legal Taxonomy of the Family Business",
+              "d": "Speaker, 1st International Conference on Family Business and Entrepreneurship, Bali; and Resilient Women, UNIDO, Beirut."
+            },
+            {
+              "y": "2013",
+              "t": "Mentor to family businesses",
+              "d": "Blessing Foundation, Beirut; and startups and family businesses, Futurpreneur, Montreal (2016)."
+            }
+          ]
+        },
+        {
+          "type": "glossary",
+          "bg": "alt",
+          "h": "Governance terminology",
+          "items": [
+            {
+              "t": "Family constitution (family protocol)",
+              "d": "A document in which a business family sets out its shared values, its intentions for the enterprise and the rules and bodies through which family, business and ownership matters are decided. Its legal force depends on the jurisdiction and on how it is reflected in binding documents such as the articles and a shareholders’ agreement."
+            },
+            {
+              "t": "Family assembly",
+              "d": "A forum of all adult family members, usually meeting once or twice a year, to share information, discuss values and elect representatives."
+            },
+            {
+              "t": "Family council",
+              "d": "A smaller representative body that acts for the family between assemblies, prepares policies and liaises with the board."
+            },
+            {
+              "t": "Shareholders’ agreement",
+              "d": "A contract between owners that regulates voting, dividends, transfer of shares, deadlock and exit. It binds the parties and is the main legal tool to give effect to the family’s ownership rules."
+            },
+            {
+              "t": "Succession plan",
+              "d": "A written, staged plan for transferring leadership and ownership, with timelines, selection criteria and the role of the outgoing generation."
+            },
+            {
+              "t": "Independent director",
+              "d": "A board member with no family, ownership or business ties that could compromise objective judgement."
+            },
+            {
+              "t": "Related-party transaction",
+              "d": "A dealing between the company and a family member, owner or entity linked to them. Governance requires disclosure and approval rules."
+            },
+            {
+              "t": "Waqf",
+              "d": "An Islamic endowment in which an asset is dedicated permanently and its benefits allocated to designated beneficiaries or purposes. Its availability and rules depend on the applicable law."
+            },
+            {
+              "t": "Mediation",
+              "d": "A voluntary, confidential process in which a neutral mediator helps parties clarify interests and reach their own agreement."
+            },
+            {
+              "t": "Conciliation",
+              "d": "A process close to mediation in which the neutral may propose terms of settlement to the parties."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "p": "Advisory engagements concern governance, structure and process. Where an engagement requires legal documents or legal opinions, these are provided through Hammoud Law Firm or, for other jurisdictions, with appropriately licensed local counsel. Dr. Hammoud does not act as a financial planner, investment manager or investment adviser."
+        },
+        {
+          "type": "cta",
+          "h": "Assess where your family stands",
+          "p": "The self-assessment gives an educational picture across the four circles in about ten minutes.",
+          "btn": "Take the self-assessment",
+          "to": "diagnostic"
+        }
+      ]
     },
-    {
-     "type": "q3",
-     "bg": "alt",
-     "items": [
-      {
-       "t": "What she understands",
-       "d": "That in a family enterprise the legal question is rarely only legal. Ownership, family relationships and individual lives shape the answer."
-      },
-      {
-       "t": "The value she brings",
-       "d": "An integrated reading of law, governance and family dynamics, across civil and common law traditions and across cultures."
-      },
-      {
-       "t": "Why engage",
-       "d": "For advice that is legally precise, culturally intelligent and designed to last beyond the current generation."
-      }
-     ]
-    },
-    {
-     "type": "grid",
-     "h": "Philosophy",
-     "items": [
-      {
-       "t": "Clarify complexity",
-       "d": "Make visible the rules a family already lives by, written or not, before redesigning them."
-      },
-      {
-       "t": "Strengthen governance",
-       "d": "Build structures that fit the family’s culture and the applicable law, rather than importing templates."
-      },
-      {
-       "t": "Protect individual agency",
-       "d": "Every family member is also an individual with rights. Durable governance earns their consent."
-      },
-      {
-       "t": "Facilitate dialogue",
-       "d": "Most governance failures are communication failures first. Structured dialogue comes before structure."
-      },
-      {
-       "t": "Nurture legacy",
-       "d": "The aim is continuity across generations: of the enterprise, of family relationships and of shared values."
-      }
-     ]
-    },
-    {
-     "type": "timeline",
-     "bg": "alt",
-     "h": "Selected milestones",
-     "items": [
-      {
-       "y": "1972",
-       "t": "Hammoud Law Firm founded",
-       "d": "The family law practice in which Dr. Hammoud is the second generation."
-      },
-      {
-       "y": "1996",
-       "t": "Managing Partner, Hammoud Law Firm",
-       "d": "Takes the lead of the family law firm in Beirut, where she later heads the Family Business and Wealth Division."
-      },
-      {
-       "y": "1995",
-       "t": "LL.B., Lebanese University",
-       "d": "Begins teaching law in technical and vocational education (1995 to 2006), co-authoring a new law curriculum."
-      },
-      {
-       "y": "2007",
-       "t": "LL.M. in Business Law, high honours",
-       "d": "Lebanese University. Thesis on the legal risk of banking credit."
-      },
-      {
-       "y": "2013–14",
-       "t": "CFBA and CFWA",
-       "d": "Family Firm Institute certifications in family business and family wealth advising."
-      },
-      {
-       "y": "2017",
-       "t": "Doctor of Laws (LL.D.)",
-       "d": "Université de Montréal, with honour and distinction. Same year: speaker at the 1st International Conference on Family Business and Entrepreneurship, Bali."
-      },
-      {
-       "y": "2017–20",
-       "t": "National Commission for Lebanese Women",
-       "d": "Executive Board Member and Treasurer; legal committee work on nationality, child marriage and sexual harassment legislation."
-      },
-      {
-       "y": "2020",
-       "t": "Usuluna",
-       "d": "Center for Family, Family Enterprises and Wealth, founded by Dr. Hammoud in May 2020; Executive Director."
-      },
-      {
-       "y": "2021",
-       "t": "AUB Executive MBA",
-       "d": "Begins lecturing in Corporate Governance at the Suliman S. Olayan School of Business."
-      },
-      {
-       "y": "2022",
-       "t": "Ardi Ardak S.A.L.",
-       "d": "Executive Board Member and Board Secretary of an agricultural social enterprise."
-      },
-      {
-       "y": "2023",
-       "t": "Mediation and Tasweya",
-       "d": "Certificate in Mediation, Saint Joseph University; Tasweya mediation and conciliation initiative established."
-      },
-      {
-       "y": "2025",
-       "t": "American University of Sharjah",
-       "d": "Visiting Assistant Professor, School of Business Administration."
-      }
-     ]
-    },
-    {
-     "type": "grid",
-     "h": "Qualifications and certifications",
-     "items": [
-      {
-       "t": "Doctor of Laws (LL.D.)",
-       "d": "Civil and common law, Université de Montréal"
-      },
-      {
-       "t": "LL.M. in Business Law",
-       "d": "Lebanese University, high honours"
-      },
-      {
-       "t": "LL.B.",
-       "d": "Lebanese University"
-      },
-      {
-       "t": "CFBA and CFWA",
-       "d": "Family Firm Institute"
-      },
-      {
-       "t": "Certificate in Mediation",
-       "d": "Saint Joseph University"
-      },
-      {
-       "t": "Technology Transfer and IP",
-       "d": "Berytech and EBN, 2024"
-      },
-      {
-       "t": "Trade and Security",
-       "d": "UNITAR and FAO, 2024"
-      },
-      {
-       "t": "Arbitration as ADR",
-       "d": "Chamber of Commerce, Industry and Agriculture of Beirut and Mount Lebanon"
-      }
-     ]
-    },
-    {
-     "type": "links",
-     "bg": "dark",
-     "items": [
-      {
-       "k": "ui.cvLink",
-       "to": "cv"
-      },
-      {
-       "k": "ui.boardLink",
-       "to": "board",
-       "ghost": 1
-      },
-      {
-       "k": "ui.nav.services",
-       "to": "services",
-       "ghost": 1
-      }
-     ]
-    }
-   ]
-  },
-  "family": {
-   "crumb": "Family enterprise",
-   "title": "Family business and wealth governance",
-   "lead": "For business families who want their enterprise, their wealth and their relationships to outlast the current generation.",
-   "blocks": [
-    {
-     "type": "q3",
-     "items": [
-      {
-       "t": "What is often overlooked",
-       "d": "Governance documents fail when they ignore how the family really decides. The informal system has to be understood before the formal one is designed."
-      },
-      {
-       "t": "What she brings",
-       "d": "Legal, governance and relational expertise in one engagement, sensitive to regional law, including inheritance rules and waqf."
-      },
-      {
-       "t": "Why engage",
-       "d": "Because the best time to design governance is before a transition or a dispute makes it urgent."
-      }
-     ]
-    },
-    {
-     "type": "eco",
-     "bg": "alt"
-    },
-    {
-     "type": "grid",
-     "h": "Advisory areas",
-     "items": [
-      {
-       "t": "Family governance",
-       "d": "Family assemblies, councils and committees: who meets, about what, and with what authority."
-      },
-      {
-       "t": "Family constitutions and protocols",
-       "d": "A written expression of values, rules and procedures, aligned with the company’s legal documents."
-      },
-      {
-       "t": "Ownership and control",
-       "d": "Voting, dividends, transfer and exit, and how they interact with succession law."
-      },
-      {
-       "t": "Succession and continuity",
-       "d": "Leadership and ownership succession treated as a multi-year process, not a single event."
-      },
-      {
-       "t": "Family wealth governance",
-       "d": "Governance of shared assets and family structures. Dr. Hammoud does not provide investment or financial planning advice."
-      },
-      {
-       "t": "Restructuring",
-       "d": "Reorganising family holdings, branches and entities when the family or the business has outgrown its structure."
-      },
-      {
-       "t": "Next generation",
-       "d": "Family employment policies, development paths and preparation for responsible ownership."
-      },
-      {
-       "t": "Women in family enterprises",
-       "d": "Recognising contribution, securing rights and opening governance roles."
-      },
-      {
-       "t": "Family and business boundaries",
-       "d": "Separating household and company finances, roles and decisions."
-      },
-      {
-       "t": "Informal arrangements",
-       "d": "Identifying unwritten rules and verbal promises, and deciding which to formalise."
-      },
-      {
-       "t": "Conflict prevention",
-       "d": "Procedures that let disagreements surface early and be resolved fairly."
-      }
-     ]
-    },
-    {
-     "type": "steps",
-     "bg": "dark",
-     "h": "How an engagement unfolds",
-     "items": [
-      {
-       "t": "Listen and map",
-       "d": "Confidential conversations with family members and leaders, across generations and branches."
-      },
-      {
-       "t": "Read the four circles",
-       "d": "A structured review of family, business, ownership and individual issues, including existing legal documents."
-      },
-      {
-       "t": "Design together",
-       "d": "Options discussed with the family, with explanation of legal implications in the relevant jurisdiction."
-      },
-      {
-       "t": "Formalise",
-       "d": "Protocol, policies and, where needed, legal documents prepared through the appropriate legal channel."
-      },
-      {
-       "t": "Accompany and review",
-       "d": "Support for first meetings, education for the next generation and periodic review."
-      }
-     ]
-    },
-    {
-     "type": "grid",
-     "h": "Family advisory",
-     "intro": "Business families are families first. Advisory work also covers the family relationships and personal planning that shape the enterprise.",
-     "items": [
-      {
-       "t": "Marital and parental relations",
-       "d": "How marriage, divorce, guardianship and parental responsibilities affect family members’ positions and the enterprise."
-      },
-      {
-       "t": "Inheritance planning",
-       "d": "Anticipating how succession rules will apply and coordinating lawful arrangements with the family’s intentions."
-      },
-      {
-       "t": "Family wealth guidance",
-       "d": "Governance of shared family assets, decision rules and transfer across generations. No investment or portfolio advice is given."
-      },
-      {
-       "t": "Estate and exit planning",
-       "d": "Orderly exit for owners who wish to leave, and estate plans that protect beneficiaries and continuity."
-      },
-      {
-       "t": "Family employment and entitlement",
-       "d": "Fair rules for working in the business, remuneration and benefits for active and non-active members."
-      },
-      {
-       "t": "Next-generation preparation",
-       "d": "Education, development paths and responsible ownership for heirs and successors."
-      }
-     ]
-    },
-    {
-     "type": "grid",
-     "bg": "alt",
-     "h": "Credentials in family enterprise",
-     "items": [
-      {
-       "t": "CFBA, 2013",
-       "d": "Certificate in Family Business Advising, Family Firm Institute, USA."
-      },
-      {
-       "t": "CFWA, 2014",
-       "d": "Certificate in Family Wealth Advising, Family Firm Institute, USA."
-      },
-      {
-       "t": "GEN Scholarship, 2013",
-       "d": "Global Education Network scholarship, Family Firm Institute and Business Families Foundation."
-      },
-      {
-       "t": "Doctoral research",
-       "d": "LL.D. dissertation “Clearing Away the Legal Mist of the Family Business”, Université de Montréal; doctoral consortium at the Family Enterprise Research Conference, 2011."
-      },
-      {
-       "t": "Family Business and Wealth Division",
-       "d": "Head of the division at Hammoud Law Firm, a second-generation family firm."
-      },
-      {
-       "t": "Usuluna",
-       "d": "Founder and Executive Director of Usuluna, Center for Family, Family Enterprises and Wealth (2020)."
-      }
-     ]
-    },
-    {
-     "type": "timeline",
-     "h": "Family enterprise research and engagement",
-     "items": [
-      {
-       "y": "2025",
-       "t": "Catalyst of Growth case studies",
-       "d": "Session on family business evolution and the family business ecosystem, OSB, AUB; case studies from interviews with founders, successors and governance officers."
-      },
-      {
-       "y": "2023",
-       "t": "Resilience of Lebanese family businesses during crises",
-       "d": "Organising committee member of the roundtable, OSB, AUB and FBN Levant."
-      },
-      {
-       "y": "2022",
-       "t": "The Role of Women in Family Business",
-       "d": "Speaker, National Center for Family Enterprises, Saudi Arabia."
-      },
-      {
-       "y": "2019",
-       "t": "Women in Family Business: Navigating Legal Rights and Family Dynamics",
-       "d": "Study and presentation, Arab Women Organization (Arabic)."
-      },
-      {
-       "y": "2019",
-       "t": "The Challenges of Family Businesses: Source of Conflicts",
-       "d": "Television guest, Bala Toul Sire, Future TV."
-      },
-      {
-       "y": "2018",
-       "t": "Women in family business, between legal right and family duties",
-       "d": "Speaker, Arab Women Organization, Muscat; and the economic and social impact of family businesses, Beirut."
-      },
-      {
-       "y": "2017",
-       "t": "The Legal Taxonomy of the Family Business",
-       "d": "Speaker, 1st International Conference on Family Business and Entrepreneurship, Bali; and Resilient Women, UNIDO, Beirut."
-      },
-      {
-       "y": "2013",
-       "t": "Mentor to family businesses",
-       "d": "Blessing Foundation, Beirut; and startups and family businesses, Futurpreneur, Montreal (2016)."
-      }
-     ]
-    },
-    {
-     "type": "glossary",
-     "bg": "alt",
-     "h": "Governance terminology",
-     "items": [
-      {
-       "t": "Family constitution (family protocol)",
-       "d": "A document in which a business family sets out its shared values, its intentions for the enterprise and the rules and bodies through which family, business and ownership matters are decided. Its legal force depends on the jurisdiction and on how it is reflected in binding documents such as the articles and a shareholders’ agreement."
-      },
-      {
-       "t": "Family assembly",
-       "d": "A forum of all adult family members, usually meeting once or twice a year, to share information, discuss values and elect representatives."
-      },
-      {
-       "t": "Family council",
-       "d": "A smaller representative body that acts for the family between assemblies, prepares policies and liaises with the board."
-      },
-      {
-       "t": "Shareholders’ agreement",
-       "d": "A contract between owners that regulates voting, dividends, transfer of shares, deadlock and exit. It binds the parties and is the main legal tool to give effect to the family’s ownership rules."
-      },
-      {
-       "t": "Succession plan",
-       "d": "A written, staged plan for transferring leadership and ownership, with timelines, selection criteria and the role of the outgoing generation."
-      },
-      {
-       "t": "Independent director",
-       "d": "A board member with no family, ownership or business ties that could compromise objective judgement."
-      },
-      {
-       "t": "Related-party transaction",
-       "d": "A dealing between the company and a family member, owner or entity linked to them. Governance requires disclosure and approval rules."
-      },
-      {
-       "t": "Waqf",
-       "d": "An Islamic endowment in which an asset is dedicated permanently and its benefits allocated to designated beneficiaries or purposes. Its availability and rules depend on the applicable law."
-      },
-      {
-       "t": "Mediation",
-       "d": "A voluntary, confidential process in which a neutral mediator helps parties clarify interests and reach their own agreement."
-      },
-      {
-       "t": "Conciliation",
-       "d": "A process close to mediation in which the neutral may propose terms of settlement to the parties."
-      }
-     ]
-    },
-    {
-     "type": "note",
-     "p": "Advisory engagements concern governance, structure and process. Where an engagement requires legal documents or legal opinions, these are provided through Hammoud Law Firm or, for other jurisdictions, with appropriately licensed local counsel. Dr. Hammoud does not act as a financial planner, investment manager or investment adviser."
-    },
-    {
-     "type": "cta",
-     "h": "Assess where your family stands",
-     "p": "The self-assessment gives an educational picture across the four circles in about ten minutes.",
-     "btn": "Take the self-assessment",
-     "to": "diagnostic"
-    }
-   ]
-  },
-  "legal": {
-   "crumb": "Legal practice",
-   "title": "Legal practice",
-   "lead": "Legal counsel for families, enterprises and institutions, provided through Hammoud Law Firm.",
-   "blocks": [
-    {
-     "type": "note",
-     "p": "This is Dr. Hammoud’s personal professional website. Legal services are provided through Hammoud Law Firm, a separate law practice with its own institutional identity, engagement terms and professional obligations. Dr. Hammoud is admitted to the Beirut Bar Association. Legal representation and legal opinions are subject to the professional regulations of the jurisdiction concerned. Admission in one jurisdiction does not authorise practice in another; cross-border matters are handled with appropriately licensed local counsel."
-    },
-    {
-     "type": "grid",
-     "h": "Hammoud Law Firm",
-     "items": [
-      {
-       "t": "Hammoud Law Firm, Beirut",
-       "d": "Advocacy and consultancy since 1972. Litigation, advisory and corporate, mediation and ADR, family business and wealth, immigration to Canada, and translation. 8th Floor, Sawaya Center, Mar Elias Street, Beirut. info@hammoudlawfirm.com",
-       "href": "https://hammoudlawfirm.com"
-      }
-     ]
-    },
-    {
-     "type": "grid",
-     "h": "Areas of legal practice",
-     "items": [
-      {
-       "t": "Family business law",
-       "d": "The legal architecture of family enterprises, from protocols to corporate documents."
-      },
-      {
-       "t": "Corporate and commercial law",
-       "d": "Company formation, governance documents and commercial contracts."
-      },
-      {
-       "t": "Structuring and restructuring",
-       "d": "Holding structures, reorganisations and separation of branches or activities."
-      },
-      {
-       "t": "Shareholder and partnership arrangements",
-       "d": "Agreements on control, transfer, deadlock and exit."
-      },
-      {
-       "t": "Succession and estate matters",
-       "d": "Legal aspects of inheritance and intergenerational transfer, coordinated with governance."
-      },
-      {
-       "t": "Wealth ownership structures",
-       "d": "Legal ownership structures for family assets, without investment advice."
-      },
-      {
-       "t": "Intellectual property and technology transfer",
-       "d": "Registration, protection, licensing and commercialisation."
-      },
-      {
-       "t": "Real estate",
-       "d": "Property transactions, co-ownership and family real estate."
-      },
-      {
-       "t": "Agriculture and agribusiness",
-       "d": "Land tenure, leasing, sharecropping and agribusiness structures."
-      },
-      {
-       "t": "Waqf and institutional structures",
-       "d": "Endowments and institutional vehicles where the applicable law permits."
-      },
-      {
-       "t": "Immigration",
-       "d": "Legal matters relating to residence and mobility of families and professionals."
-      },
-      {
-       "t": "Legal risk and contracts",
-       "d": "Contract design and legal risk prevention."
-      }
-     ]
-    },
-    {
-     "type": "q3",
-     "bg": "alt",
-     "items": [
-      {
-       "t": "What is often overlooked",
-       "d": "A company’s articles, a shareholders’ agreement and a family protocol often contradict each other. Courts apply the legal documents."
-      },
-      {
-       "t": "What she brings",
-       "d": "Over two decades of legal practice combined with doctoral research on the family business in civil and common law."
-      },
-      {
-       "t": "Why engage",
-       "d": "To make sure the family’s intentions are legally effective in the jurisdictions that matter."
-      }
-     ]
-    },
-    {
-     "type": "cta",
-     "bg": "dark",
-     "h": "Legal inquiries",
-     "p": "Legal inquiries are routed to Hammoud Law Firm, which carries out a conflict check before any engagement. Please do not send confidential details in a first message.",
-     "btn": "Send a legal inquiry",
-     "to": "contact"
-    }
-   ]
-  },
-  "mediation": {
-   "crumb": "Mediation",
-   "title": "Mediation and conflict resolution",
-   "lead": "A structured, confidential process for preserving relationships, clarifying interests and reaching durable agreements.",
-   "blocks": [
-    {
-     "type": "q3",
-     "items": [
-      {
-       "t": "What is often overlooked",
-       "d": "In family enterprises the dispute is rarely about the presenting issue. Shares, salaries and seats on a board often carry questions of recognition and fairness."
-      },
-      {
-       "t": "What she brings",
-       "d": "A certified mediator who also understands the legal and governance structures behind the conflict, and the cultural codes of the region."
-      },
-      {
-       "t": "Why engage",
-       "d": "Litigation decides who wins. Mediation lets families and partners decide how they will continue."
-      }
-     ]
-    },
-    {
-     "type": "grid",
-     "bg": "alt",
-     "h": "Mediation areas",
-     "items": [
-      {
-       "t": "Family business mediation",
-       "d": "Disputes among family owners, managers and branches."
-      },
-      {
-       "t": "Intergenerational disputes",
-       "d": "Founders and successors, timing, roles and recognition."
-      },
-      {
-       "t": "Shareholder conflicts",
-       "d": "Deadlock, dividends, information and exit."
-      },
-      {
-       "t": "Partnership disputes",
-       "d": "Disagreements between business partners, family or not."
-      },
-      {
-       "t": "Preventive conflict management",
-       "d": "Dispute resolution clauses and early-warning procedures in protocols."
-      },
-      {
-       "t": "Conciliation and structured dialogue",
-       "d": "Facilitated conversations before positions harden."
-      },
-      {
-       "t": "Cross-cultural approaches",
-       "d": "Processes adapted to Arab, francophone and anglophone contexts and to mixed families."
-      }
-     ]
-    },
-    {
-     "type": "steps",
-     "h": "The mediation process",
-     "items": [
-      {
-       "t": "Intake",
-       "d": "Separate confidential conversations and agreement on the process."
-      },
-      {
-       "t": "Clarifying interests",
-       "d": "Moving from positions to underlying needs and concerns."
-      },
-      {
-       "t": "Generating options",
-       "d": "Exploring solutions that fit the family, the business and each individual."
-      },
-      {
-       "t": "Agreement",
-       "d": "A written settlement, with independent legal advice for each party where appropriate."
-      },
-      {
-       "t": "Follow-up",
-       "d": "Governance changes that prevent the same dispute from returning."
-      }
-     ]
-    },
-    {
-     "type": "text",
-     "bg": "dark",
-     "h": "Tasweya",
-     "p": [
-      "Tasweya is a mediation and conciliation initiative established in 2023. Dr. Hammoud’s mediation work can be conducted through Tasweya where appropriate. Tasweya has its own institutional identity; this website describes it for information and does not speak on its behalf."
-     ]
-    },
-    {
-     "type": "note",
-     "p": "A mediator is neutral and does not provide legal advice to any party. Dr. Hammoud does not act as lawyer for any party in a matter she mediates, and Hammoud Law Firm does not take on a matter in which she has acted as mediator, subject to the applicable professional rules."
-    },
-    {
-     "type": "cta",
-     "h": "Request a confidential mediation conversation",
-     "p": "Describe the nature of the situation in general terms. Details are discussed only once a confidential setting is agreed.",
-     "btn": "Request mediation",
-     "to": "contact"
-    }
-   ]
-  },
-  "academia": {
-   "crumb": "Academia",
-   "title": "Academia and education",
-   "lead": "Teaching the law and governance of business to undergraduates, executives and practitioners.",
-   "blocks": [
-    {
-     "type": "grid",
-     "h": "University teaching",
-     "items": [
-      {
-       "t": "American University of Sharjah",
-       "d": "Visiting Assistant Professor, School of Business Administration. Business Law and Legal Environment; Business Ethics and Social Responsibility. Case-based teaching on contracts, governance, IP, employment, ESG and AI governance."
-      },
-      {
-       "t": "American University of Beirut",
-       "d": "EMBA Senior Lecturer in Corporate Governance, Suliman S. Olayan School of Business (since 2021)."
-      },
-      {
-       "t": "Earlier teaching",
-       "d": "Law lecturer, coordinator and guidance counsellor in technical and vocational education in Lebanon (1995 to 2006); co-author of a new law curriculum."
-      }
-     ]
-    },
-    {
-     "type": "grid",
-     "bg": "alt",
-     "h": "Executive education and training",
-     "items": [
-      {
-       "t": "Catalyst of Growth",
-       "d": "OSB, AUB (2025). Family business evolution and ecosystem; original case studies."
-      },
-      {
-       "t": "Qudwa: legalising and registering startups",
-       "d": "OSB, AUB (2025). Four-day legal intensive for women entrepreneurs."
-      },
-      {
-       "t": "Agricultural land tenure",
-       "d": "CARE International, BASATINE project (2025). Three-day workshop on tenure contracts, negotiation and conflict resolution."
-      },
-      {
-       "t": "Trademarks and restructuring",
-       "d": "ESDU, FAFS, AUB (2021)."
-      },
-      {
-       "t": "Training of trainers",
-       "d": "AUB FAFS (2020). Legal status and registration for SMEs."
-      }
-     ]
-    },
-    {
-     "type": "grid",
-     "h": "Teaching themes",
-     "items": [
-      {
-       "t": "Business law and the legal environment",
-       "d": ""
-      },
-      {
-       "t": "Business ethics and social responsibility",
-       "d": ""
-      },
-      {
-       "t": "Corporate governance",
-       "d": ""
-      },
-      {
-       "t": "Family business governance",
-       "d": ""
-      },
-      {
-       "t": "Legal aspects of family enterprises",
-       "d": ""
-      },
-      {
-       "t": "Ethics, sustainability and responsible business",
-       "d": ""
-      }
-     ]
-    },
-    {
-     "type": "q3",
-     "bg": "dark",
-     "items": [
-      {
-       "t": "What is often overlooked",
-       "d": "Business students meet family enterprises everywhere in their careers, yet rarely study them as legal and governance systems."
-      },
-      {
-       "t": "What she brings",
-       "d": "Practice-based teaching built on real cases, in three languages, for undergraduate, executive and professional audiences."
-      },
-      {
-       "t": "Why collaborate",
-       "d": "For courses, executive modules, guest lectures and case writing on family enterprise law and governance."
-      }
-     ]
-    },
-    {
-     "type": "cta",
-     "h": "For universities and executive education providers",
-     "p": "Dr. Hammoud welcomes collaboration on courses, executive programmes, guest lectures, case writing and joint research.",
-     "btn": "Propose a collaboration",
-     "to": "contact"
-    }
-   ]
-  },
-  "research": {
-   "crumb": "Research",
-   "title": "Research and publications",
-   "lead": "A knowledge platform on family business law, governance and institutional development. Filter by theme, type or year.",
-   "blocks": []
-  },
-  "speaking": {
-   "crumb": "Speaking",
-   "title": "Speaking, conferences and media",
-   "lead": "Keynotes, panels, workshops and interviews in Arabic, English and French.",
-   "blocks": [
-    {
-     "type": "grid",
-     "h": "Suggested topics",
-     "items": [
-      {
-       "t": "The family enterprise as an ecosystem",
-       "d": "Why family, business, ownership and individuals must be governed together."
-      },
-      {
-       "t": "The unwritten constitution",
-       "d": "Informal rules, verbal promises and how to formalise them wisely."
-      },
-      {
-       "t": "Succession without rupture",
-       "d": "Leadership and ownership transitions in Middle Eastern business families."
-      },
-      {
-       "t": "Women in family enterprises",
-       "d": "From invisible contribution to recognised ownership and leadership."
-      },
-      {
-       "t": "Mediation in the family firm",
-       "d": "Preserving relationships while resolving disputes."
-      },
-      {
-       "t": "Governance in the age of AI",
-       "d": "What technology changes, and does not change, for boards and families."
-      }
-     ]
-    },
-    {
-     "type": "talks",
-     "bg": "alt",
-     "h": "Selected engagements"
-    },
-    {
-     "type": "text",
-     "h": "Speaker profile",
-     "p": [
-      "Dr. Hania M. Hammoud, LL.D., is a lawyer, certified family business and wealth advisor (CFBA, CFWA), certified mediator and university assistant professor. She teaches at the American University of Sharjah and on the Executive MBA of the American University of Beirut, and is Managing Partner of Hammoud Law Firm. She speaks on family enterprise law and governance, succession, mediation and women in family business."
-     ]
-    },
-    {
-     "type": "form",
-     "bg": "alt",
-     "path": "speaking",
-     "h": "Invite Dr. Hammoud to speak"
-    }
-   ]
-  },
-  "initiatives": {
-   "crumb": "Initiatives",
-   "title": "Institutional initiatives and projects",
-   "lead": "Each initiative has its own identity, legal status and purpose. They are presented here to explain Dr. Hammoud’s role in each.",
-   "blocks": [
-    {
-     "type": "grid",
-     "h": "Initiatives",
-     "items": [
-      {
-       "t": "Hammoud Law Firm",
-       "d": "A multidisciplinary legal boutique in Beirut, founded in 1972 by Mustafa Y. Hammoud and led today by the second generation of the Hammoud family. Dr. Hammoud has been Managing Partner since 1996 and heads its Family Business and Wealth Division. All legal services are provided through the firm.",
-       "href": "https://hammoudlawfirm.com"
-      },
-      {
-       "t": "Usuluna: Center for Family, Family Enterprises and Wealth",
-       "d": "Established in May 2020. A for-profit social enterprise that supports families, family enterprises and wealth through knowledge, governance and institutional development. Its work includes research, consultancy, mediation, capacity building and the Family Business Assemblies. Dr. Hammoud is its founder and Executive Director.",
-       "href": "https://usuluna.org"
-      },
-      {
-       "t": "Tasweya: Mediation and Conciliation",
-       "d": "An initiative established in 2023 dedicated to mediation, conciliation and preventive conflict resolution."
-      }
-     ]
-    },
-    {
-     "type": "grid",
-     "bg": "alt",
-     "h": "Areas of institutional work",
-     "items": [
-      {
-       "t": "Family enterprise development",
-       "d": "Programmes, case studies and governance support for family businesses in the region."
-      },
-      {
-       "t": "Agricultural and rural development",
-       "d": "Land tenure templates, legal structuring and training for sustainable agriculture and food security."
-      },
-      {
-       "t": "Board and public service",
-       "d": "Board roles at Ardi Ardak S.A.L. and the National Commission for Lebanese Women are presented separately, on the board and public service page."
-      },
-      {
-       "t": "Academic and research initiatives",
-       "d": "Research partnerships with universities and international organisations."
-      }
-     ]
-    },
-    {
-     "type": "note",
-     "p": "The descriptions above are informational. Each organisation speaks for itself through its own channels."
-    }
-   ]
-  },
-  "insights": {
-   "crumb": "Insights",
-   "title": "Insights and knowledge hub",
-   "lead": "Original analysis on family enterprise law, governance, succession and mediation. Published in English, Arabic and French.",
-   "blocks": []
-  },
-  "contact": {
-   "crumb": "Contact",
-   "title": "Professional engagement",
-   "lead": "Choose the pathway that fits your inquiry. Each reaches the appropriate desk and is handled under its own professional rules.",
-   "paths": {
     "legal": {
-     "t": "Legal inquiry",
-     "d": "Routed to Hammoud Law Firm",
-     "n": "Legal inquiries are handled by Hammoud Law Firm, which carries out a conflict check before any engagement. Do not include confidential information in this first message. Sending this form does not create a lawyer-client relationship."
-    },
-    "advisory": {
-     "t": "Family business advisory",
-     "d": "Governance, succession, protocols",
-     "n": "Describe your family enterprise and your question in general terms. A first conversation is confidential."
+      "crumb": "Legal practice",
+      "title": "Legal practice",
+      "lead": "Legal counsel for families, enterprises and institutions, provided through Hammoud Law Firm.",
+      "blocks": [
+        {
+          "type": "note",
+          "p": "This is Dr. Hammoud’s personal professional website. Legal services are provided through Hammoud Law Firm, a separate law practice with its own institutional identity, engagement terms and professional obligations. Dr. Hammoud is admitted to the Beirut Bar Association. Legal representation and legal opinions are subject to the professional regulations of the jurisdiction concerned. Admission in one jurisdiction does not authorise practice in another; cross-border matters are handled with appropriately licensed local counsel."
+        },
+        {
+          "type": "grid",
+          "h": "Hammoud Law Firm",
+          "items": [
+            {
+              "t": "Hammoud Law Firm, Beirut",
+              "d": "Advocacy and consultancy since 1972. Litigation, advisory and corporate, mediation and ADR, family business and wealth, immigration to Canada, and translation. 8th Floor, Sawaya Center, Mar Elias Street, Beirut. info@hammoudlawfirm.com",
+              "href": "https://hammoudlawfirm.com"
+            }
+          ]
+        },
+        {
+          "type": "grid",
+          "h": "Areas of legal practice",
+          "items": [
+            {
+              "t": "Family business law",
+              "d": "The legal architecture of family enterprises, from protocols to corporate documents."
+            },
+            {
+              "t": "Corporate and commercial law",
+              "d": "Company formation, governance documents and commercial contracts."
+            },
+            {
+              "t": "Structuring and restructuring",
+              "d": "Holding structures, reorganisations and separation of branches or activities."
+            },
+            {
+              "t": "Shareholder and partnership arrangements",
+              "d": "Agreements on control, transfer, deadlock and exit."
+            },
+            {
+              "t": "Succession and estate matters",
+              "d": "Legal aspects of inheritance and intergenerational transfer, coordinated with governance."
+            },
+            {
+              "t": "Wealth ownership structures",
+              "d": "Legal ownership structures for family assets, without investment advice."
+            },
+            {
+              "t": "Intellectual property and technology transfer",
+              "d": "Registration, protection, licensing and commercialisation."
+            },
+            {
+              "t": "Real estate",
+              "d": "Property transactions, co-ownership and family real estate."
+            },
+            {
+              "t": "Agriculture and agribusiness",
+              "d": "Land tenure, leasing, sharecropping and agribusiness structures."
+            },
+            {
+              "t": "Waqf and institutional structures",
+              "d": "Endowments and institutional vehicles where the applicable law permits."
+            },
+            {
+              "t": "Immigration",
+              "d": "Legal matters relating to residence and mobility of families and professionals."
+            },
+            {
+              "t": "Legal risk and contracts",
+              "d": "Contract design and legal risk prevention."
+            }
+          ]
+        },
+        {
+          "type": "q3",
+          "bg": "alt",
+          "items": [
+            {
+              "t": "What is often overlooked",
+              "d": "A company’s articles, a shareholders’ agreement and a family protocol often contradict each other. Courts apply the legal documents."
+            },
+            {
+              "t": "What she brings",
+              "d": "Over two decades of legal practice combined with doctoral research on the family business in civil and common law."
+            },
+            {
+              "t": "Why engage",
+              "d": "To make sure the family’s intentions are legally effective in the jurisdictions that matter."
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "bg": "dark",
+          "h": "Legal inquiries",
+          "p": "Legal inquiries are routed to Hammoud Law Firm, which carries out a conflict check before any engagement. Please do not send confidential details in a first message.",
+          "btn": "Send a legal inquiry",
+          "to": "contact"
+        }
+      ]
     },
     "mediation": {
-     "t": "Mediation request",
-     "d": "Family, shareholder, partnership",
-     "n": "Please describe the situation in general terms only. Identify the parties only once a confidential process has been agreed."
+      "crumb": "Mediation",
+      "title": "Mediation and conflict resolution",
+      "lead": "A structured, confidential process for preserving relationships, clarifying interests and reaching durable agreements.",
+      "blocks": [
+        {
+          "type": "q3",
+          "items": [
+            {
+              "t": "What is often overlooked",
+              "d": "In family enterprises the dispute is rarely about the presenting issue. Shares, salaries and seats on a board often carry questions of recognition and fairness."
+            },
+            {
+              "t": "What she brings",
+              "d": "A certified mediator who also understands the legal and governance structures behind the conflict, and the cultural codes of the region."
+            },
+            {
+              "t": "Why engage",
+              "d": "Litigation decides who wins. Mediation lets families and partners decide how they will continue."
+            }
+          ]
+        },
+        {
+          "type": "grid",
+          "bg": "alt",
+          "h": "Mediation areas",
+          "items": [
+            {
+              "t": "Family business mediation",
+              "d": "Disputes among family owners, managers and branches."
+            },
+            {
+              "t": "Intergenerational disputes",
+              "d": "Founders and successors, timing, roles and recognition."
+            },
+            {
+              "t": "Shareholder conflicts",
+              "d": "Deadlock, dividends, information and exit."
+            },
+            {
+              "t": "Partnership disputes",
+              "d": "Disagreements between business partners, family or not."
+            },
+            {
+              "t": "Preventive conflict management",
+              "d": "Dispute resolution clauses and early-warning procedures in protocols."
+            },
+            {
+              "t": "Conciliation and structured dialogue",
+              "d": "Facilitated conversations before positions harden."
+            },
+            {
+              "t": "Cross-cultural approaches",
+              "d": "Processes adapted to Arab, francophone and anglophone contexts and to mixed families."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "h": "The mediation process",
+          "items": [
+            {
+              "t": "Intake",
+              "d": "Separate confidential conversations and agreement on the process."
+            },
+            {
+              "t": "Clarifying interests",
+              "d": "Moving from positions to underlying needs and concerns."
+            },
+            {
+              "t": "Generating options",
+              "d": "Exploring solutions that fit the family, the business and each individual."
+            },
+            {
+              "t": "Agreement",
+              "d": "A written settlement, with independent legal advice for each party where appropriate."
+            },
+            {
+              "t": "Follow-up",
+              "d": "Governance changes that prevent the same dispute from returning."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "bg": "dark",
+          "h": "Tasweya",
+          "p": [
+            "Tasweya is a mediation and conciliation initiative established in 2023. Dr. Hammoud’s mediation work can be conducted through Tasweya where appropriate. Tasweya has its own institutional identity; this website describes it for information and does not speak on its behalf."
+          ]
+        },
+        {
+          "type": "note",
+          "p": "A mediator is neutral and does not provide legal advice to any party. Dr. Hammoud does not act as lawyer for any party in a matter she mediates, and Hammoud Law Firm does not take on a matter in which she has acted as mediator, subject to the applicable professional rules."
+        },
+        {
+          "type": "cta",
+          "h": "Request a confidential mediation conversation",
+          "p": "Describe the nature of the situation in general terms. Details are discussed only once a confidential setting is agreed.",
+          "btn": "Request mediation",
+          "to": "contact"
+        }
+      ]
     },
-    "academic": {
-     "t": "Academic invitation",
-     "d": "Courses, guest lectures, programmes",
-     "n": "Universities and business schools: please include the programme, audience level and dates."
-    },
-    "speaking": {
-     "t": "Speaking engagement",
-     "d": "Keynotes, panels, workshops",
-     "n": "Please include event, date, audience and format."
+    "academia": {
+      "crumb": "Academia",
+      "title": "Academia and education",
+      "lead": "Teaching the law and governance of business to undergraduates, executives and practitioners.",
+      "blocks": [
+        {
+          "type": "grid",
+          "h": "University teaching",
+          "items": [
+            {
+              "t": "American University of Sharjah",
+              "d": "Visiting Assistant Professor, School of Business Administration. Business Law and Legal Environment; Business Ethics and Social Responsibility. Case-based teaching on contracts, governance, IP, employment, ESG and AI governance."
+            },
+            {
+              "t": "American University of Beirut",
+              "d": "EMBA Senior Lecturer in Corporate Governance, Suliman S. Olayan School of Business (since 2021)."
+            },
+            {
+              "t": "Earlier teaching",
+              "d": "Law lecturer, coordinator and guidance counsellor in technical and vocational education in Lebanon (1995 to 2006); co-author of a new law curriculum."
+            }
+          ]
+        },
+        {
+          "type": "grid",
+          "bg": "alt",
+          "h": "Executive education and training",
+          "items": [
+            {
+              "t": "Catalyst of Growth",
+              "d": "OSB, AUB (2025). Family business evolution and ecosystem; original case studies."
+            },
+            {
+              "t": "Qudwa: legalising and registering startups",
+              "d": "OSB, AUB (2025). Four-day legal intensive for women entrepreneurs."
+            },
+            {
+              "t": "Agricultural land tenure",
+              "d": "CARE International, BASATINE project (2025). Three-day workshop on tenure contracts, negotiation and conflict resolution."
+            },
+            {
+              "t": "Trademarks and restructuring",
+              "d": "ESDU, FAFS, AUB (2021)."
+            },
+            {
+              "t": "Training of trainers",
+              "d": "AUB FAFS (2020). Legal status and registration for SMEs."
+            }
+          ]
+        },
+        {
+          "type": "grid",
+          "h": "Teaching themes",
+          "items": [
+            {
+              "t": "Business law and the legal environment",
+              "d": ""
+            },
+            {
+              "t": "Business ethics and social responsibility",
+              "d": ""
+            },
+            {
+              "t": "Corporate governance",
+              "d": ""
+            },
+            {
+              "t": "Family business governance",
+              "d": ""
+            },
+            {
+              "t": "Legal aspects of family enterprises",
+              "d": ""
+            },
+            {
+              "t": "Ethics, sustainability and responsible business",
+              "d": ""
+            }
+          ]
+        },
+        {
+          "type": "q3",
+          "bg": "dark",
+          "items": [
+            {
+              "t": "What is often overlooked",
+              "d": "Business students meet family enterprises everywhere in their careers, yet rarely study them as legal and governance systems."
+            },
+            {
+              "t": "What she brings",
+              "d": "Practice-based teaching built on real cases, in three languages, for undergraduate, executive and professional audiences."
+            },
+            {
+              "t": "Why collaborate",
+              "d": "For courses, executive modules, guest lectures and case writing on family enterprise law and governance."
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "h": "For universities and executive education providers",
+          "p": "Dr. Hammoud welcomes collaboration on courses, executive programmes, guest lectures, case writing and joint research.",
+          "btn": "Propose a collaboration",
+          "to": "contact"
+        }
+      ]
     },
     "research": {
-     "t": "Research collaboration",
-     "d": "Joint research, case writing",
-     "n": "Please describe the research question, partners and timeline."
+      "crumb": "Research",
+      "title": "Research and publications",
+      "lead": "A knowledge platform on family business law, governance and institutional development. Filter by theme, type or year.",
+      "blocks": []
     },
-    "partnership": {
-     "t": "Institutional partnership",
-     "d": "Organisations and programmes",
-     "n": "Please describe your organisation and the proposed collaboration."
+    "speaking": {
+      "crumb": "Speaking",
+      "title": "Speaking, conferences and media",
+      "lead": "Keynotes, panels, workshops and interviews in Arabic, English and French.",
+      "blocks": [
+        {
+          "type": "grid",
+          "h": "Suggested topics",
+          "items": [
+            {
+              "t": "The family enterprise as an ecosystem",
+              "d": "Why family, business, ownership and individuals must be governed together."
+            },
+            {
+              "t": "The unwritten constitution",
+              "d": "Informal rules, verbal promises and how to formalise them wisely."
+            },
+            {
+              "t": "Succession without rupture",
+              "d": "Leadership and ownership transitions in Middle Eastern business families."
+            },
+            {
+              "t": "Women in family enterprises",
+              "d": "From invisible contribution to recognised ownership and leadership."
+            },
+            {
+              "t": "Mediation in the family firm",
+              "d": "Preserving relationships while resolving disputes."
+            },
+            {
+              "t": "Governance in the age of AI",
+              "d": "What technology changes, and does not change, for boards and families."
+            }
+          ]
+        },
+        {
+          "type": "talks",
+          "bg": "alt",
+          "h": "Selected engagements"
+        },
+        {
+          "type": "text",
+          "h": "Speaker profile",
+          "p": [
+            "Dr. Hania M. Hammoud, LL.D., is a lawyer, certified family business and wealth advisor (CFBA, CFWA), certified mediator and university assistant professor. She teaches at the American University of Sharjah and on the Executive MBA of the American University of Beirut, and is Managing Partner of Hammoud Law Firm. She speaks on family enterprise law and governance, succession, mediation and women in family business."
+          ]
+        },
+        {
+          "type": "form",
+          "bg": "alt",
+          "path": "speaking",
+          "h": "Invite Dr. Hammoud to speak"
+        }
+      ]
     },
-    "media": {
-     "t": "Media inquiry",
-     "d": "Interviews, commentary",
-     "n": "Please include the outlet, topic, language and deadline."
+    "initiatives": {
+      "crumb": "Initiatives",
+      "title": "Institutional initiatives and projects",
+      "lead": "Each initiative has its own identity, legal status and purpose. They are presented here to explain Dr. Hammoud’s role in each.",
+      "blocks": [
+        {
+          "type": "grid",
+          "h": "Initiatives",
+          "items": [
+            {
+              "t": "Hammoud Law Firm",
+              "d": "A multidisciplinary legal boutique in Beirut, founded in 1972 by Mustafa Y. Hammoud and led today by the second generation of the Hammoud family. Dr. Hammoud has been Managing Partner since 1996 and heads its Family Business and Wealth Division. All legal services are provided through the firm.",
+              "href": "https://hammoudlawfirm.com"
+            },
+            {
+              "t": "Usuluna: Center for Family, Family Enterprises and Wealth",
+              "d": "Established in May 2020. A for-profit social enterprise that supports families, family enterprises and wealth through knowledge, governance and institutional development. Its work includes research, consultancy, mediation, capacity building and the Family Business Assemblies. Dr. Hammoud is its founder and Executive Director.",
+              "href": "https://usuluna.org"
+            },
+            {
+              "t": "Tasweya: Mediation and Conciliation",
+              "d": "An initiative established in 2023 dedicated to mediation, conciliation and preventive conflict resolution."
+            }
+          ]
+        },
+        {
+          "type": "grid",
+          "bg": "alt",
+          "h": "Areas of institutional work",
+          "items": [
+            {
+              "t": "Family enterprise development",
+              "d": "Programmes, case studies and governance support for family businesses in the region."
+            },
+            {
+              "t": "Agricultural and rural development",
+              "d": "Land tenure templates, legal structuring and training for sustainable agriculture and food security."
+            },
+            {
+              "t": "Board and public service",
+              "d": "Board roles at Ardi Ardak S.A.L. and the National Commission for Lebanese Women are presented separately, on the board and public service page."
+            },
+            {
+              "t": "Academic and research initiatives",
+              "d": "Research partnerships with universities and international organisations."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "p": "The descriptions above are informational. Each organisation speaks for itself through its own channels."
+        }
+      ]
     },
-    "training": {
-     "t": "Training request",
-     "d": "Workshops, executive and capacity building",
-     "n": "Please describe the audience, number of participants, preferred language, duration and dates."
+    "insights": {
+      "crumb": "Insights",
+      "title": "Insights and knowledge hub",
+      "lead": "Original analysis on family enterprise law, governance, succession and mediation. Published in English, Arabic and French.",
+      "blocks": []
     },
-    "courses": {
-     "t": "Course creation and development",
-     "d": "Syllabi, curricula, case studies",
-     "n": "Please describe the institution, programme level, course topic and the timeline for delivery."
+    "contact": {
+      "crumb": "Contact",
+      "title": "Professional engagement",
+      "lead": "Choose the pathway that fits your inquiry. Each reaches the appropriate desk and is handled under its own professional rules.",
+      "paths": {
+        "legal": {
+          "t": "Legal inquiry",
+          "d": "Routed to Hammoud Law Firm",
+          "n": "Legal inquiries are handled by Hammoud Law Firm, which carries out a conflict check before any engagement. Do not include confidential information in this first message. Sending this form does not create a lawyer-client relationship."
+        },
+        "advisory": {
+          "t": "Family business advisory",
+          "d": "Governance, succession, protocols",
+          "n": "Describe your family enterprise and your question in general terms. A first conversation is confidential."
+        },
+        "mediation": {
+          "t": "Mediation request",
+          "d": "Family, shareholder, partnership",
+          "n": "Please describe the situation in general terms only. Identify the parties only once a confidential process has been agreed."
+        },
+        "academic": {
+          "t": "Academic invitation",
+          "d": "Courses, guest lectures, programmes",
+          "n": "Universities and business schools: please include the programme, audience level and dates."
+        },
+        "speaking": {
+          "t": "Speaking engagement",
+          "d": "Keynotes, panels, workshops",
+          "n": "Please include event, date, audience and format."
+        },
+        "research": {
+          "t": "Research collaboration",
+          "d": "Joint research, case writing",
+          "n": "Please describe the research question, partners and timeline."
+        },
+        "partnership": {
+          "t": "Institutional partnership",
+          "d": "Organisations and programmes",
+          "n": "Please describe your organisation and the proposed collaboration."
+        },
+        "media": {
+          "t": "Media inquiry",
+          "d": "Interviews, commentary",
+          "n": "Please include the outlet, topic, language and deadline."
+        },
+        "training": {
+          "t": "Training request",
+          "d": "Workshops, executive and capacity building",
+          "n": "Please describe the audience, number of participants, preferred language, duration and dates."
+        },
+        "courses": {
+          "t": "Course creation and development",
+          "d": "Syllabi, curricula, case studies",
+          "n": "Please describe the institution, programme level, course topic and the timeline for delivery."
+        },
+        "translation": {
+          "t": "Legal translation and documentation",
+          "d": "Arabic, English, French",
+          "n": "Please state the document type, language pair, approximate length and deadline. Do not attach confidential documents to this first message."
+        }
+      },
+      "privacy": "Your information is used only to answer your inquiry, is stored securely, and is not shared with third parties except the relevant desk. You can ask for it to be deleted at any time."
     },
-    "translation": {
-     "t": "Legal translation and documentation",
-     "d": "Arabic, English, French",
-     "n": "Please state the document type, language pair, approximate length and deadline. Do not attach confidential documents to this first message."
-    }
-   },
-   "privacy": "Your information is used only to answer your inquiry, is stored securely, and is not shared with third parties except the relevant desk. You can ask for it to be deleted at any time."
-  },
-  "privacy": {
-   "crumb": "Legal information",
-   "title": "Privacy notice",
-   "lead": "How personal information is handled on this website. Draft for review before launch.",
-   "blocks": [
-    {
-     "type": "grid",
-     "items": [
-      {
-       "t": "What is collected",
-       "d": "Only what you submit in a form (name, email, organisation, country, message) and, with consent, anonymous usage statistics."
-      },
-      {
-       "t": "Why",
-       "d": "To answer your inquiry, send the newsletter you subscribed to, and improve the website."
-      },
-      {
-       "t": "Legal basis",
-       "d": "Your consent and, for inquiries, steps taken at your request before any engagement."
-      },
-      {
-       "t": "Who sees it",
-       "d": "Only the desk that handles your inquiry. Legal inquiries go to Hammoud Law Firm. Nothing is sold or used for advertising."
-      },
-      {
-       "t": "How long",
-       "d": "Inquiries that do not lead to an engagement are deleted after 12 months. Newsletter data is kept until you unsubscribe."
-      },
-      {
-       "t": "Your rights",
-       "d": "Access, correction, deletion, objection and withdrawal of consent, in line with the GDPR and applicable regional laws such as the UAE Personal Data Protection Law."
-      },
-      {
-       "t": "AI assistant",
-       "d": "Questions are not linked to your identity, are not used to train any model, and must not contain confidential information."
-      },
-      {
-       "t": "Security",
-       "d": "Encrypted transport (TLS), access by role, regular backups and spam protection."
+    "privacy": {
+      "crumb": "Legal information",
+      "title": "Privacy notice",
+      "lead": "How personal information is handled on this website. Draft for review before launch.",
+      "blocks": [
+        {
+          "type": "grid",
+          "items": [
+            {
+              "t": "What is collected",
+              "d": "Only what you submit in a form (name, email, organisation, country, message) and, with consent, anonymous usage statistics."
+            },
+            {
+              "t": "Why",
+              "d": "To answer your inquiry, send the newsletter you subscribed to, and improve the website."
+            },
+            {
+              "t": "Legal basis",
+              "d": "Your consent and, for inquiries, steps taken at your request before any engagement."
+            },
+            {
+              "t": "Who sees it",
+              "d": "Only the desk that handles your inquiry. Legal inquiries go to Hammoud Law Firm. Nothing is sold or used for advertising."
+            },
+            {
+              "t": "How long",
+              "d": "Inquiries that do not lead to an engagement are deleted after 12 months. Newsletter data is kept until you unsubscribe."
+            },
+            {
+              "t": "Your rights",
+              "d": "Access, correction, deletion, objection and withdrawal of consent, in line with the GDPR and applicable regional laws such as the UAE Personal Data Protection Law."
+            },
+            {
+              "t": "AI assistant",
+              "d": "Questions are not linked to your identity, are not used to train any model, and must not contain confidential information."
+            },
+            {
+              "t": "Security",
+              "d": "Encrypted transport (TLS), access by role, regular backups and spam protection."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "p": "This notice is a working draft prepared for the demonstration. It must be reviewed against the laws of each jurisdiction in which the website operates before publication."
+        }
+      ]
+    },
+    "accessibility": {
+      "crumb": "Legal information",
+      "title": "Accessibility statement",
+      "lead": "This website aims to conform to the Web Content Accessibility Guidelines (WCAG) 2.2, level AA.",
+      "blocks": [
+        {
+          "type": "grid",
+          "items": [
+            {
+              "t": "Keyboard",
+              "d": "All features, including the four-circle model and the self-assessment, work with a keyboard."
+            },
+            {
+              "t": "Languages",
+              "d": "Each page declares its language and direction, so screen readers pronounce Arabic, English and French correctly."
+            },
+            {
+              "t": "Motion",
+              "d": "Animations stop when your device asks for reduced motion."
+            },
+            {
+              "t": "Contrast and text",
+              "d": "Text meets AA contrast and can be enlarged to 200% without loss of content."
+            },
+            {
+              "t": "Feedback",
+              "d": "If you meet a barrier, please tell us through the contact page."
+            }
+          ]
+        }
+      ]
+    },
+    "cv": {
+      "crumb": "Curriculum vitae",
+      "title": "Dr. Hania M. Hammoud, LL.D.",
+      "lead": "Lawyer · University Assistant Professor · Certified Family Business and Wealth Advisor (CFBA, CFWA) · Certified Mediator. hh@haniahammoud.com · linkedin.com/in/haniahammoud · American University of Sharjah, UAE"
+    },
+    "board": {
+      "crumb": "About",
+      "title": "Board and public service",
+      "lead": "Governance roles held in boards, national commissions and public institutions, and mentorship of women and entrepreneurs. These are roles Dr. Hammoud holds or has held; the organisations are independent of her own initiatives."
+    },
+    "partnerships": {
+      "crumb": "Engage",
+      "title": "Strategic partnerships",
+      "lead": "Dr. Hania M. Hammoud works with universities, business schools, family business networks, international organisations, NGOs and public institutions on programmes that connect law, governance, ethics, family enterprise and inclusion.",
+      "blocks": [
+        {
+          "type": "text",
+          "h": "Why partner",
+          "p": [
+            "Partners gain a single counterpart who combines legal practice since 1996, a doctorate comparing civil law and common law, Family Firm Institute certifications in family business and family wealth advising, certified mediation, and university teaching in governance, business law and ethics.",
+            "She works in Arabic, English and French, across Lebanon, the United Arab Emirates, the wider Arab region and North America, and has delivered programmes for academic, development, civil society and public sector partners."
+          ]
+        },
+        {
+          "type": "grid",
+          "h": "Ways to work together",
+          "items": [
+            {
+              "t": "Academic and executive education",
+              "d": "Co-designing and teaching courses, executive modules and case studies in corporate governance, family business, business law, ethics and social responsibility."
+            },
+            {
+              "t": "Research and policy",
+              "d": "Commissioned studies, policy papers and legal research, including the localisation of international frameworks for Arabic-speaking contexts."
+            },
+            {
+              "t": "Capacity building and training",
+              "d": "Workshops, training of trainers and practical toolkits for entrepreneurs, small businesses, field teams and women in business."
+            },
+            {
+              "t": "Family business networks",
+              "d": "Roundtables, family enterprise programmes, case studies and governance content for business families and their advisers."
+            },
+            {
+              "t": "Mediation and conflict prevention",
+              "d": "Programmes on mediation and structured dialogue for families, partners, organisations and communities."
+            },
+            {
+              "t": "Agri-food and land tenure",
+              "d": "Legal frameworks, standard agreements and stakeholder consultation for sustainable agriculture and rural development programmes."
+            },
+            {
+              "t": "Gender equality and inclusion",
+              "d": "Legal and governance analysis, conference facilitation and reporting on women’s economic and political participation."
+            }
+          ]
+        },
+        {
+          "type": "timeline",
+          "h": "Selected past collaborations",
+          "bg": "alt",
+          "items": [
+            {
+              "y": "2021 –",
+              "t": "Suliman S. Olayan School of Business, American University of Beirut",
+              "d": "EMBA course in Corporate Governance since 2021; in 2025, training and case studies on family business evolution for the Catalyst of Growth programme, and a four-day legal workshop for women entrepreneurs in the Qudwa Project."
+            },
+            {
+              "y": "2022 – 2025",
+              "t": "CARE International Lebanon, BASATINE project",
+              "d": "Land tenure methodology and two standard templates for long-term agricultural leasing and sharecropping (2022 to 2023), followed by a three-day workshop for field engineers and stakeholders (2025)."
+            },
+            {
+              "y": "2020 – 2025",
+              "t": "Faculty of Agricultural and Food Sciences, AUB (ESDU)",
+              "d": "Training of trainers on legal status and registration for small businesses (2020), training on trademarks and company restructuring (2021), and a 2025 talk on Lebanon’s agricultural future with Ardi Ardak S.A.L."
+            },
+            {
+              "y": "2023",
+              "t": "OSB, AUB and FBN Levant",
+              "d": "Organising committee of the Roundtable on the Resilience of Lebanese Family Businesses during Crises."
+            },
+            {
+              "y": "2017 – 2019",
+              "t": "United Nations ESCWA",
+              "d": "Brief on religious institutions (E/ESCWA/ECW/2017/Brief.10-8); rapporteur and facilitator at the Beijing +25 high-level conference with the Arab Women Organization (2019); speaker on women’s political participation with NCLW (2019)."
+            },
+            {
+              "y": "2018 – 2019",
+              "t": "Arab Women Organization",
+              "d": "Study and presentation on women in family business (2019) and a talk in Muscat on women in family business between legal right and family duties (2018)."
+            },
+            {
+              "y": "2018 – 2020",
+              "t": "GIZ Lebanon",
+              "d": "Mentor to municipal council members in Beirut and Akkar under the LEAD programme on strengthening women in decision making."
+            },
+            {
+              "y": "2018 – 2019",
+              "t": "Justice Without Frontiers",
+              "d": "Localisation of the Stateless People policy paper and panels on statelessness and on refugees’ and migrants’ access to justice."
+            },
+            {
+              "y": "2018",
+              "t": "Berghof Foundation",
+              "d": "Research aligning the national strategy and the Dar El Fatwa strategy against violent extremism."
+            },
+            {
+              "y": "2017 – 2019",
+              "t": "League of Arab States, OHCHR MENA, UNFPA and UNIDO",
+              "d": "Speaker, panelist and facilitator at regional events on nationality rights, human rights, gender justice and women’s economic empowerment."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "h": "How a partnership starts",
+          "items": [
+            {
+              "t": "Conversation",
+              "d": "Objectives, audience, languages and context."
+            },
+            {
+              "t": "Proposal",
+              "d": "Scope, format, deliverables and timeline."
+            },
+            {
+              "t": "Delivery",
+              "d": "In Arabic, English or French, in person or online."
+            },
+            {
+              "t": "Review",
+              "d": "Outcomes, lessons and next steps."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "p": "The organisations above are past engagements recorded in Dr. Hammoud’s CV. They are shown as a record of work, not as current formal partnerships or endorsements. Legal services are provided only through Hammoud Law Firm."
+        },
+        {
+          "type": "cta",
+          "bg": "dark",
+          "h": "Propose a partnership",
+          "p": "Describe your organisation and the collaboration you have in mind.",
+          "btn": "Start the conversation",
+          "to": "contact",
+          "path": "partnership"
+        }
+      ]
+    },
+    "booking": {
+      "crumb": "Engage",
+      "title": "Book a meeting",
+      "lead": "Choose a time for an introductory conversation with Dr. Hania M. Hammoud, online or in person.",
+      "how": [
+        {
+          "t": "Choose a time",
+          "d": "Times are shown in your own time zone."
+        },
+        {
+          "t": "Tell us the subject",
+          "d": "A short description is enough. Please do not include confidential details."
+        },
+        {
+          "t": "Receive a confirmation",
+          "d": "You receive an email with the details and a link to change or cancel."
+        }
+      ],
+      "load": "Show the booking calendar",
+      "open": "Open the calendar in a new tab",
+      "privacy": "The calendar is provided by YouCanBook.me and loads only when you choose to show it. It uses essential cookies to complete the booking. A first conversation does not create a lawyer-client relationship; legal matters are handled through Hammoud Law Firm.",
+      "alt": "Prefer to write first?",
+      "altBtn": "Send an inquiry"
+    },
+    "blogs": {
+      "crumb": "Writing",
+      "title": "Blogs",
+      "lead": "Dr. Hammoud’s own blogs, with their latest posts. Each post opens on the blog where it was published.",
+      "latest": "Latest posts",
+      "visit": "Visit the blog",
+      "none": "Latest posts could not be loaded just now. Please visit the blog directly.",
+      "blogs": {
+        "familybusiness": {
+          "t": "Family Business Insights",
+          "d": "Reflections on family business identity, governance, succession, communication, leadership, mediation and family wealth, in English and Arabic."
+        },
+        "sparkles": {
+          "t": "Hammoud Sparkles",
+          "d": ""
+        }
       }
-     ]
+    }
+  },
+  "cookie": {
+    "h": "Your privacy choices",
+    "p": "This website uses only essential browser storage to remember your language and your self-assessment answers on your own device. With your consent, it also uses privacy-friendly, cookieless analytics to understand which pages are useful. No advertising trackers are used.",
+    "yes": "Accept analytics",
+    "no": "Essential only"
+  },
+  "newsletter": {
+    "h": "The family enterprise letter",
+    "p": "A periodic letter on law, governance and family enterprise. No marketing, no sharing of your address. Choose your language."
+  },
+  "articles": [
+    {
+      "id": "insight-unwritten-constitution",
+      "th": "inf",
+      "date": "2026-11-20",
+      "read": 5,
+      "title": "The unwritten constitution of the family enterprise",
+      "dek": "Every business family already has a constitution. Most of it is not written down.",
+      "body": [
+        {
+          "p": "When families ask for a “family constitution”, they often imagine they are starting from nothing. They rarely are. Every business family already lives by rules: who speaks first at the table, which son or daughter is consulted, what the founder once promised a sibling, how profits are shared in a good year. These rules are unwritten, but they are real, and they are often more powerful than the articles of association."
+        },
+        {
+          "h": "Why the informal matters legally",
+          "p": "Legal systems tend to see only the formal layer: shares, directors, contracts. Yet disputes in family enterprises frequently turn on the informal layer: a verbal undertaking, a long tolerated practice, an expectation created by years of conduct. Depending on the jurisdiction, some of these may produce legal effects; many will not. The gap between what a family believes and what the law will enforce is where conflict grows."
+        },
+        {
+          "h": "Formalise with care",
+          "p": "Not every informal rule should be written down. Some work precisely because they are flexible. The task is to identify which unwritten rules carry rights, money or control, and to bring those into documents that are consistent with each other and with the applicable law, while leaving room for the trust that made the family enterprise possible in the first place."
+        },
+        {
+          "h": "A practical starting point",
+          "p": "Ask each generation, separately, to describe “how things are done here”. The differences between their answers are the agenda for the family’s first governance conversation."
+        }
+      ]
     },
     {
-     "type": "note",
-     "p": "This notice is a working draft prepared for the demonstration. It must be reviewed against the laws of each jurisdiction in which the website operates before publication."
-    }
-   ]
-  },
-  "accessibility": {
-   "crumb": "Legal information",
-   "title": "Accessibility statement",
-   "lead": "This website aims to conform to the Web Content Accessibility Guidelines (WCAG) 2.2, level AA.",
-   "blocks": [
+      "id": "insight-four-circles",
+      "th": "gov",
+      "date": "2026-10-14",
+      "read": 4,
+      "title": "Four circles, one enterprise",
+      "dek": "Why governance that addresses only the company, or only the family, eventually fails.",
+      "body": [
+        {
+          "p": "Family business scholarship has long used overlapping circles to describe the family enterprise. Dr. Hammoud’s framework works with four: Family, Business, Ownership and Individuals. The fourth circle is deliberate. Family members are not only a collective; each has rights, a career, a spouse and a life that governance must respect."
+        },
+        {
+          "h": "Problems live in the overlaps",
+          "p": "An inheritance moves shares from one generation to the next and quietly changes who controls the board. A family member employed without a defined role blurs the line between family and business. An owner who wants to leave has no mechanism to do so. None of these is purely a family, business or legal problem. Each sits where two or more circles meet."
+        },
+        {
+          "h": "Governance as the connecting tissue",
+          "p": "This is why governance sits at the centre of the model. Its function is to connect: to make the family protocol, the shareholders’ agreement, the board charter and individual estate plans say the same thing, so that the enterprise does not have four different answers to one question."
+        }
+      ]
+    },
     {
-     "type": "grid",
-     "items": [
+      "id": "insight-succession-process",
+      "th": "succ",
+      "date": "2026-09-02",
+      "read": 4,
+      "title": "Succession is a process, not an event",
+      "dek": "The handover is the last step of succession, not the first.",
+      "body": [
+        {
+          "p": "Succession is often discussed as a date: the day the founder steps back. In practice, successful transitions are the product of years of preparation, and they involve two distinct successions that do not always coincide: succession in leadership and succession in ownership."
+        },
+        {
+          "h": "Two transitions, two timetables",
+          "p": "Leadership can be planned around competence and readiness. Ownership in many jurisdictions of the region is shaped by inheritance rules that apply whatever the family intends, unless lawful arrangements have been made in advance. Treating the two separately, and then aligning them, prevents a capable leader from finding they have no control, or controlling owners from having no role."
+        },
+        {
+          "h": "What preparation looks like",
+          "p": "A written timetable; development paths for candidates, including experience outside the business; a clear role for the outgoing generation; and legal documents reviewed against the family’s intentions. Above all, the conversation begins early, while everyone is able to take part in it."
+        }
+      ]
+    },
+    {
+      "id": "insight-women-family-enterprise",
+      "th": "women",
+      "date": "2026-07-18",
+      "read": 5,
+      "title": "Women in family enterprises: from contribution to recognition",
+      "dek": "Women have long sustained family enterprises. Governance can make that contribution visible and secure.",
+      "body": [
+        {
+          "p": "In many family enterprises women hold the family together, broker between branches and often work in the business informally. Their contribution is real but frequently unrecorded, and their position as owners can be weakened by informal practices even where the law grants them rights."
+        },
+        {
+          "h": "Where vulnerability arises",
+          "p": "Shares held but not voted; information not shared; roles performed without title or pay; decisions taken in settings where women are not present. None of these requires a legal violation. They arise from custom, and they can be addressed through governance."
+        },
+        {
+          "h": "Governance responses",
+          "p": "Equal access to information for all owners; clear criteria for family employment and board membership; representation in family councils; and attention to how marriage and inheritance affect each woman’s position. These are not concessions. They protect the enterprise by keeping all owners engaged and informed."
+        }
+      ]
+    }
+  ],
+  "cvLangs": "Arabic (native), English (fluent), French (fluent). Canadian and Lebanese nationalities; resident in the United Arab Emirates.",
+  "services": {
+    "crumb": "Services",
+    "title": "Services",
+    "lead": "Seven ways to work with Dr. Hammoud. Each has its own scope, terms and professional rules, and its own inquiry pathway.",
+    "list": [
       {
-       "t": "Keyboard",
-       "d": "All features, including the four-circle model and the self-assessment, work with a keyboard."
+        "id": "svc-consultancy",
+        "path": "advisory",
+        "t": "Consultancy",
+        "d": "Governance and structuring advice for business families, enterprises and institutions.",
+        "long": "Consultancy engagements address the governance, structure and institutional design of family enterprises and organisations. They combine legal understanding with governance design and a close reading of family and organisational dynamics.",
+        "incl": [
+          "Family business governance: protocols, constitutions, family councils and assemblies",
+          "Succession and continuity planning across leadership and ownership",
+          "Corporate governance: board structures, charters, delegation of authority, related-party policies",
+          "Board secretarial practice: agendas, minutes, resolutions and governance records",
+          "Institutional development and restructuring for social enterprises and NGOs",
+          "Women in family enterprises and next-generation development"
+        ],
+        "who": "Business families, family offices, SMEs, social enterprises, NGOs and public bodies.",
+        "ex": [
+          "Head of the Family Business and Wealth Division, Hammoud Law Firm",
+          "Board Secretary, Ardi Ardak S.A.L. since 2022",
+          "Executive Board Member and Treasurer, National Commission for Lebanese Women, 2017 to 2020"
+        ],
+        "note": "Where advice requires legal opinions or documents, these are provided through Hammoud Law Firm. Consultancy does not include investment or financial planning advice."
       },
       {
-       "t": "Languages",
-       "d": "Each page declares its language and direction, so screen readers pronounce Arabic, English and French correctly."
+        "id": "svc-research",
+        "path": "research",
+        "t": "Research",
+        "d": "Commissioned studies, policy papers and comparative legal research in three languages.",
+        "long": "Research services produce rigorous, usable knowledge for organisations that need to understand a legal, governance or institutional question before they act.",
+        "incl": [
+          "Comparative legal research across civil law and common law systems",
+          "Policy papers and localisation of international frameworks",
+          "Studies on family business, women’s economic participation and informal arrangements",
+          "Land tenure and agricultural legal studies",
+          "Case study research based on interviews",
+          "Research in Arabic, English and French"
+        ],
+        "who": "International organisations, universities, research centres, NGOs and development projects.",
+        "ex": [
+          "Study on women in family business, Arab Women Organization, 2019",
+          "Stateless People policy paper, Justice Without Frontiers, 2019",
+          "Strategy alignment research, Berghof Foundation, 2018",
+          "Research brief, UN ESCWA, 2017",
+          "Land tenure templates, CARE International BASATINE project, 2022 to 2023",
+          "Doctoral research, Université de Montréal"
+        ],
+        "link": "research"
       },
       {
-       "t": "Motion",
-       "d": "Animations stop when your device asks for reduced motion."
+        "id": "svc-mediation",
+        "path": "mediation",
+        "t": "Mediation",
+        "d": "Confidential mediation and conciliation for family, shareholder and partnership disputes.",
+        "long": "Mediation offers a structured and confidential process for parties who want to resolve a dispute while preserving relationships and keeping control of the outcome.",
+        "incl": [
+          "Family business and intergenerational disputes",
+          "Shareholder and partnership conflicts",
+          "Conciliation and structured dialogue",
+          "Preventive conflict management clauses and procedures",
+          "Cross-cultural processes in Arabic, English and French"
+        ],
+        "who": "Business families, shareholders, partners and organisations.",
+        "ex": [
+          "Certificate in Mediation, Saint Joseph University, 2023",
+          "Certificate in Arbitration as ADR, Beirut Chamber of Commerce, 2006",
+          "Mediation and conciliation initiative Tasweya, 2023"
+        ],
+        "link": "mediation"
       },
       {
-       "t": "Contrast and text",
-       "d": "Text meets AA contrast and can be enlarged to 200% without loss of content."
+        "id": "svc-lecturing",
+        "path": "academic",
+        "t": "Lecturing",
+        "d": "University courses, guest lectures and keynote talks on law, ethics and governance.",
+        "long": "Lecturing draws on three decades of teaching, from technical education to undergraduate and executive MBA classrooms, always built on real cases.",
+        "incl": [
+          "University courses in business law, the legal environment of business, ethics and social responsibility",
+          "Corporate governance and family business governance",
+          "Guest lectures and seminar series",
+          "Keynotes and panels at academic and professional conferences",
+          "Teaching in Arabic, English and French"
+        ],
+        "who": "Universities, business schools, executive education providers and conference organisers.",
+        "ex": [
+          "Visiting Assistant Professor, American University of Sharjah, since 2025",
+          "EMBA Senior Lecturer in Corporate Governance, AUB, since 2021",
+          "Law Lecturer, technical and vocational education, Beirut, 1995 to 2006"
+        ],
+        "link": "academia"
       },
       {
-       "t": "Feedback",
-       "d": "If you meet a barrier, please tell us through the contact page."
+        "id": "svc-training",
+        "path": "training",
+        "t": "Training",
+        "d": "Practical workshops, executive training and training of trainers.",
+        "long": "Training programmes turn legal and governance knowledge into skills participants can use immediately, through cases, exercises and simulations.",
+        "incl": [
+          "Executive workshops on family business governance and succession",
+          "Legal intensives for entrepreneurs: company registration, contracts, tax, governance, IP",
+          "Negotiation, mediation and conflict resolution skills",
+          "Land tenure contracts for agricultural projects",
+          "Training of trainers for development and SME support teams",
+          "Trademarks and company restructuring"
+        ],
+        "who": "Business schools, development organisations, chambers, associations and companies.",
+        "ex": [
+          "Catalyst of Growth programme, OSB AUB, 2025",
+          "Qudwa four-day legal intensive for women entrepreneurs, 2025",
+          "BASATINE three-day land tenure workshop, CARE International, 2025",
+          "Trademarks and restructuring, ESDU AUB, 2021",
+          "Training of trainers, AUB FAFS, 2020"
+        ]
+      },
+      {
+        "id": "svc-courses",
+        "path": "courses",
+        "t": "Course creation and development",
+        "d": "Syllabi, curricula, case studies and assessments for academic and executive programmes.",
+        "long": "Course development services design learning that is rigorous, practical and aligned with academic standards and professional needs.",
+        "incl": [
+          "Course and syllabus design aligned with learning outcomes",
+          "Curriculum development for law, ethics, governance and family business",
+          "Original case studies written from interviews",
+          "Assessments, rubrics and feedback design",
+          "Executive modules and blended or online formats",
+          "Integration of emerging topics: AI governance, ESG, sustainability"
+        ],
+        "who": "Universities, business schools, executive education centres and training institutes.",
+        "ex": [
+          "Co-author of a new law curriculum for technical and vocational education in Lebanon",
+          "Course design for Business Law and Ethics, American University of Sharjah",
+          "Case studies for the Catalyst of Growth programme, OSB AUB, 2025",
+          "Curriculum design for the EMBA Corporate Governance course, AUB"
+        ]
+      },
+      {
+        "id": "svc-translation",
+        "path": "translation",
+        "t": "Legal translation and documentation",
+        "d": "Legal translation, editing and official record keeping in Arabic, English and French.",
+        "long": "Precise legal language is a condition of legal certainty. Translation and documentation services keep meaning, terminology and form consistent across Arabic, English and French.",
+        "incl": [
+          "Legal translation between Arabic, English and French",
+          "Proofreading and editing of contracts, policies and legal documents",
+          "Bilingual and trilingual governance documents",
+          "Official record keeping: board minutes, resolutions and registers",
+          "Terminology alignment across civil and common law concepts"
+        ],
+        "who": "Companies, family enterprises, boards, NGOs and international organisations.",
+        "ex": [
+          "Legal translation and editing within Hammoud Law Firm practice",
+          "Board Secretary, Ardi Ardak S.A.L.: minutes, resolutions and records",
+          "Trilingual legal practice and teaching"
+        ],
+        "note": "Court-sworn (certified) translations are provided through the translation department of Hammoud Law Firm."
       }
-     ]
-    }
-   ]
-  },
-  "cv": {
-   "crumb": "Curriculum vitae",
-   "title": "Dr. Hania M. Hammoud, LL.D.",
-   "lead": "Lawyer · University Assistant Professor · Certified Family Business and Wealth Advisor (CFBA, CFWA) · Certified Mediator. hh@haniahammoud.com · linkedin.com/in/haniahammoud · American University of Sharjah, UAE"
-  },
-  "board": {
-   "crumb": "About",
-   "title": "Board and public service",
-   "lead": "Governance roles held in boards, national commissions and public institutions, and mentorship of women and entrepreneurs. These are roles Dr. Hammoud holds or has held; the organisations are independent of her own initiatives."
-  },
-  "partnerships": {
-   "crumb": "Engage",
-   "title": "Strategic partnerships",
-   "lead": "Dr. Hania M. Hammoud works with universities, business schools, family business networks, international organisations, NGOs and public institutions on programmes that connect law, governance, ethics, family enterprise and inclusion.",
-   "blocks": [
-    {
-     "type": "text",
-     "h": "Why partner",
-     "p": [
-      "Partners gain a single counterpart who combines legal practice since 1996, a doctorate comparing civil law and common law, Family Firm Institute certifications in family business and family wealth advising, certified mediation, and university teaching in governance, business law and ethics.",
-      "She works in Arabic, English and French, across Lebanon, the United Arab Emirates, the wider Arab region and North America, and has delivered programmes for academic, development, civil society and public sector partners."
-     ]
-    },
-    {
-     "type": "grid",
-     "h": "Ways to work together",
-     "items": [
-      {
-       "t": "Academic and executive education",
-       "d": "Co-designing and teaching courses, executive modules and case studies in corporate governance, family business, business law, ethics and social responsibility."
-      },
-      {
-       "t": "Research and policy",
-       "d": "Commissioned studies, policy papers and legal research, including the localisation of international frameworks for Arabic-speaking contexts."
-      },
-      {
-       "t": "Capacity building and training",
-       "d": "Workshops, training of trainers and practical toolkits for entrepreneurs, small businesses, field teams and women in business."
-      },
-      {
-       "t": "Family business networks",
-       "d": "Roundtables, family enterprise programmes, case studies and governance content for business families and their advisers."
-      },
-      {
-       "t": "Mediation and conflict prevention",
-       "d": "Programmes on mediation and structured dialogue for families, partners, organisations and communities."
-      },
-      {
-       "t": "Agri-food and land tenure",
-       "d": "Legal frameworks, standard agreements and stakeholder consultation for sustainable agriculture and rural development programmes."
-      },
-      {
-       "t": "Gender equality and inclusion",
-       "d": "Legal and governance analysis, conference facilitation and reporting on women’s economic and political participation."
-      }
-     ]
-    },
-    {
-     "type": "timeline",
-     "h": "Selected past collaborations",
-     "bg": "alt",
-     "items": [
-      {
-       "y": "2021 –",
-       "t": "Suliman S. Olayan School of Business, American University of Beirut",
-       "d": "EMBA course in Corporate Governance since 2021; in 2025, training and case studies on family business evolution for the Catalyst of Growth programme, and a four-day legal workshop for women entrepreneurs in the Qudwa Project."
-      },
-      {
-       "y": "2022 – 2025",
-       "t": "CARE International Lebanon, BASATINE project",
-       "d": "Land tenure methodology and two standard templates for long-term agricultural leasing and sharecropping (2022 to 2023), followed by a three-day workshop for field engineers and stakeholders (2025)."
-      },
-      {
-       "y": "2020 – 2025",
-       "t": "Faculty of Agricultural and Food Sciences, AUB (ESDU)",
-       "d": "Training of trainers on legal status and registration for small businesses (2020), training on trademarks and company restructuring (2021), and a 2025 talk on Lebanon’s agricultural future with Ardi Ardak S.A.L."
-      },
-      {
-       "y": "2023",
-       "t": "OSB, AUB and FBN Levant",
-       "d": "Organising committee of the Roundtable on the Resilience of Lebanese Family Businesses during Crises."
-      },
-      {
-       "y": "2017 – 2019",
-       "t": "United Nations ESCWA",
-       "d": "Brief on religious institutions (E/ESCWA/ECW/2017/Brief.10-8); rapporteur and facilitator at the Beijing +25 high-level conference with the Arab Women Organization (2019); speaker on women’s political participation with NCLW (2019)."
-      },
-      {
-       "y": "2018 – 2019",
-       "t": "Arab Women Organization",
-       "d": "Study and presentation on women in family business (2019) and a talk in Muscat on women in family business between legal right and family duties (2018)."
-      },
-      {
-       "y": "2018 – 2020",
-       "t": "GIZ Lebanon",
-       "d": "Mentor to municipal council members in Beirut and Akkar under the LEAD programme on strengthening women in decision making."
-      },
-      {
-       "y": "2018 – 2019",
-       "t": "Justice Without Frontiers",
-       "d": "Localisation of the Stateless People policy paper and panels on statelessness and on refugees’ and migrants’ access to justice."
-      },
-      {
-       "y": "2018",
-       "t": "Berghof Foundation",
-       "d": "Research aligning the national strategy and the Dar El Fatwa strategy against violent extremism."
-      },
-      {
-       "y": "2017 – 2019",
-       "t": "League of Arab States, OHCHR MENA, UNFPA and UNIDO",
-       "d": "Speaker, panelist and facilitator at regional events on nationality rights, human rights, gender justice and women’s economic empowerment."
-      }
-     ]
-    },
-    {
-     "type": "steps",
-     "h": "How a partnership starts",
-     "items": [
-      {
-       "t": "Conversation",
-       "d": "Objectives, audience, languages and context."
-      },
-      {
-       "t": "Proposal",
-       "d": "Scope, format, deliverables and timeline."
-      },
-      {
-       "t": "Delivery",
-       "d": "In Arabic, English or French, in person or online."
-      },
-      {
-       "t": "Review",
-       "d": "Outcomes, lessons and next steps."
-      }
-     ]
-    },
-    {
-     "type": "note",
-     "p": "The organisations above are past engagements recorded in Dr. Hammoud’s CV. They are shown as a record of work, not as current formal partnerships or endorsements. Legal services are provided only through Hammoud Law Firm."
-    },
-    {
-     "type": "cta",
-     "bg": "dark",
-     "h": "Propose a partnership",
-     "p": "Describe your organisation and the collaboration you have in mind.",
-     "btn": "Start the conversation",
-     "to": "contact",
-     "path": "partnership"
-    }
-   ]
-  },
-  "booking": {
-   "crumb": "Engage",
-   "title": "Book a meeting",
-   "lead": "Choose a time for an introductory conversation with Dr. Hania M. Hammoud, online or in person.",
-   "how": [
-    {
-     "t": "Choose a time",
-     "d": "Times are shown in your own time zone."
-    },
-    {
-     "t": "Tell us the subject",
-     "d": "A short description is enough. Please do not include confidential details."
-    },
-    {
-     "t": "Receive a confirmation",
-     "d": "You receive an email with the details and a link to change or cancel."
-    }
-   ],
-   "load": "Show the booking calendar",
-   "open": "Open the calendar in a new tab",
-   "privacy": "The calendar is provided by YouCanBook.me and loads only when you choose to show it. It uses essential cookies to complete the booking. A first conversation does not create a lawyer-client relationship; legal matters are handled through Hammoud Law Firm.",
-   "alt": "Prefer to write first?",
-   "altBtn": "Send an inquiry"
-  }
- },
- "cookie": {
-  "h": "Your privacy choices",
-  "p": "This website uses only essential browser storage to remember your language and your self-assessment answers on your own device. With your consent, it also uses privacy-friendly, cookieless analytics to understand which pages are useful. No advertising trackers are used.",
-  "yes": "Accept analytics",
-  "no": "Essential only"
- },
- "newsletter": {
-  "h": "The family enterprise letter",
-  "p": "A periodic letter on law, governance and family enterprise. No marketing, no sharing of your address. Choose your language."
- },
- "articles": [
-  {
-   "id": "insight-unwritten-constitution",
-   "th": "inf",
-   "date": "2026-11-20",
-   "read": 5,
-   "title": "The unwritten constitution of the family enterprise",
-   "dek": "Every business family already has a constitution. Most of it is not written down.",
-   "body": [
-    {
-     "p": "When families ask for a “family constitution”, they often imagine they are starting from nothing. They rarely are. Every business family already lives by rules: who speaks first at the table, which son or daughter is consulted, what the founder once promised a sibling, how profits are shared in a good year. These rules are unwritten, but they are real, and they are often more powerful than the articles of association."
-    },
-    {
-     "h": "Why the informal matters legally",
-     "p": "Legal systems tend to see only the formal layer: shares, directors, contracts. Yet disputes in family enterprises frequently turn on the informal layer: a verbal undertaking, a long tolerated practice, an expectation created by years of conduct. Depending on the jurisdiction, some of these may produce legal effects; many will not. The gap between what a family believes and what the law will enforce is where conflict grows."
-    },
-    {
-     "h": "Formalise with care",
-     "p": "Not every informal rule should be written down. Some work precisely because they are flexible. The task is to identify which unwritten rules carry rights, money or control, and to bring those into documents that are consistent with each other and with the applicable law, while leaving room for the trust that made the family enterprise possible in the first place."
-    },
-    {
-     "h": "A practical starting point",
-     "p": "Ask each generation, separately, to describe “how things are done here”. The differences between their answers are the agenda for the family’s first governance conversation."
-    }
-   ]
-  },
-  {
-   "id": "insight-four-circles",
-   "th": "gov",
-   "date": "2026-10-14",
-   "read": 4,
-   "title": "Four circles, one enterprise",
-   "dek": "Why governance that addresses only the company, or only the family, eventually fails.",
-   "body": [
-    {
-     "p": "Family business scholarship has long used overlapping circles to describe the family enterprise. Dr. Hammoud’s framework works with four: Family, Business, Ownership and Individuals. The fourth circle is deliberate. Family members are not only a collective; each has rights, a career, a spouse and a life that governance must respect."
-    },
-    {
-     "h": "Problems live in the overlaps",
-     "p": "An inheritance moves shares from one generation to the next and quietly changes who controls the board. A family member employed without a defined role blurs the line between family and business. An owner who wants to leave has no mechanism to do so. None of these is purely a family, business or legal problem. Each sits where two or more circles meet."
-    },
-    {
-     "h": "Governance as the connecting tissue",
-     "p": "This is why governance sits at the centre of the model. Its function is to connect: to make the family protocol, the shareholders’ agreement, the board charter and individual estate plans say the same thing, so that the enterprise does not have four different answers to one question."
-    }
-   ]
-  },
-  {
-   "id": "insight-succession-process",
-   "th": "succ",
-   "date": "2026-09-02",
-   "read": 4,
-   "title": "Succession is a process, not an event",
-   "dek": "The handover is the last step of succession, not the first.",
-   "body": [
-    {
-     "p": "Succession is often discussed as a date: the day the founder steps back. In practice, successful transitions are the product of years of preparation, and they involve two distinct successions that do not always coincide: succession in leadership and succession in ownership."
-    },
-    {
-     "h": "Two transitions, two timetables",
-     "p": "Leadership can be planned around competence and readiness. Ownership in many jurisdictions of the region is shaped by inheritance rules that apply whatever the family intends, unless lawful arrangements have been made in advance. Treating the two separately, and then aligning them, prevents a capable leader from finding they have no control, or controlling owners from having no role."
-    },
-    {
-     "h": "What preparation looks like",
-     "p": "A written timetable; development paths for candidates, including experience outside the business; a clear role for the outgoing generation; and legal documents reviewed against the family’s intentions. Above all, the conversation begins early, while everyone is able to take part in it."
-    }
-   ]
-  },
-  {
-   "id": "insight-women-family-enterprise",
-   "th": "women",
-   "date": "2026-07-18",
-   "read": 5,
-   "title": "Women in family enterprises: from contribution to recognition",
-   "dek": "Women have long sustained family enterprises. Governance can make that contribution visible and secure.",
-   "body": [
-    {
-     "p": "In many family enterprises women hold the family together, broker between branches and often work in the business informally. Their contribution is real but frequently unrecorded, and their position as owners can be weakened by informal practices even where the law grants them rights."
-    },
-    {
-     "h": "Where vulnerability arises",
-     "p": "Shares held but not voted; information not shared; roles performed without title or pay; decisions taken in settings where women are not present. None of these requires a legal violation. They arise from custom, and they can be addressed through governance."
-    },
-    {
-     "h": "Governance responses",
-     "p": "Equal access to information for all owners; clear criteria for family employment and board membership; representation in family councils; and attention to how marriage and inheritance affect each woman’s position. These are not concessions. They protect the enterprise by keeping all owners engaged and informed."
-    }
-   ]
-  }
- ],
- "cvLangs": "Arabic (native), English (fluent), French (fluent). Canadian and Lebanese nationalities; resident in the United Arab Emirates.",
- "services": {
-  "crumb": "Services",
-  "title": "Services",
-  "lead": "Seven ways to work with Dr. Hammoud. Each has its own scope, terms and professional rules, and its own inquiry pathway.",
-  "list": [
-   {
-    "id": "svc-consultancy",
-    "path": "advisory",
-    "t": "Consultancy",
-    "d": "Governance and structuring advice for business families, enterprises and institutions.",
-    "long": "Consultancy engagements address the governance, structure and institutional design of family enterprises and organisations. They combine legal understanding with governance design and a close reading of family and organisational dynamics.",
-    "incl": [
-     "Family business governance: protocols, constitutions, family councils and assemblies",
-     "Succession and continuity planning across leadership and ownership",
-     "Corporate governance: board structures, charters, delegation of authority, related-party policies",
-     "Board secretarial practice: agendas, minutes, resolutions and governance records",
-     "Institutional development and restructuring for social enterprises and NGOs",
-     "Women in family enterprises and next-generation development"
-    ],
-    "who": "Business families, family offices, SMEs, social enterprises, NGOs and public bodies.",
-    "ex": [
-     "Head of the Family Business and Wealth Division, Hammoud Law Firm",
-     "Board Secretary, Ardi Ardak S.A.L. since 2022",
-     "Executive Board Member and Treasurer, National Commission for Lebanese Women, 2017 to 2020"
-    ],
-    "note": "Where advice requires legal opinions or documents, these are provided through Hammoud Law Firm. Consultancy does not include investment or financial planning advice."
-   },
-   {
-    "id": "svc-research",
-    "path": "research",
-    "t": "Research",
-    "d": "Commissioned studies, policy papers and comparative legal research in three languages.",
-    "long": "Research services produce rigorous, usable knowledge for organisations that need to understand a legal, governance or institutional question before they act.",
-    "incl": [
-     "Comparative legal research across civil law and common law systems",
-     "Policy papers and localisation of international frameworks",
-     "Studies on family business, women’s economic participation and informal arrangements",
-     "Land tenure and agricultural legal studies",
-     "Case study research based on interviews",
-     "Research in Arabic, English and French"
-    ],
-    "who": "International organisations, universities, research centres, NGOs and development projects.",
-    "ex": [
-     "Study on women in family business, Arab Women Organization, 2019",
-     "Stateless People policy paper, Justice Without Frontiers, 2019",
-     "Strategy alignment research, Berghof Foundation, 2018",
-     "Research brief, UN ESCWA, 2017",
-     "Land tenure templates, CARE International BASATINE project, 2022 to 2023",
-     "Doctoral research, Université de Montréal"
-    ],
-    "link": "research"
-   },
-   {
-    "id": "svc-mediation",
-    "path": "mediation",
-    "t": "Mediation",
-    "d": "Confidential mediation and conciliation for family, shareholder and partnership disputes.",
-    "long": "Mediation offers a structured and confidential process for parties who want to resolve a dispute while preserving relationships and keeping control of the outcome.",
-    "incl": [
-     "Family business and intergenerational disputes",
-     "Shareholder and partnership conflicts",
-     "Conciliation and structured dialogue",
-     "Preventive conflict management clauses and procedures",
-     "Cross-cultural processes in Arabic, English and French"
-    ],
-    "who": "Business families, shareholders, partners and organisations.",
-    "ex": [
-     "Certificate in Mediation, Saint Joseph University, 2023",
-     "Certificate in Arbitration as ADR, Beirut Chamber of Commerce, 2006",
-     "Mediation and conciliation initiative Tasweya, 2023"
-    ],
-    "link": "mediation"
-   },
-   {
-    "id": "svc-lecturing",
-    "path": "academic",
-    "t": "Lecturing",
-    "d": "University courses, guest lectures and keynote talks on law, ethics and governance.",
-    "long": "Lecturing draws on three decades of teaching, from technical education to undergraduate and executive MBA classrooms, always built on real cases.",
-    "incl": [
-     "University courses in business law, the legal environment of business, ethics and social responsibility",
-     "Corporate governance and family business governance",
-     "Guest lectures and seminar series",
-     "Keynotes and panels at academic and professional conferences",
-     "Teaching in Arabic, English and French"
-    ],
-    "who": "Universities, business schools, executive education providers and conference organisers.",
-    "ex": [
-     "Visiting Assistant Professor, American University of Sharjah, since 2025",
-     "EMBA Senior Lecturer in Corporate Governance, AUB, since 2021",
-     "Law Lecturer, technical and vocational education, Beirut, 1995 to 2006"
-    ],
-    "link": "academia"
-   },
-   {
-    "id": "svc-training",
-    "path": "training",
-    "t": "Training",
-    "d": "Practical workshops, executive training and training of trainers.",
-    "long": "Training programmes turn legal and governance knowledge into skills participants can use immediately, through cases, exercises and simulations.",
-    "incl": [
-     "Executive workshops on family business governance and succession",
-     "Legal intensives for entrepreneurs: company registration, contracts, tax, governance, IP",
-     "Negotiation, mediation and conflict resolution skills",
-     "Land tenure contracts for agricultural projects",
-     "Training of trainers for development and SME support teams",
-     "Trademarks and company restructuring"
-    ],
-    "who": "Business schools, development organisations, chambers, associations and companies.",
-    "ex": [
-     "Catalyst of Growth programme, OSB AUB, 2025",
-     "Qudwa four-day legal intensive for women entrepreneurs, 2025",
-     "BASATINE three-day land tenure workshop, CARE International, 2025",
-     "Trademarks and restructuring, ESDU AUB, 2021",
-     "Training of trainers, AUB FAFS, 2020"
     ]
-   },
-   {
-    "id": "svc-courses",
-    "path": "courses",
-    "t": "Course creation and development",
-    "d": "Syllabi, curricula, case studies and assessments for academic and executive programmes.",
-    "long": "Course development services design learning that is rigorous, practical and aligned with academic standards and professional needs.",
-    "incl": [
-     "Course and syllabus design aligned with learning outcomes",
-     "Curriculum development for law, ethics, governance and family business",
-     "Original case studies written from interviews",
-     "Assessments, rubrics and feedback design",
-     "Executive modules and blended or online formats",
-     "Integration of emerging topics: AI governance, ESG, sustainability"
-    ],
-    "who": "Universities, business schools, executive education centres and training institutes.",
-    "ex": [
-     "Co-author of a new law curriculum for technical and vocational education in Lebanon",
-     "Course design for Business Law and Ethics, American University of Sharjah",
-     "Case studies for the Catalyst of Growth programme, OSB AUB, 2025",
-     "Curriculum design for the EMBA Corporate Governance course, AUB"
+  },
+  "vmo": {
+    "h": "Vision, mission and objectives",
+    "vision": {
+      "h": "Vision",
+      "p": "Family enterprises, institutions and communities across the Arab region and beyond that are governed fairly, transparently and sustainably, so that they hold together across generations and contribute to inclusive development."
+    },
+    "mission": {
+      "h": "Mission",
+      "p": "To bridge law, governance, ethics and family dynamics through rigorous research, practical advice, mediation and education, in Arabic, English and French, helping families, businesses and institutions make durable decisions, prevent and resolve conflict, and bring women and the next generation into leadership."
+    },
+    "objH": "Objectives",
+    "obj": [
+      {
+        "t": "Clarify the law of the family enterprise",
+        "d": "Comparative civil law and common law research turned into clear guidance for families, advisers and policymakers."
+      },
+      {
+        "t": "Strengthen governance",
+        "d": "Help families and boards adopt constitutions, councils, board structures, ownership rules and succession plans."
+      },
+      {
+        "t": "Prevent and resolve disputes",
+        "d": "Use mediation and structured dialogue to settle conflicts between generations, branches and partners before they reach court."
+      },
+      {
+        "t": "Educate responsible leaders",
+        "d": "Teach governance, business law and ethics, including ESG, sustainability and AI governance, through courses, executive education and case studies."
+      },
+      {
+        "t": "Advance gender equality and inclusion",
+        "d": "Promote women’s rights and roles in family business, the economy and decision making."
+      },
+      {
+        "t": "Support sustainable agriculture and social enterprise",
+        "d": "Develop fair land tenure frameworks and sound governance for social enterprises and rural communities."
+      }
     ]
-   },
-   {
-    "id": "svc-translation",
-    "path": "translation",
-    "t": "Legal translation and documentation",
-    "d": "Legal translation, editing and official record keeping in Arabic, English and French.",
-    "long": "Precise legal language is a condition of legal certainty. Translation and documentation services keep meaning, terminology and form consistent across Arabic, English and French.",
-    "incl": [
-     "Legal translation between Arabic, English and French",
-     "Proofreading and editing of contracts, policies and legal documents",
-     "Bilingual and trilingual governance documents",
-     "Official record keeping: board minutes, resolutions and registers",
-     "Terminology alignment across civil and common law concepts"
-    ],
-    "who": "Companies, family enterprises, boards, NGOs and international organisations.",
-    "ex": [
-     "Legal translation and editing within Hammoud Law Firm practice",
-     "Board Secretary, Ardi Ardak S.A.L.: minutes, resolutions and records",
-     "Trilingual legal practice and teaching"
-    ],
-    "note": "Court-sworn (certified) translations are provided through the translation department of Hammoud Law Firm."
-   }
-  ]
- },
- "vmo": {
-  "h": "Vision, mission and objectives",
-  "vision": {
-   "h": "Vision",
-   "p": "Family enterprises, institutions and communities across the Arab region and beyond that are governed fairly, transparently and sustainably, so that they hold together across generations and contribute to inclusive development."
-  },
-  "mission": {
-   "h": "Mission",
-   "p": "To bridge law, governance, ethics and family dynamics through rigorous research, practical advice, mediation and education, in Arabic, English and French, helping families, businesses and institutions make durable decisions, prevent and resolve conflict, and bring women and the next generation into leadership."
-  },
-  "objH": "Objectives",
-  "obj": [
-   {
-    "t": "Clarify the law of the family enterprise",
-    "d": "Comparative civil law and common law research turned into clear guidance for families, advisers and policymakers."
-   },
-   {
-    "t": "Strengthen governance",
-    "d": "Help families and boards adopt constitutions, councils, board structures, ownership rules and succession plans."
-   },
-   {
-    "t": "Prevent and resolve disputes",
-    "d": "Use mediation and structured dialogue to settle conflicts between generations, branches and partners before they reach court."
-   },
-   {
-    "t": "Educate responsible leaders",
-    "d": "Teach governance, business law and ethics, including ESG, sustainability and AI governance, through courses, executive education and case studies."
-   },
-   {
-    "t": "Advance gender equality and inclusion",
-    "d": "Promote women’s rights and roles in family business, the economy and decision making."
-   },
-   {
-    "t": "Support sustainable agriculture and social enterprise",
-    "d": "Develop fair land tenure frameworks and sound governance for social enterprises and rural communities."
-   }
-  ]
- }
+  }
 }
