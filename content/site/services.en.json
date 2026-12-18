@@ -281,10 +281,11 @@
       "id": "svc-translation",
       "path": "translation",
       "t": "Legal translation and documentation",
-      "d": "Legal translation, editing and official record keeping in Arabic, English and French.",
+      "d": "Legal translation, localization, editing and official record keeping in Arabic, English and French.",
       "long": "Precise legal language is a condition of legal certainty. Translation and documentation services keep meaning, terminology and form consistent across Arabic, English and French.",
       "incl": [
         "Legal translation between Arabic, English and French",
+        "Localization of legal, governance and institutional content for Arabic, English and French audiences",
         "Proofreading and editing of contracts, policies and legal documents",
         "Bilingual and trilingual governance documents",
         "Official record keeping: board minutes, resolutions and registers",

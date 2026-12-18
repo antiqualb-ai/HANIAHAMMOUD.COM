@@ -1,0 +1,109 @@
+{
+  "intro": "How each page appears in Google and other search engines. Title: about 60 characters, most important words first. Description: about 150 characters. Leave a field empty to use the page's own title and introduction.",
+  "keywords": [
+    "Lebanese lawyer",
+    "Lawyer in Beirut, Lebanon",
+    "Family business consulting",
+    "Family business governance",
+    "Family business culture",
+    "Family constitutions and family councils",
+    "Succession planning",
+    "Family wealth governance",
+    "Corporate governance",
+    "Board secretarial practice",
+    "Mediation and conciliation",
+    "Family business and shareholder mediation",
+    "Intellectual property",
+    "Technology transfer",
+    "Agribusiness and agri-food law",
+    "Land tenure",
+    "Business law",
+    "Business ethics",
+    "ESG and corporate social responsibility",
+    "Legal translation",
+    "Localization (Arabic, English, French)",
+    "Civil and common law"
+  ],
+  "pages": {
+    "home": {
+      "t": "Dr. Hania Hammoud | Lebanese Lawyer & Family Business Advisor",
+      "d": "Lebanese lawyer (LL.D.), certified family business and family wealth advisor (CFBA, CFWA) and mediator. Corporate governance, IP, agribusiness and legal translation."
+    },
+    "about": {
+      "t": "About Dr. Hania Hammoud | Lawyer, Mediator & Academic",
+      "d": "Lebanese lawyer with an LL.D. in civil and common law, certified family business and wealth advisor (CFBA, CFWA), certified mediator and university assistant professor."
+    },
+    "family": {
+      "t": "Family Business Consultant & Family Wealth Advisor | Dr. Hammoud",
+      "d": "Family business consulting: governance, family constitutions, family business culture, succession and family wealth governance (CFBA, CFWA). Lebanon, UAE, GCC."
+    },
+    "legal": {
+      "t": "Lebanese Lawyer | Corporate, Family Business, IP & Agribusiness Law",
+      "d": "Lebanese lawyer, Beirut Bar: business and corporate law, family business and succession, intellectual property, technology transfer, agribusiness and land tenure."
+    },
+    "mediation": {
+      "t": "Certified Mediator | Family Business & Shareholder Mediation",
+      "d": "Certified mediator for family business, shareholder, partnership and intergenerational disputes. Confidential mediation and conciliation in Arabic, English, French."
+    },
+    "academia": {
+      "t": "Business Law, Ethics & Corporate Governance Teaching | Dr. Hammoud",
+      "d": "University teaching in business law, business ethics, corporate governance and family business governance, from undergraduate courses to the executive MBA."
+    },
+    "services": {
+      "t": "Services | Legal Consultancy, Governance, Mediation & Translation",
+      "d": "Legal and corporate governance consultancy, family business advisory, mediation, research, training, lecturing and legal translation and localization."
+    },
+    "svc-consultancy": {
+      "t": "Legal & Corporate Governance Consultancy | Dr. Hania Hammoud",
+      "d": "Contracts, company formation, corporate governance, family business governance, intellectual property, agribusiness law, labor law, ethics and ESG."
+    },
+    "svc-mediation": {
+      "t": "Mediation Services | Family Business & Shareholder Disputes",
+      "d": "Confidential mediation and conciliation for family business, shareholder and partnership disputes by a certified mediator and lawyer."
+    },
+    "svc-translation": {
+      "t": "Legal Translation & Localization | Arabic, English, French",
+      "d": "Legal translation and localization between Arabic, English and French: contracts, policies, governance documents, board minutes and terminology."
+    },
+    "svc-research": {
+      "t": "Legal & Governance Research | Policy Papers and Studies",
+      "d": "Commissioned research and policy papers on family business law, governance, women in family enterprises, land tenure and institutional development."
+    },
+    "svc-training": {
+      "t": "Training | Corporate Governance, Family Business & Business Law",
+      "d": "Executive training and workshops on corporate governance, family business, business law, intellectual property, mediation and land tenure."
+    },
+    "svc-lecturing": {
+      "t": "Lectures & Keynotes | Law, Ethics and Corporate Governance",
+      "d": "University courses, guest lectures and keynotes on business law, ethics, corporate governance and family business, in Arabic, English and French."
+    },
+    "svc-courses": {
+      "t": "Course Design | Business Law, Ethics & Governance Curricula",
+      "d": "Syllabi, curricula, case studies and assessments for academic and executive programs in business law, ethics, governance and family business."
+    },
+    "ecosystem": {
+      "t": "The Family Enterprise Ecosystem | Family, Business, Ownership",
+      "d": "A family enterprise model: family, business, ownership and governance, with the individual at the centre. Explore each circle and how they interact."
+    },
+    "diagnostic": {
+      "t": "Family Business Governance Self-Assessment | Dr. Hammoud",
+      "d": "A short self-assessment of governance, ownership and succession in your family enterprise."
+    },
+    "speaking": {
+      "t": "Speaker on Family Business, Governance & Women in Business",
+      "d": "Keynotes, panels, workshops and media interviews on family business, corporate governance, women's economic empowerment and law, in three languages."
+    },
+    "research": {
+      "t": "Research & Publications | Family Business Law and Governance",
+      "d": "Publications and research on family business law, governance, succession, women in family enterprises, land tenure and institutional development."
+    },
+    "contact": {
+      "t": "Contact Dr. Hania Hammoud | Lawyer, Advisor and Mediator",
+      "d": "Contact Dr. Hania M. Hammoud for legal consultancy, family business and governance advisory, mediation, training or legal translation."
+    },
+    "partnerships": {
+      "t": "Strategic Partnerships | Universities, Institutions and Referrals",
+      "d": "Partnerships in education, research, governance and family enterprise, plus referrals to licensed professionals, including for immigration to Canada."
+    }
+  }
+}

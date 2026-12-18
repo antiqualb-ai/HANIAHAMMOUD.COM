@@ -281,10 +281,11 @@
       "id": "svc-translation",
       "path": "translation",
       "t": "Traduction juridique et documentation",
-      "d": "Traduction juridique, révision et tenue des registres officiels en arabe, en anglais et en français.",
+      "d": "Traduction juridique, localisation, révision et tenue des registres officiels en arabe, en anglais et en français.",
       "long": "La précision de la langue juridique conditionne la sécurité juridique. Les services de traduction et de documentation préservent le sens, la terminologie et la forme entre l’arabe, l’anglais et le français.",
       "incl": [
         "Traduction juridique entre l’arabe, l’anglais et le français",
+        "Localisation de contenus juridiques, de gouvernance et institutionnels pour des publics arabophones, anglophones et francophones",
         "Relecture et révision de contrats, politiques et documents juridiques",
         "Documents de gouvernance bilingues et trilingues",
         "Tenue des registres officiels : procès-verbaux, résolutions et registres",
