@@ -41,7 +41,7 @@ export const LogoPanel = ({ lang }: { lang: Lang }) => (
   <div className="portrait" aria-hidden="true">
     <Mark />
     <b>{BRAND.name(lang)}</b>
-    <small>{lang === 'ar' ? BRAND.tagline(lang) : <>Law, Governance &amp; Ethics Consultancy<br />Mediation</>}</small>
+    <small>{lang === 'ar' ? BRAND.tagline(lang) : <>Law, Governance &amp; Ethics Consultancy<br />Mediation &amp; Translation</>}</small>
   </div>
 );
 

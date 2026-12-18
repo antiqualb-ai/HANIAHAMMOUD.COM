@@ -29,7 +29,7 @@ export function t(l: Lang, path: string): Dict {
 export const BRAND = {
   name: (l: Lang) => (l === 'ar' ? 'الدكتورة هانية حمود' : 'Dr. Hania M. Hammoud'),
   tagline: (l: Lang) =>
-    l === 'ar' ? 'استشارات في القانون والحوكمة والأخلاقيات | الوساطة' : 'Law, Governance & Ethics Consultancy | Mediation',
+    l === 'ar' ? 'استشارات في القانون والحوكمة والأخلاقيات، والوساطة والترجمة' : 'Law, Governance & Ethics Consultancy, Mediation & Translation',
 };
 
 /** Plural helpers that were functions in the prototype. */
