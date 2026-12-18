@@ -6,18 +6,29 @@ export async function GET(req: NextRequest) {
   const state = req.nextUrl.searchParams.get('state');
   const saved = req.cookies.get('cms-oauth-state')?.value;
   const origin = req.nextUrl.origin;
+  const id = (process.env.GITHUB_OAUTH_CLIENT_ID || '').trim();
+  const secret = (process.env.GITHUB_OAUTH_CLIENT_SECRET || '').trim();
   let status = 'error';
-  let content: Record<string, string> = { error: 'Sign-in failed. Please close this window and try again.' };
-  if (code && state && saved && state === saved && process.env.GITHUB_OAUTH_CLIENT_ID && process.env.GITHUB_OAUTH_CLIENT_SECRET) {
+  let reason = '';
+  let content: Record<string, string> = {};
+  if (!code) reason = 'no_code';
+  else if (!id || !secret) reason = 'not_configured';
+  else if (!state || !saved || state !== saved) reason = 'state_mismatch';
+  else {
     const r = await fetch('https://github.com/login/oauth/access_token', {
       method: 'POST',
       headers: { Accept: 'application/json', 'Content-Type': 'application/json' },
-      body: JSON.stringify({ client_id: process.env.GITHUB_OAUTH_CLIENT_ID, client_secret: process.env.GITHUB_OAUTH_CLIENT_SECRET, code, redirect_uri: `${origin}/api/cms/callback` }),
+      body: JSON.stringify({ client_id: id, client_secret: secret, code, redirect_uri: `${origin}/api/cms/callback` }),
     }).then((x) => x.json()).catch(() => null);
     if (r?.access_token) {
       status = 'success';
       content = { token: r.access_token, provider: 'github' };
-    }
+    } else reason = r?.error || 'github_unreachable';
+  }
+  if (status === 'error') {
+    // Logged without any secret, so the cause can be read in Vercel's runtime logs.
+    console.error('cms sign-in failed:', reason, { hasCookie: !!saved, idLength: id.length, secretLength: secret.length });
+    content = { provider: 'github', error: `Sign-in failed (${reason}). Please close this window and try again.` };
   }
   const msg = JSON.stringify(`authorization:github:${status}:${JSON.stringify(content)}`);
   const html = `<!doctype html><meta charset="utf-8"><title>Signing in…</title><p style="font-family:sans-serif">Signing in…</p>
