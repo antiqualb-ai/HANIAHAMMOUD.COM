@@ -8,4 +8,6 @@ export function articles(l: Lang): Dict[] {
   const all = t(l, 'articles') as Dict[];
   return showDrafts() ? all : all.filter((a) => isPublished(a.id));
 }
+/** Vision, mission and objectives appear only once approved (or on preview builds). */
+export const vmoApproved = () => (published as { vmo?: boolean }).vmo === true;
 export const isDraft = (id: string) => !isPublished(id);

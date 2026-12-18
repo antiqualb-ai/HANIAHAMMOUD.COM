@@ -5,6 +5,7 @@ import { EcoSvg } from './Eco';
 import Archive from './Archive';
 import ContactForm from './ContactForm';
 import { BRAND, href, t, type Dict, type Lang } from '@/lib/i18n';
+import { showDrafts, vmoApproved } from '@/lib/articles';
 
 type Item = { t: string; d?: string; href?: string; y?: string };
 
@@ -59,7 +60,22 @@ export function Block({ lang, b }: { lang: Lang; b: Dict }) {
     case 'note':
       return <div className="note"><p>{b.p}</p></div>;
     case 'cta':
-      return <div className="sec-h"><div><H h={b.h} /><p className="lead" style={{ margin: 0 }}>{b.p}</p></div><Link className="btn" href={href(lang, b.to)}>{b.btn}</Link></div>;
+      return <div className="sec-h"><div><H h={b.h} /><p className="lead" style={{ margin: 0 }}>{b.p}</p></div><Link className="btn" href={href(lang, b.to, b.path)}>{b.btn}</Link></div>;
+    case 'vmo': {
+      const v = t(lang, 'vmo');
+      return (
+        <>
+          <h2>{v.h}</h2>
+          <div className="grid two">
+            <div className="card"><h3>{v.vision.h}</h3><p>{v.vision.p}</p></div>
+            <div className="card"><h3>{v.mission.h}</h3><p>{v.mission.p}</p></div>
+          </div>
+          <h3 style={{ marginTop: 28 }}>{v.objH}</h3>
+          <div className="grid">{v.obj.map((o: Item, i: number) => <div className="card" key={o.t}><span className="tag">{i + 1}</span><h3 style={{ marginTop: 8 }}>{o.t}</h3><p>{o.d}</p></div>)}</div>
+          {vmoApproved() ? null : <div className="note" style={{ marginTop: 22 }}><p>{t(lang, 'ui.vmoDraft')}</p></div>}
+        </>
+      );
+    }
     case 'bio':
       return <div className="split"><LogoPanel lang={lang} /><div><H h={b.h} />{b.p.map((x: string, i: number) => <p key={i}>{x}</p>)}</div></div>;
     case 'eco':
@@ -82,7 +98,7 @@ export function GenericPage({ lang, id }: { lang: Lang; id: string }) {
   return (
     <>
       <PageHead crumb={p.crumb} title={p.title} lead={p.lead} />
-      {p.blocks.map((b: Dict, i: number) => <Band key={i} bg={b.bg}><Block lang={lang} b={b} /></Band>)}
+      {p.blocks.filter((b: Dict) => b.type !== 'vmo' || vmoApproved() || showDrafts()).map((b: Dict, i: number) => <Band key={i} bg={b.bg}><Block lang={lang} b={b} /></Band>)}
     </>
   );
 }

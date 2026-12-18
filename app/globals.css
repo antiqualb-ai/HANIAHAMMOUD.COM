@@ -248,3 +248,4 @@ footer.foot .legal{grid-column:1/-1;border-top:1px solid #ffffff1c;padding-top:1
 
 #cookie{position:fixed;inset-inline:16px;bottom:16px;z-index:60;max-width:560px;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:18px 20px;box-shadow:0 12px 40px #0005}
 #cookie p{font-size:15px;margin:6px 0 12px}
+.band.dark .tag{background:#c6a66426;color:#e2c98d;border-color:#c6a66466}

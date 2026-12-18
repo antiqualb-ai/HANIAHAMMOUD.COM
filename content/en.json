@@ -14,7 +14,8 @@
    "insights": "Insights",
    "contact": "Contact",
    "svc-consultancy": "Consultancy",
-   "services": "Services"
+   "services": "Services",
+   "partnerships": "Partnerships"
   },
   "sub": "Law · Family enterprise · Governance · Legacy",
   "skip": "Skip to content",
@@ -153,7 +154,8 @@
   "contactDirect": "Direct contact",
   "email": "Email",
   "linkedin": "LinkedIn",
-  "firmContact": "Hammoud Law Firm"
+  "firmContact": "Hammoud Law Firm",
+  "vmoDraft": "Draft for Dr. Hammoud’s review: this vision, mission and objectives were drafted from her background, expertise and initiatives and will be published once she approves them."
  },
  "home": {
   "kicker": "Dr. Hania M. Hammoud, LL.D.",
@@ -482,6 +484,10 @@
       "She teaches at the American University of Sharjah, where she is Visiting Assistant Professor at the School of Business Administration, and at the Suliman S. Olayan School of Business of the American University of Beirut, where she is EMBA Senior Lecturer in Corporate Governance.",
       "Canadian-Lebanese, a native Arabic speaker working professionally in English and French, she has worked across Lebanon, the United Arab Emirates, Saudi Arabia, Qatar, Kuwait, Oman and the wider region, and in North American academic settings."
      ]
+    },
+    {
+     "type": "vmo",
+     "bg": "dark"
     },
     {
      "type": "q3",
@@ -1511,6 +1517,147 @@
    "crumb": "About",
    "title": "Board and public service",
    "lead": "Governance roles held in boards, national commissions and public institutions, and mentorship of women and entrepreneurs. These are roles Dr. Hammoud holds or has held; the organisations are independent of her own initiatives."
+  },
+  "partnerships": {
+   "crumb": "Engage",
+   "title": "Strategic partnerships",
+   "lead": "Dr. Hania M. Hammoud works with universities, business schools, family business networks, international organisations, NGOs and public institutions on programmes that connect law, governance, ethics, family enterprise and inclusion.",
+   "blocks": [
+    {
+     "type": "text",
+     "h": "Why partner",
+     "p": [
+      "Partners gain a single counterpart who combines legal practice since 1996, a doctorate comparing civil law and common law, Family Firm Institute certifications in family business and family wealth advising, certified mediation, and university teaching in governance, business law and ethics.",
+      "She works in Arabic, English and French, across Lebanon, the United Arab Emirates, the wider Arab region and North America, and has delivered programmes for academic, development, civil society and public sector partners."
+     ]
+    },
+    {
+     "type": "grid",
+     "h": "Ways to work together",
+     "items": [
+      {
+       "t": "Academic and executive education",
+       "d": "Co-designing and teaching courses, executive modules and case studies in corporate governance, family business, business law, ethics and social responsibility."
+      },
+      {
+       "t": "Research and policy",
+       "d": "Commissioned studies, policy papers and legal research, including the localisation of international frameworks for Arabic-speaking contexts."
+      },
+      {
+       "t": "Capacity building and training",
+       "d": "Workshops, training of trainers and practical toolkits for entrepreneurs, small businesses, field teams and women in business."
+      },
+      {
+       "t": "Family business networks",
+       "d": "Roundtables, family enterprise programmes, case studies and governance content for business families and their advisers."
+      },
+      {
+       "t": "Mediation and conflict prevention",
+       "d": "Programmes on mediation and structured dialogue for families, partners, organisations and communities."
+      },
+      {
+       "t": "Agri-food and land tenure",
+       "d": "Legal frameworks, standard agreements and stakeholder consultation for sustainable agriculture and rural development programmes."
+      },
+      {
+       "t": "Gender equality and inclusion",
+       "d": "Legal and governance analysis, conference facilitation and reporting on women’s economic and political participation."
+      }
+     ]
+    },
+    {
+     "type": "timeline",
+     "h": "Selected past collaborations",
+     "bg": "alt",
+     "items": [
+      {
+       "y": "2021 –",
+       "t": "Suliman S. Olayan School of Business, American University of Beirut",
+       "d": "EMBA course in Corporate Governance since 2021; in 2025, training and case studies on family business evolution for the Catalyst of Growth programme, and a four-day legal workshop for women entrepreneurs in the Qudwa Project."
+      },
+      {
+       "y": "2022 – 2025",
+       "t": "CARE International Lebanon, BASATINE project",
+       "d": "Land tenure methodology and two standard templates for long-term agricultural leasing and sharecropping (2022 to 2023), followed by a three-day workshop for field engineers and stakeholders (2025)."
+      },
+      {
+       "y": "2020 – 2025",
+       "t": "Faculty of Agricultural and Food Sciences, AUB (ESDU)",
+       "d": "Training of trainers on legal status and registration for small businesses (2020), training on trademarks and company restructuring (2021), and a 2025 talk on Lebanon’s agricultural future with Ardi Ardak S.A.L."
+      },
+      {
+       "y": "2023",
+       "t": "OSB, AUB and FBN Levant",
+       "d": "Organising committee of the Roundtable on the Resilience of Lebanese Family Businesses during Crises."
+      },
+      {
+       "y": "2017 – 2019",
+       "t": "United Nations ESCWA",
+       "d": "Brief on religious institutions (E/ESCWA/ECW/2017/Brief.10-8); rapporteur and facilitator at the Beijing +25 high-level conference with the Arab Women Organization (2019); speaker on women’s political participation with NCLW (2019)."
+      },
+      {
+       "y": "2018 – 2019",
+       "t": "Arab Women Organization",
+       "d": "Study and presentation on women in family business (2019) and a talk in Muscat on women in family business between legal right and family duties (2018)."
+      },
+      {
+       "y": "2018 – 2020",
+       "t": "GIZ Lebanon",
+       "d": "Mentor to municipal council members in Beirut and Akkar under the LEAD programme on strengthening women in decision making."
+      },
+      {
+       "y": "2018 – 2019",
+       "t": "Justice Without Frontiers",
+       "d": "Localisation of the Stateless People policy paper and panels on statelessness and on refugees’ and migrants’ access to justice."
+      },
+      {
+       "y": "2018",
+       "t": "Berghof Foundation",
+       "d": "Research aligning the national strategy and the Dar El Fatwa strategy against violent extremism."
+      },
+      {
+       "y": "2017 – 2019",
+       "t": "League of Arab States, OHCHR MENA, UNFPA and UNIDO",
+       "d": "Speaker, panelist and facilitator at regional events on nationality rights, human rights, gender justice and women’s economic empowerment."
+      }
+     ]
+    },
+    {
+     "type": "steps",
+     "h": "How a partnership starts",
+     "items": [
+      {
+       "t": "Conversation",
+       "d": "Objectives, audience, languages and context."
+      },
+      {
+       "t": "Proposal",
+       "d": "Scope, format, deliverables and timeline."
+      },
+      {
+       "t": "Delivery",
+       "d": "In Arabic, English or French, in person or online."
+      },
+      {
+       "t": "Review",
+       "d": "Outcomes, lessons and next steps."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "p": "The organisations above are past engagements recorded in Dr. Hammoud’s CV. They are shown as a record of work, not as current formal partnerships or endorsements. Legal services are provided only through Hammoud Law Firm."
+    },
+    {
+     "type": "cta",
+     "bg": "dark",
+     "h": "Propose a partnership",
+     "p": "Describe your organisation and the collaboration you have in mind.",
+     "btn": "Start the conversation",
+     "to": "contact",
+     "path": "partnership"
+    }
+   ]
   }
  },
  "cookie": {
@@ -1773,6 +1920,44 @@
      "Trilingual legal practice and teaching"
     ],
     "note": "Court-sworn (certified) translations are provided through the translation department of Hammoud Law Firm."
+   }
+  ]
+ },
+ "vmo": {
+  "h": "Vision, mission and objectives",
+  "vision": {
+   "h": "Vision",
+   "p": "Family enterprises, institutions and communities across the Arab region and beyond that are governed fairly, transparently and sustainably, so that they hold together across generations and contribute to inclusive development."
+  },
+  "mission": {
+   "h": "Mission",
+   "p": "To bridge law, governance, ethics and family dynamics through rigorous research, practical advice, mediation and education, in Arabic, English and French, helping families, businesses and institutions make durable decisions, prevent and resolve conflict, and bring women and the next generation into leadership."
+  },
+  "objH": "Objectives",
+  "obj": [
+   {
+    "t": "Clarify the law of the family enterprise",
+    "d": "Comparative civil law and common law research turned into clear guidance for families, advisers and policymakers."
+   },
+   {
+    "t": "Strengthen governance",
+    "d": "Help families and boards adopt constitutions, councils, board structures, ownership rules and succession plans."
+   },
+   {
+    "t": "Prevent and resolve disputes",
+    "d": "Use mediation and structured dialogue to settle conflicts between generations, branches and partners before they reach court."
+   },
+   {
+    "t": "Educate responsible leaders",
+    "d": "Teach governance, business law and ethics, including ESG, sustainability and AI governance, through courses, executive education and case studies."
+   },
+   {
+    "t": "Advance gender equality and inclusion",
+    "d": "Promote women’s rights and roles in family business, the economy and decision making."
+   },
+   {
+    "t": "Support sustainable agriculture and social enterprise",
+    "d": "Develop fair land tenure frameworks and sound governance for social enterprises and rural communities."
    }
   ]
  }

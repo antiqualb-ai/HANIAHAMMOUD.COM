@@ -23,7 +23,7 @@ export default function Footer({ lang }: { lang: Lang }) {
         </div>
         <div>
           <b>{f.engage}</b>
-          {['speaking', 'initiatives', 'insights', 'contact'].map((k) => L(k))}
+          {['speaking', 'initiatives', 'partnerships', 'insights', 'contact'].map((k) => L(k))}
           {L('ecosystem', t(lang, 'eco.title'))}
           {L('diagnostic', t(lang, 'diag.title'))}
         </div>

@@ -12,7 +12,7 @@ export function corpus(l: Lang): Doc[] {
   const e = t(l, 'eco');
   Object.values(e.dims as Record<string, Dict>).forEach((d) => add([d.name + '.', d.q, d.d, ...d.issues, ...d.tools].join('. '), 'ecosystem', e.title + ': ' + d.name));
   (e.over as Dict[]).forEach((o) => add(o.t + ' ' + o.d, 'ecosystem', e.title + ': ' + o.t));
-  ['about', 'family', 'legal', 'mediation', 'academia', 'speaking', 'initiatives'].forEach((k) => {
+  ['about', 'family', 'legal', 'mediation', 'academia', 'speaking', 'initiatives', 'partnerships'].forEach((k) => {
     const p = t(l, 'pages.' + k);
     (p.blocks as Dict[]).forEach((b) => {
       (b.items || []).forEach((i: Dict) => add(i.d || i.t || '', k, p.title + ': ' + i.t));

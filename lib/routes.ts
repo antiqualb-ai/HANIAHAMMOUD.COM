@@ -1,8 +1,8 @@
 import { dict, t, type Lang } from './i18n';
 
 export const NAV = ['about', 'svc-consultancy', 'services', 'family', 'research', 'speaking', 'insights', 'contact'];
-export const AREAS = ['family', 'legal', 'mediation', 'academia', 'initiatives'];
-export const GENERIC = ['about', 'family', 'legal', 'mediation', 'academia', 'speaking', 'initiatives', 'privacy', 'accessibility'];
+export const AREAS = ['family', 'legal', 'mediation', 'academia', 'initiatives', 'partnerships'];
+export const GENERIC = ['about', 'family', 'legal', 'mediation', 'academia', 'speaking', 'initiatives', 'partnerships', 'privacy', 'accessibility'];
 export const SPECIAL = ['ecosystem', 'diagnostic', 'research', 'insights', 'contact', 'cv', 'board', 'services'];
 export const SLUGS = [...GENERIC, ...SPECIAL];
 
@@ -14,7 +14,7 @@ export function currentNav(id: string) {
   if (id === 'svc-consultancy') return 'svc-consultancy';
   if (['ecosystem', 'diagnostic'].includes(id)) return 'family';
   if (['cv', 'board'].includes(id)) return 'about';
-  if (['legal', 'mediation', 'academia', 'initiatives', 'services'].includes(id) || id.startsWith('svc-')) return 'services';
+  if (['legal', 'mediation', 'academia', 'initiatives', 'partnerships', 'services'].includes(id) || id.startsWith('svc-')) return 'services';
   if (id.startsWith('insight-')) return 'insights';
   return id;
 }
