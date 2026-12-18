@@ -41,3 +41,15 @@ npm run build && npm start   # production build
 ## Deploy
 
 Import this repository in Vercel, set the environment variables from `.env.example`, deploy, then connect haniahammoud.com (registered at GoDaddy) by setting the A record for `@` and the CNAME for `www` to the values Vercel shows. Full steps: the strategy document, section "Deployment".
+
+## Editing content (Sanity)
+
+The editing studio lives at `/studio` on the site itself.
+
+1. Create a free project at sanity.io (dataset `production`) and add `https://haniahammoud.com` and the Vercel preview address under API > CORS origins (with credentials).
+2. In Vercel, set `NEXT_PUBLIC_SANITY_PROJECT_ID` (and `NEXT_PUBLIC_SANITY_DATASET` if not `production`), then redeploy.
+3. Invite editors in Sanity (roles: Administrator, Editor).
+
+Schemas in `sanity/schemas/`: every text field has English (required), Arabic and French. Articles carry a status; only **Approved** articles are published.
+
+Status: the studio and schemas (articles, research library) are in place. Pages still read from `content/*.json`; moving each content type to Sanity (`lib/sanity.ts` already reads approved articles) is the next step, with a one-time import of the current texts.
