@@ -20,8 +20,8 @@
     },
     "academic": {
       "t": "Academic invitation",
-      "d": "Courses, guest lectures, programmes",
-      "n": "Universities and business schools: please include the programme, audience level and dates."
+      "d": "Courses, guest lectures, programs",
+      "n": "Universities and business schools: please include the program, audience level and dates."
     },
     "speaking": {
       "t": "Speaking engagement",
@@ -35,8 +35,8 @@
     },
     "partnership": {
       "t": "Institutional partnership",
-      "d": "Organisations and programmes",
-      "n": "Please describe your organisation and the proposed collaboration."
+      "d": "Organizations and programs",
+      "n": "Please describe your organization and the proposed collaboration."
     },
     "media": {
       "t": "Media inquiry",
@@ -51,7 +51,7 @@
     "courses": {
       "t": "Course creation and development",
       "d": "Syllabi, curricula, case studies",
-      "n": "Please describe the institution, programme level, course topic and the timeline for delivery."
+      "n": "Please describe the institution, program level, course topic and the timeline for delivery."
     },
     "translation": {
       "t": "Legal translation and documentation",

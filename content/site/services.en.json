@@ -8,7 +8,7 @@
       "path": "advisory",
       "t": "Consultancy",
       "d": "Governance and structuring advice for business families, enterprises and institutions.",
-      "long": "Consultancy engagements address the governance, structure and institutional design of family enterprises and organisations. They combine legal understanding with governance design and a close reading of family and organisational dynamics.",
+      "long": "Consultancy engagements address the governance, structure and institutional design of family enterprises and organizations. They combine legal understanding with governance design and a close reading of family and organisational dynamics.",
       "incl": [
         "Family business governance: protocols, constitutions, family councils and assemblies",
         "Succession and continuity planning across leadership and ownership",
@@ -30,16 +30,16 @@
       "path": "research",
       "t": "Research",
       "d": "Commissioned studies, policy papers and comparative legal research in three languages.",
-      "long": "Research services produce rigorous, usable knowledge for organisations that need to understand a legal, governance or institutional question before they act.",
+      "long": "Research services produce rigorous, usable knowledge for organizations that need to understand a legal, governance or institutional question before they act.",
       "incl": [
         "Comparative legal research across civil law and common law systems",
-        "Policy papers and localisation of international frameworks",
+        "Policy papers and localization of international frameworks",
         "Studies on family business, women’s economic participation and informal arrangements",
         "Land tenure and agricultural legal studies",
         "Case study research based on interviews",
         "Research in Arabic, English and French"
       ],
-      "who": "International organisations, universities, research centres, NGOs and development projects.",
+      "who": "International organizations, universities, research centers, NGOs and development projects.",
       "ex": [
         "Study on women in family business, Arab Women Organization, 2019",
         "Stateless People policy paper, Justice Without Frontiers, 2019",
@@ -63,9 +63,9 @@
         "Preventive conflict management clauses and procedures",
         "Cross-cultural processes in Arabic, English and French"
       ],
-      "who": "Business families, shareholders, partners and organisations.",
+      "who": "Business families, shareholders, partners and organizations.",
       "ex": [
-        "Certificate in Mediation, Saint Joseph University, 2023",
+        "Certificate in Mediation, Université Saint-Joseph de Beyrouth, 2023",
         "Certificate in Arbitration as ADR, Beirut Chamber of Commerce, 2006",
         "Mediation and conciliation initiative Tasweya, 2023"
       ],
@@ -84,7 +84,7 @@
         "Keynotes and panels at academic and professional conferences",
         "Teaching in Arabic, English and French"
       ],
-      "who": "Universities, business schools, executive education providers and conference organisers.",
+      "who": "Universities, business schools, executive education providers and conference organizers.",
       "ex": [
         "Visiting Assistant Professor, American University of Sharjah, since 2025",
         "EMBA Senior Lecturer in Corporate Governance, AUB, since 2021",
@@ -97,7 +97,7 @@
       "path": "training",
       "t": "Training",
       "d": "Practical workshops, executive training and training of trainers.",
-      "long": "Training programmes turn legal and governance knowledge into skills participants can use immediately, through cases, exercises and simulations.",
+      "long": "Training programs turn legal and governance knowledge into skills participants can use immediately, through cases, exercises and simulations.",
       "incl": [
         "Executive workshops on family business governance and succession",
         "Legal intensives for entrepreneurs: company registration, contracts, tax, governance, IP",
@@ -106,9 +106,9 @@
         "Training of trainers for development and SME support teams",
         "Trademarks and company restructuring"
       ],
-      "who": "Business schools, development organisations, chambers, associations and companies.",
+      "who": "Business schools, development organizations, chambers, associations and companies.",
       "ex": [
-        "Catalyst of Growth programme, OSB AUB, 2025",
+        "Catalyst of Growth program, OSB AUB, 2025",
         "Qudwa four-day legal intensive for women entrepreneurs, 2025",
         "BASATINE three-day land tenure workshop, CARE International, 2025",
         "Trademarks and restructuring, ESDU AUB, 2021",
@@ -119,7 +119,7 @@
       "id": "svc-courses",
       "path": "courses",
       "t": "Course creation and development",
-      "d": "Syllabi, curricula, case studies and assessments for academic and executive programmes.",
+      "d": "Syllabi, curricula, case studies and assessments for academic and executive programs.",
       "long": "Course development services design learning that is rigorous, practical and aligned with academic standards and professional needs.",
       "incl": [
         "Course and syllabus design aligned with learning outcomes",
@@ -129,11 +129,11 @@
         "Executive modules and blended or online formats",
         "Integration of emerging topics: AI governance, ESG, sustainability"
       ],
-      "who": "Universities, business schools, executive education centres and training institutes.",
+      "who": "Universities, business schools, executive education centers and training institutes.",
       "ex": [
         "Co-author of a new law curriculum for technical and vocational education in Lebanon",
         "Course design for Business Law and Ethics, American University of Sharjah",
-        "Case studies for the Catalyst of Growth programme, OSB AUB, 2025",
+        "Case studies for the Catalyst of Growth program, OSB AUB, 2025",
         "Curriculum design for the EMBA Corporate Governance course, AUB"
       ]
     },
@@ -150,7 +150,7 @@
         "Official record keeping: board minutes, resolutions and registers",
         "Terminology alignment across civil and common law concepts"
       ],
-      "who": "Companies, family enterprises, boards, NGOs and international organisations.",
+      "who": "Companies, family enterprises, boards, NGOs and international organizations.",
       "ex": [
         "Legal translation and editing within Hammoud Law Firm practice",
         "Board Secretary, Ardi Ardak S.A.L.: minutes, resolutions and records",

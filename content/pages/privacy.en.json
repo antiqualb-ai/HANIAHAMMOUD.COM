@@ -8,7 +8,7 @@
       "items": [
         {
           "t": "What is collected",
-          "d": "Only what you submit in a form (name, email, organisation, country, message) and, with consent, anonymous usage statistics."
+          "d": "Only what you submit in a form (name, email, organization, country, message) and, with consent, anonymous usage statistics."
         },
         {
           "t": "Why",

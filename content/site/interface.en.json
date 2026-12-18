@@ -66,7 +66,7 @@
     "form": {
       "name": "Full name",
       "email": "Email",
-      "org": "Organisation",
+      "org": "Organization",
       "country": "Country",
       "lang": "Preferred language",
       "msg": "How can Dr. Hammoud help?",
@@ -111,7 +111,7 @@
       "explore": "Explore",
       "engage": "Engage",
       "legal": "Legal information",
-      "disc": "The content of this website is general information and educational material. It is not legal advice and does not create a lawyer-client relationship. Legal services are provided only through Hammoud Law Firm and are subject to the professional rules of the jurisdictions in which its lawyers are admitted. Admission in one jurisdiction does not authorise practice in another. Advisory and mediation services are distinct from legal representation and from financial, investment or tax advice.",
+      "disc": "The content of this website is general information and educational material. It is not legal advice and does not create a lawyer-client relationship. Legal services are provided only through Hammoud Law Firm and are subject to the professional rules of the jurisdictions in which its lawyers are admitted. Admission in one jurisdiction does not authorize practice in another. Advisory and mediation services are distinct from legal representation and from financial, investment or tax advice.",
       "privacy": "Privacy notice",
       "cookies": "Cookie preferences",
       "access": "Accessibility statement",
@@ -127,7 +127,7 @@
       "research": "Research and publications",
       "education": "Education",
       "certs": "Certifications",
-      "honours": "Honours and awards",
+      "honours": "Honors and awards",
       "speak": "Speaking engagements",
       "media": "Media appearances",
       "mentor": "Mentorship",
@@ -140,7 +140,7 @@
       "expert": "Guest expert",
       "facilitator": "Facilitator",
       "rapporteur": "Rapporteur and facilitator",
-      "committee": "Organising committee member"
+      "committee": "Organizing committee member"
     },
     "arch": {
       "all": "All",

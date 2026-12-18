@@ -15,7 +15,7 @@
   "ecoCaption": "Family, Business, Ownership, Individuals: four circles held together by governance. Select a circle.",
   "whoH": "Clarifying complexity. Strengthening governance. Nurturing legacies.",
   "whoP": [
-    "Most advisers see one circle. Corporate lawyers see the company, wealth managers see the assets, family therapists see the relationships. Business families live in all of them at once, and their most serious difficulties usually begin where the circles overlap: an inheritance that silently changes who controls the board, a sibling employed without a role description, a verbal promise made by a founder that no document records.",
+    "Most advisors see one circle. Corporate lawyers see the company, wealth managers see the assets, family therapists see the relationships. Business families live in all of them at once, and their most serious difficulties usually begin where the circles overlap: an inheritance that silently changes who controls the board, a sibling employed without a role description, a verbal promise made by a founder that no document records.",
     "Dr. Hammoud’s work starts from that overlap. Trained in both civil and common law and certified in family business and family wealth advising, she combines legal precision with an understanding of how families actually decide, disagree and hand over."
   ],
   "q3": [
@@ -53,7 +53,7 @@
     {
       "to": "academia",
       "t": "Academia and executive education",
-      "d": "University teaching, executive programmes, workshops and academic collaboration."
+      "d": "University teaching, executive programs, workshops and academic collaboration."
     },
     {
       "to": "research",
@@ -96,19 +96,19 @@
     },
     {
       "t": "Université de Montréal",
-      "d": "Doctor of Laws (LL.D.), civil and common law, with honour and distinction"
+      "d": "Doctor of Laws (LL.D.), civil and common law, with honor and distinction"
     },
     {
       "t": "Family Firm Institute",
       "d": "Certificate in Family Business Advising (CFBA) and Family Wealth Advising (CFWA)"
     },
     {
-      "t": "Saint Joseph University",
+      "t": "Université Saint-Joseph de Beyrouth",
       "d": "Certificate in Mediation"
     }
   ],
   "ctaH": "Begin with a conversation.",
-  "ctaP": "Whether you are a business family preparing a transition, an institution planning a programme or an organiser building an agenda, choose the pathway that fits and your inquiry will reach the right desk.",
+  "ctaP": "Whether you are a business family preparing a transition, an institution planning a program or an organizer building an agenda, choose the pathway that fits and your inquiry will reach the right desk.",
   "ctaB": "Choose an inquiry pathway",
   "trans": {
     "k": "Arabic · English · French",

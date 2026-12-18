@@ -33,7 +33,7 @@
         "Role confusion between owners, directors and managers",
         "Board without independent perspective",
         "Related-party dealings",
-        "Professionalising management",
+        "Professionalizing management",
         "Crisis resilience"
       ],
       "tools": [
@@ -104,13 +104,13 @@
       "a": "indiv",
       "b": "family",
       "t": "Belonging and autonomy",
-      "d": "Recognising personal choices without fracturing family unity."
+      "d": "Recognizing personal choices without fracturing family unity."
     },
     {
       "a": "indiv",
       "b": "owner",
       "t": "Exit and liquidity",
-      "d": "Allowing an owner to leave fairly without destabilising the company."
+      "d": "Allowing an owner to leave fairly without destabilizing the company."
     },
     {
       "a": "indiv",
