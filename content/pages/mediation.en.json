@@ -1,0 +1,104 @@
+{
+  "crumb": "Mediation",
+  "title": "Mediation and conflict resolution",
+  "lead": "A structured, confidential process for preserving relationships, clarifying interests and reaching durable agreements.",
+  "blocks": [
+    {
+      "type": "q3",
+      "items": [
+        {
+          "t": "What is often overlooked",
+          "d": "In family enterprises the dispute is rarely about the presenting issue. Shares, salaries and seats on a board often carry questions of recognition and fairness."
+        },
+        {
+          "t": "What she brings",
+          "d": "A certified mediator who also understands the legal and governance structures behind the conflict, and the cultural codes of the region."
+        },
+        {
+          "t": "Why engage",
+          "d": "Litigation decides who wins. Mediation lets families and partners decide how they will continue."
+        }
+      ]
+    },
+    {
+      "type": "grid",
+      "bg": "alt",
+      "h": "Mediation areas",
+      "items": [
+        {
+          "t": "Family business mediation",
+          "d": "Disputes among family owners, managers and branches."
+        },
+        {
+          "t": "Intergenerational disputes",
+          "d": "Founders and successors, timing, roles and recognition."
+        },
+        {
+          "t": "Shareholder conflicts",
+          "d": "Deadlock, dividends, information and exit."
+        },
+        {
+          "t": "Partnership disputes",
+          "d": "Disagreements between business partners, family or not."
+        },
+        {
+          "t": "Preventive conflict management",
+          "d": "Dispute resolution clauses and early-warning procedures in protocols."
+        },
+        {
+          "t": "Conciliation and structured dialogue",
+          "d": "Facilitated conversations before positions harden."
+        },
+        {
+          "t": "Cross-cultural approaches",
+          "d": "Processes adapted to Arab, francophone and anglophone contexts and to mixed families."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "h": "The mediation process",
+      "items": [
+        {
+          "t": "Intake",
+          "d": "Separate confidential conversations and agreement on the process."
+        },
+        {
+          "t": "Clarifying interests",
+          "d": "Moving from positions to underlying needs and concerns."
+        },
+        {
+          "t": "Generating options",
+          "d": "Exploring solutions that fit the family, the business and each individual."
+        },
+        {
+          "t": "Agreement",
+          "d": "A written settlement, with independent legal advice for each party where appropriate."
+        },
+        {
+          "t": "Follow-up",
+          "d": "Governance changes that prevent the same dispute from returning."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "bg": "dark",
+      "h": "Tasweya",
+      "p": [
+        "Tasweya is a mediation and conciliation initiative established in 2023. Dr. Hammoud’s mediation work can be conducted through Tasweya where appropriate. Tasweya has its own institutional identity; this website describes it for information and does not speak on its behalf."
+      ]
+    },
+    {
+      "type": "note",
+      "p": "A mediator is neutral and does not provide legal advice to any party. Dr. Hammoud does not act as lawyer for any party in a matter she mediates, and Hammoud Law Firm does not take on a matter in which she has acted as mediator, subject to the applicable professional rules."
+    },
+    {
+      "type": "cta",
+      "h": "Request a confidential mediation conversation",
+      "p": "Describe the nature of the situation in general terms. Details are discussed only once a confidential setting is agreed.",
+      "btn": "Request mediation",
+      "to": "contact"
+    }
+  ]
+}

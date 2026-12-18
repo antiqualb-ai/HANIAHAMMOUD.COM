@@ -1,0 +1,24 @@
+{
+  "crumb": "Engage",
+  "title": "Book a meeting",
+  "lead": "Choose a time for an introductory conversation with Dr. Hania M. Hammoud, online or in person.",
+  "how": [
+    {
+      "t": "Choose a time",
+      "d": "Times are shown in your own time zone."
+    },
+    {
+      "t": "Tell us the subject",
+      "d": "A short description is enough. Please do not include confidential details."
+    },
+    {
+      "t": "Receive a confirmation",
+      "d": "You receive an email with the details and a link to change or cancel."
+    }
+  ],
+  "load": "Show the booking calendar",
+  "open": "Open the calendar in a new tab",
+  "privacy": "The calendar is provided by YouCanBook.me and loads only when you choose to show it. It uses essential cookies to complete the booking. A first conversation does not create a lawyer-client relationship; legal matters are handled through Hammoud Law Firm.",
+  "alt": "Prefer to write first?",
+  "altBtn": "Send an inquiry"
+}

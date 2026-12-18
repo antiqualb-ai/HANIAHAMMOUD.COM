@@ -1,0 +1,107 @@
+{
+  "crumb": "Academia",
+  "title": "Academia and education",
+  "lead": "Teaching the law and governance of business to undergraduates, executives and practitioners.",
+  "blocks": [
+    {
+      "type": "grid",
+      "h": "University teaching",
+      "items": [
+        {
+          "t": "American University of Sharjah",
+          "d": "Visiting Assistant Professor, School of Business Administration. Business Law and Legal Environment; Business Ethics and Social Responsibility. Case-based teaching on contracts, governance, IP, employment, ESG and AI governance."
+        },
+        {
+          "t": "American University of Beirut",
+          "d": "EMBA Senior Lecturer in Corporate Governance, Suliman S. Olayan School of Business (since 2021)."
+        },
+        {
+          "t": "Earlier teaching",
+          "d": "Law lecturer, coordinator and guidance counsellor in technical and vocational education in Lebanon (1995 to 2006); co-author of a new law curriculum."
+        }
+      ]
+    },
+    {
+      "type": "grid",
+      "bg": "alt",
+      "h": "Executive education and training",
+      "items": [
+        {
+          "t": "Catalyst of Growth",
+          "d": "OSB, AUB (2025). Family business evolution and ecosystem; original case studies."
+        },
+        {
+          "t": "Qudwa: legalising and registering startups",
+          "d": "OSB, AUB (2025). Four-day legal intensive for women entrepreneurs."
+        },
+        {
+          "t": "Agricultural land tenure",
+          "d": "CARE International, BASATINE project (2025). Three-day workshop on tenure contracts, negotiation and conflict resolution."
+        },
+        {
+          "t": "Trademarks and restructuring",
+          "d": "ESDU, FAFS, AUB (2021)."
+        },
+        {
+          "t": "Training of trainers",
+          "d": "AUB FAFS (2020). Legal status and registration for SMEs."
+        }
+      ]
+    },
+    {
+      "type": "grid",
+      "h": "Teaching themes",
+      "items": [
+        {
+          "t": "Business law and the legal environment",
+          "d": ""
+        },
+        {
+          "t": "Business ethics and social responsibility",
+          "d": ""
+        },
+        {
+          "t": "Corporate governance",
+          "d": ""
+        },
+        {
+          "t": "Family business governance",
+          "d": ""
+        },
+        {
+          "t": "Legal aspects of family enterprises",
+          "d": ""
+        },
+        {
+          "t": "Ethics, sustainability and responsible business",
+          "d": ""
+        }
+      ]
+    },
+    {
+      "type": "q3",
+      "bg": "dark",
+      "items": [
+        {
+          "t": "What is often overlooked",
+          "d": "Business students meet family enterprises everywhere in their careers, yet rarely study them as legal and governance systems."
+        },
+        {
+          "t": "What she brings",
+          "d": "Practice-based teaching built on real cases, in three languages, for undergraduate, executive and professional audiences."
+        },
+        {
+          "t": "Why collaborate",
+          "d": "For courses, executive modules, guest lectures and case writing on family enterprise law and governance."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "h": "For universities and executive education providers",
+      "p": "Dr. Hammoud welcomes collaboration on courses, executive programmes, guest lectures, case writing and joint research.",
+      "btn": "Propose a collaboration",
+      "to": "contact"
+    }
+  ]
+}

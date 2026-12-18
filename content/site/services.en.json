@@ -1,0 +1,162 @@
+{
+  "crumb": "Services",
+  "title": "Services",
+  "lead": "Seven ways to work with Dr. Hammoud. Each has its own scope, terms and professional rules, and its own inquiry pathway.",
+  "list": [
+    {
+      "id": "svc-consultancy",
+      "path": "advisory",
+      "t": "Consultancy",
+      "d": "Governance and structuring advice for business families, enterprises and institutions.",
+      "long": "Consultancy engagements address the governance, structure and institutional design of family enterprises and organisations. They combine legal understanding with governance design and a close reading of family and organisational dynamics.",
+      "incl": [
+        "Family business governance: protocols, constitutions, family councils and assemblies",
+        "Succession and continuity planning across leadership and ownership",
+        "Corporate governance: board structures, charters, delegation of authority, related-party policies",
+        "Board secretarial practice: agendas, minutes, resolutions and governance records",
+        "Institutional development and restructuring for social enterprises and NGOs",
+        "Women in family enterprises and next-generation development"
+      ],
+      "who": "Business families, family offices, SMEs, social enterprises, NGOs and public bodies.",
+      "ex": [
+        "Head of the Family Business and Wealth Division, Hammoud Law Firm",
+        "Board Secretary, Ardi Ardak S.A.L. since 2022",
+        "Executive Board Member and Treasurer, National Commission for Lebanese Women, 2017 to 2020"
+      ],
+      "note": "Where advice requires legal opinions or documents, these are provided through Hammoud Law Firm. Consultancy does not include investment or financial planning advice."
+    },
+    {
+      "id": "svc-research",
+      "path": "research",
+      "t": "Research",
+      "d": "Commissioned studies, policy papers and comparative legal research in three languages.",
+      "long": "Research services produce rigorous, usable knowledge for organisations that need to understand a legal, governance or institutional question before they act.",
+      "incl": [
+        "Comparative legal research across civil law and common law systems",
+        "Policy papers and localisation of international frameworks",
+        "Studies on family business, women’s economic participation and informal arrangements",
+        "Land tenure and agricultural legal studies",
+        "Case study research based on interviews",
+        "Research in Arabic, English and French"
+      ],
+      "who": "International organisations, universities, research centres, NGOs and development projects.",
+      "ex": [
+        "Study on women in family business, Arab Women Organization, 2019",
+        "Stateless People policy paper, Justice Without Frontiers, 2019",
+        "Strategy alignment research, Berghof Foundation, 2018",
+        "Research brief, UN ESCWA, 2017",
+        "Land tenure templates, CARE International BASATINE project, 2022 to 2023",
+        "Doctoral research, Université de Montréal"
+      ],
+      "link": "research"
+    },
+    {
+      "id": "svc-mediation",
+      "path": "mediation",
+      "t": "Mediation",
+      "d": "Confidential mediation and conciliation for family, shareholder and partnership disputes.",
+      "long": "Mediation offers a structured and confidential process for parties who want to resolve a dispute while preserving relationships and keeping control of the outcome.",
+      "incl": [
+        "Family business and intergenerational disputes",
+        "Shareholder and partnership conflicts",
+        "Conciliation and structured dialogue",
+        "Preventive conflict management clauses and procedures",
+        "Cross-cultural processes in Arabic, English and French"
+      ],
+      "who": "Business families, shareholders, partners and organisations.",
+      "ex": [
+        "Certificate in Mediation, Saint Joseph University, 2023",
+        "Certificate in Arbitration as ADR, Beirut Chamber of Commerce, 2006",
+        "Mediation and conciliation initiative Tasweya, 2023"
+      ],
+      "link": "mediation"
+    },
+    {
+      "id": "svc-lecturing",
+      "path": "academic",
+      "t": "Lecturing",
+      "d": "University courses, guest lectures and keynote talks on law, ethics and governance.",
+      "long": "Lecturing draws on three decades of teaching, from technical education to undergraduate and executive MBA classrooms, always built on real cases.",
+      "incl": [
+        "University courses in business law, the legal environment of business, ethics and social responsibility",
+        "Corporate governance and family business governance",
+        "Guest lectures and seminar series",
+        "Keynotes and panels at academic and professional conferences",
+        "Teaching in Arabic, English and French"
+      ],
+      "who": "Universities, business schools, executive education providers and conference organisers.",
+      "ex": [
+        "Visiting Assistant Professor, American University of Sharjah, since 2025",
+        "EMBA Senior Lecturer in Corporate Governance, AUB, since 2021",
+        "Law Lecturer, technical and vocational education, Beirut, 1995 to 2006"
+      ],
+      "link": "academia"
+    },
+    {
+      "id": "svc-training",
+      "path": "training",
+      "t": "Training",
+      "d": "Practical workshops, executive training and training of trainers.",
+      "long": "Training programmes turn legal and governance knowledge into skills participants can use immediately, through cases, exercises and simulations.",
+      "incl": [
+        "Executive workshops on family business governance and succession",
+        "Legal intensives for entrepreneurs: company registration, contracts, tax, governance, IP",
+        "Negotiation, mediation and conflict resolution skills",
+        "Land tenure contracts for agricultural projects",
+        "Training of trainers for development and SME support teams",
+        "Trademarks and company restructuring"
+      ],
+      "who": "Business schools, development organisations, chambers, associations and companies.",
+      "ex": [
+        "Catalyst of Growth programme, OSB AUB, 2025",
+        "Qudwa four-day legal intensive for women entrepreneurs, 2025",
+        "BASATINE three-day land tenure workshop, CARE International, 2025",
+        "Trademarks and restructuring, ESDU AUB, 2021",
+        "Training of trainers, AUB FAFS, 2020"
+      ]
+    },
+    {
+      "id": "svc-courses",
+      "path": "courses",
+      "t": "Course creation and development",
+      "d": "Syllabi, curricula, case studies and assessments for academic and executive programmes.",
+      "long": "Course development services design learning that is rigorous, practical and aligned with academic standards and professional needs.",
+      "incl": [
+        "Course and syllabus design aligned with learning outcomes",
+        "Curriculum development for law, ethics, governance and family business",
+        "Original case studies written from interviews",
+        "Assessments, rubrics and feedback design",
+        "Executive modules and blended or online formats",
+        "Integration of emerging topics: AI governance, ESG, sustainability"
+      ],
+      "who": "Universities, business schools, executive education centres and training institutes.",
+      "ex": [
+        "Co-author of a new law curriculum for technical and vocational education in Lebanon",
+        "Course design for Business Law and Ethics, American University of Sharjah",
+        "Case studies for the Catalyst of Growth programme, OSB AUB, 2025",
+        "Curriculum design for the EMBA Corporate Governance course, AUB"
+      ]
+    },
+    {
+      "id": "svc-translation",
+      "path": "translation",
+      "t": "Legal translation and documentation",
+      "d": "Legal translation, editing and official record keeping in Arabic, English and French.",
+      "long": "Precise legal language is a condition of legal certainty. Translation and documentation services keep meaning, terminology and form consistent across Arabic, English and French.",
+      "incl": [
+        "Legal translation between Arabic, English and French",
+        "Proofreading and editing of contracts, policies and legal documents",
+        "Bilingual and trilingual governance documents",
+        "Official record keeping: board minutes, resolutions and registers",
+        "Terminology alignment across civil and common law concepts"
+      ],
+      "who": "Companies, family enterprises, boards, NGOs and international organisations.",
+      "ex": [
+        "Legal translation and editing within Hammoud Law Firm practice",
+        "Board Secretary, Ardi Ardak S.A.L.: minutes, resolutions and records",
+        "Trilingual legal practice and teaching"
+      ],
+      "note": "Court-sworn (certified) translations are provided through the translation department of Hammoud Law Firm."
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "ui": {
+    "draft": "Articles à l’état de projet, soumis à la relecture et à l’approbation de la Dre Hammoud avant publication.",
+    "nav": {
+      "home": "Accueil",
+      "about": "À propos",
+      "family": "Entreprise familiale",
+      "legal": "Pratique juridique",
+      "mediation": "Médiation",
+      "academia": "Enseignement",
+      "research": "Recherche",
+      "speaking": "Conférences",
+      "initiatives": "Initiatives",
+      "insights": "Analyses",
+      "contact": "Contact",
+      "svc-consultancy": "Conseil",
+      "services": "Services",
+      "partnerships": "Partenariats",
+      "booking": "Prendre rendez-vous",
+      "blogs": "Blogs",
+      "svc-translation": "Traduction"
+    },
+    "sub": "Droit · Entreprise familiale · Gouvernance · Héritage",
+    "skip": "Aller au contenu",
+    "more": "Lire la suite",
+    "explore": "Découvrir",
+    "back": "Retour aux analyses",
+    "ecoLink": "Explorer l’écosystème",
+    "diagLink": "Faire l’auto-évaluation de gouvernance",
+    "themes": {
+      "fbl": "Droit de l’entreprise familiale",
+      "gov": "Gouvernance de l’entreprise familiale",
+      "succ": "Succession et continuité",
+      "wealth": "Patrimoine familial et propriété",
+      "women": "Les femmes et l’entreprise familiale",
+      "med": "Médiation et résolution des conflits",
+      "inf": "Économies informelles et développement institutionnel",
+      "ai": "IA, technologie et transformation du droit",
+      "esg": "ESG, durabilité et ODD",
+      "orange": "Économie orange et entrepreneuriat créatif"
+    },
+    "types": {
+      "doctoral": "Recherche doctorale",
+      "thesis": "Mémoire",
+      "study": "Étude",
+      "paper": "Document de politique",
+      "brief": "Note de recherche",
+      "project": "Projet de recherche",
+      "case": "Études de cas",
+      "talk": "Communication",
+      "article": "Article"
+    },
+    "langs": {
+      "en": "anglais",
+      "ar": "arabe",
+      "fr": "français",
+      "": "—"
+    },
+    "lib": {
+      "search": "Rechercher dans la bibliothèque",
+      "allThemes": "Tous les thèmes",
+      "allTypes": "Tous les types",
+      "none": "Aucun résultat pour ces filtres.",
+      "lang": "Langue"
+    },
+    "form": {
+      "name": "Nom complet",
+      "email": "Courriel",
+      "org": "Organisation",
+      "country": "Pays",
+      "lang": "Langue de préférence",
+      "msg": "Comment la Dre Hammoud peut-elle vous aider ?",
+      "consent": "J’accepte que mes données servent uniquement à répondre à cette demande, conformément à la politique de confidentialité.",
+      "send": "Envoyer la demande",
+      "sent": "Merci. Sur le site en ligne, cette demande est transmise de façon sécurisée au bon interlocuteur et vous recevez un courriel de confirmation. Dans cette démonstration, rien n’a été envoyé.",
+      "event": "Nom et date de l’événement",
+      "audience": "Public et taille prévue",
+      "format": "Format (conférence, table ronde, atelier)",
+      "sub": "S’abonner",
+      "subOk": "Merci. Sur le site en ligne, vous recevriez un courriel pour confirmer votre abonnement (double consentement). Rien n’a été envoyé depuis cette démonstration.",
+      "required": "Veuillez remplir les champs obligatoires et cocher la case de consentement."
+    },
+    "ai": {
+      "fab": "Interroger l’assistant documentaire",
+      "title": "Assistant documentaire",
+      "ph": "Gouvernance, succession, médiation…",
+      "send": "Demander",
+      "hello": "Je vous guide dans les contenus publics de ce site : articles, recherches et explications sur la gouvernance de l’entreprise familiale, la succession et la médiation. Je réponds uniquement à partir des contenus publiés et j’indique toujours mes sources.",
+      "disc": "Information pédagogique uniquement. Ceci n’est pas un avis juridique et ne crée aucune relation avocat-client. Ne communiquez aucune information confidentielle ou personnelle.",
+      "none": "Je n’ai pas trouvé cette information dans les contenus publiés. Vous pouvez consulter la bibliothèque de recherche ou envoyer une demande.",
+      "found": "Voici ce qu’indiquent les contenus publiés :",
+      "src": "Source",
+      "personal": "Votre question semble porter sur une situation personnelle ou familiale précise. Je ne peux partager que des contenus pédagogiques généraux. Pour un avis sur votre situation, utilisez le formulaire de contact afin qu’elle soit traitée de manière confidentielle.",
+      "sugg": [
+        "Qu’est-ce qu’une charte familiale ?",
+        "Comment préparer une succession ?",
+        "Qu’est-ce que la médiation familiale d’entreprise ?",
+        "Quels sont les quatre cercles ?"
+      ]
+    },
+    "diag": {
+      "run": "Voir mes résultats",
+      "reset": "Recommencer",
+      "score": "Maturité globale de la gouvernance",
+      "print": "Copier le résumé",
+      "copied": "Résumé copié.",
+      "sample": "Des réponses d’exemple, pour une famille fictive, sont affichées. Modifiez une réponse ou recommencez pour évaluer votre propre entreprise."
+    },
+    "foot": {
+      "about": "Dre Hania M. Hammoud, LL.D. Avocate au Barreau de Beyrouth, conseillère certifiée en entreprise familiale et en patrimoine familial (CFBA, CFWA), médiatrice certifiée et professeure adjointe d’université.",
+      "explore": "Découvrir",
+      "engage": "Collaborer",
+      "legal": "Informations juridiques",
+      "disc": "Le contenu de ce site constitue une information générale et pédagogique. Il ne s’agit pas d’un avis juridique et il ne crée aucune relation avocat-client. Les services juridiques sont fournis exclusivement par le cabinet Hammoud Law Firm et sont soumis aux règles professionnelles des juridictions où ses avocats sont inscrits. L’inscription dans une juridiction n’autorise pas l’exercice dans une autre. Les services de conseil et de médiation sont distincts de la représentation juridique ainsi que du conseil financier, en investissement ou fiscal.",
+      "privacy": "Politique de confidentialité",
+      "cookies": "Préférences de cookies",
+      "access": "Déclaration d’accessibilité",
+      "demo": "Version de démonstration. Les formulaires, abonnements et rendez-vous sont simulés et n’envoient rien."
+    },
+    "cvLink": "Curriculum vitae complet",
+    "boardLink": "Conseils et service public",
+    "cvSec": {
+      "academic": "Fonctions universitaires",
+      "legal": "Pratique juridique",
+      "service": "Conseils et service public",
+      "training": "Formation et animation",
+      "research": "Recherche et publications",
+      "education": "Formation universitaire",
+      "certs": "Certifications",
+      "honours": "Distinctions",
+      "speak": "Conférences",
+      "media": "Interventions dans les médias",
+      "mentor": "Mentorat",
+      "languages": "Langues et nationalité"
+    },
+    "roles": {
+      "speaker": "Conférencière",
+      "panelist": "Panéliste",
+      "guest": "Invitée",
+      "expert": "Experte invitée",
+      "facilitator": "Animatrice",
+      "rapporteur": "Rapporteuse et animatrice",
+      "committee": "Membre du comité d’organisation"
+    },
+    "arch": {
+      "all": "Tout",
+      "talk": "Conférences",
+      "media": "Médias",
+      "search": "Rechercher dans les archives"
+    },
+    "cvDl": "Télécharger le CV (PDF)",
+    "cvDlNote": "Sur le site en ligne, ce bouton télécharge le CV à jour en PDF, généré à partir du même contenu. Les téléchargements sont désactivés dans cette démonstration.",
+    "svcAsk": "Envoyer une demande",
+    "svcIncl": "Ce que comprend le service",
+    "svcFor": "Pour",
+    "svcEx": "Expérience",
+    "contactDirect": "Contact direct",
+    "email": "Courriel",
+    "linkedin": "LinkedIn",
+    "firmContact": "Hammoud Law Firm",
+    "vmoDraft": "Projet soumis à la Dre Hammoud : cette vision, cette mission et ces objectifs ont été rédigés à partir de son parcours, de son expertise et de ses initiatives, et seront publiés après son approbation."
+  },
+  "cookie": {
+    "h": "Vos choix de confidentialité",
+    "p": "Ce site utilise uniquement le stockage essentiel de votre navigateur pour mémoriser votre langue et vos réponses à l’auto-évaluation, sur votre appareil. Avec votre accord, il utilise aussi une mesure d’audience respectueuse de la vie privée, sans cookies, pour savoir quelles pages sont utiles. Aucun traceur publicitaire n’est utilisé.",
+    "yes": "Accepter la mesure d’audience",
+    "no": "Essentiel uniquement"
+  },
+  "newsletter": {
+    "h": "La lettre de l’entreprise familiale",
+    "p": "Une lettre périodique sur le droit, la gouvernance et l’entreprise familiale. Sans publicité, sans partage de votre adresse. Choisissez votre langue."
+  },
+  "cvLangs": "Arabe (langue maternelle), anglais (courant), français (courant). Nationalités canadienne et libanaise ; résidente des Émirats arabes unis."
+}

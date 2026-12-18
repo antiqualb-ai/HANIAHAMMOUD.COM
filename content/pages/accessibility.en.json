@@ -1,0 +1,32 @@
+{
+  "crumb": "Legal information",
+  "title": "Accessibility statement",
+  "lead": "This website aims to conform to the Web Content Accessibility Guidelines (WCAG) 2.2, level AA.",
+  "blocks": [
+    {
+      "type": "grid",
+      "items": [
+        {
+          "t": "Keyboard",
+          "d": "All features, including the four-circle model and the self-assessment, work with a keyboard."
+        },
+        {
+          "t": "Languages",
+          "d": "Each page declares its language and direction, so screen readers pronounce Arabic, English and French correctly."
+        },
+        {
+          "t": "Motion",
+          "d": "Animations stop when your device asks for reduced motion."
+        },
+        {
+          "t": "Contrast and text",
+          "d": "Text meets AA contrast and can be enlarged to 200% without loss of content."
+        },
+        {
+          "t": "Feedback",
+          "d": "If you meet a barrier, please tell us through the contact page."
+        }
+      ]
+    }
+  ]
+}

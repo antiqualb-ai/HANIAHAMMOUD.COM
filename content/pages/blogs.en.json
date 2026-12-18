@@ -1,0 +1,18 @@
+{
+  "crumb": "Writing",
+  "title": "Blogs",
+  "lead": "Dr. Hammoud’s own blogs, with their latest posts. Each post opens on the blog where it was published.",
+  "latest": "Latest posts",
+  "visit": "Visit the blog",
+  "none": "Latest posts could not be loaded just now. Please visit the blog directly.",
+  "blogs": {
+    "familybusiness": {
+      "t": "Family Business Insights",
+      "d": "Reflections on family business identity, governance, succession, communication, leadership, mediation and family wealth, in English and Arabic."
+    },
+    "sparkles": {
+      "t": "Hammoud Sparkles",
+      "d": ""
+    }
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "crumb": "Enseignement",
+  "title": "Enseignement et formation",
+  "lead": "Enseigner le droit et la gouvernance des affaires aux étudiants, aux dirigeants et aux praticiens.",
+  "blocks": [
+    {
+      "type": "grid",
+      "h": "Enseignement universitaire",
+      "items": [
+        {
+          "t": "American University of Sharjah",
+          "d": "Professeure adjointe invitée, School of Business Administration. Droit des affaires et environnement juridique ; éthique des affaires et responsabilité sociale. Enseignement par cas : contrats, gouvernance, PI, droit du travail, ESG et gouvernance de l’IA."
+        },
+        {
+          "t": "Université américaine de Beyrouth",
+          "d": "Chargée de cours principale en gouvernance d’entreprise, EMBA, Suliman S. Olayan School of Business (depuis 2021)."
+        },
+        {
+          "t": "Enseignement antérieur",
+          "d": "Enseignante de droit, coordinatrice et conseillère d’orientation dans l’enseignement technique et professionnel au Liban (1995-2006) ; co-autrice d’un nouveau programme de droit."
+        }
+      ]
+    },
+    {
+      "type": "grid",
+      "bg": "alt",
+      "h": "Formation des dirigeants et ateliers",
+      "items": [
+        {
+          "t": "Catalyst of Growth",
+          "d": "OSB, AUB (2025). Évolution et écosystème de l’entreprise familiale ; études de cas originales."
+        },
+        {
+          "t": "Qudwa : légaliser et immatriculer une start-up",
+          "d": "OSB, AUB (2025). Formation juridique intensive de quatre jours pour entrepreneures."
+        },
+        {
+          "t": "Tenure foncière agricole",
+          "d": "CARE International, projet BASATINE (2025). Atelier de trois jours sur les contrats de tenure, la négociation et la résolution des conflits."
+        },
+        {
+          "t": "Marques et restructuration",
+          "d": "ESDU, FAFS, AUB (2021)."
+        },
+        {
+          "t": "Formation de formateurs",
+          "d": "FAFS, AUB (2020). Statut juridique et immatriculation des PME."
+        }
+      ]
+    },
+    {
+      "type": "grid",
+      "h": "Thèmes d’enseignement",
+      "items": [
+        {
+          "t": "Droit des affaires et environnement juridique",
+          "d": ""
+        },
+        {
+          "t": "Éthique des affaires et responsabilité sociale",
+          "d": ""
+        },
+        {
+          "t": "Gouvernance d’entreprise",
+          "d": ""
+        },
+        {
+          "t": "Gouvernance de l’entreprise familiale",
+          "d": ""
+        },
+        {
+          "t": "Aspects juridiques de l’entreprise familiale",
+          "d": ""
+        },
+        {
+          "t": "Éthique, durabilité et entreprise responsable",
+          "d": ""
+        }
+      ]
+    },
+    {
+      "type": "q3",
+      "bg": "dark",
+      "items": [
+        {
+          "t": "Ce qui est souvent négligé",
+          "d": "Les étudiants en gestion rencontreront des entreprises familiales tout au long de leur carrière, mais les étudient rarement comme systèmes juridiques et de gouvernance."
+        },
+        {
+          "t": "Ce qu’elle apporte",
+          "d": "Un enseignement fondé sur la pratique et des cas réels, en trois langues, pour des publics étudiants, dirigeants et professionnels."
+        },
+        {
+          "t": "Pourquoi collaborer",
+          "d": "Pour des cours, modules exécutifs, conférences invitées et rédaction de cas sur le droit et la gouvernance de l’entreprise familiale."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "h": "Universités et organismes de formation des dirigeants",
+      "p": "La Dre Hammoud accueille les collaborations : cours, programmes exécutifs, conférences invitées, rédaction de cas et recherche conjointe.",
+      "btn": "Proposer une collaboration",
+      "to": "contact"
+    }
+  ]
+}

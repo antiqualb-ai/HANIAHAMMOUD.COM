@@ -1,0 +1,63 @@
+{
+  "crumb": "Contact",
+  "title": "Collaborer",
+  "lead": "Choisissez la voie qui correspond à votre demande. Chacune parvient au bon interlocuteur et est traitée selon ses propres règles professionnelles.",
+  "paths": {
+    "legal": {
+      "t": "Demande juridique",
+      "d": "Transmise à Hammoud Law Firm",
+      "n": "Les demandes juridiques sont traitées par Hammoud Law Firm, qui vérifie l’absence de conflit d’intérêts avant toute intervention. N’incluez aucune information confidentielle dans ce premier message. L’envoi de ce formulaire ne crée pas de relation avocat-client."
+    },
+    "advisory": {
+      "t": "Conseil en entreprise familiale",
+      "d": "Gouvernance, succession, protocoles",
+      "n": "Décrivez votre entreprise familiale et votre question en termes généraux. Un premier entretien est confidentiel."
+    },
+    "mediation": {
+      "t": "Demande de médiation",
+      "d": "Famille, associés, partenaires",
+      "n": "Décrivez la situation en termes généraux uniquement. N’identifiez les parties qu’une fois un processus confidentiel convenu."
+    },
+    "academic": {
+      "t": "Invitation académique",
+      "d": "Cours, conférences, programmes",
+      "n": "Universités et écoles de commerce : précisez le programme, le niveau du public et les dates."
+    },
+    "speaking": {
+      "t": "Conférence",
+      "d": "Conférences, tables rondes, ateliers",
+      "n": "Précisez l’événement, la date, le public et le format."
+    },
+    "research": {
+      "t": "Collaboration de recherche",
+      "d": "Recherche conjointe, rédaction de cas",
+      "n": "Décrivez la question de recherche, les partenaires et le calendrier."
+    },
+    "partnership": {
+      "t": "Partenariat institutionnel",
+      "d": "Organisations et programmes",
+      "n": "Présentez votre organisation et la collaboration envisagée."
+    },
+    "media": {
+      "t": "Demande média",
+      "d": "Entretiens, commentaires",
+      "n": "Précisez le média, le sujet, la langue et l’échéance."
+    },
+    "training": {
+      "t": "Demande de formation",
+      "d": "Ateliers, dirigeants, renforcement des capacités",
+      "n": "Précisez le public, le nombre de participants, la langue, la durée et les dates."
+    },
+    "courses": {
+      "t": "Conception et développement de cours",
+      "d": "Plans de cours, programmes, études de cas",
+      "n": "Précisez l’établissement, le niveau du programme, le sujet du cours et le calendrier."
+    },
+    "translation": {
+      "t": "Traduction juridique et documentation",
+      "d": "Arabe, anglais, français",
+      "n": "Précisez le type de document, les langues, la longueur approximative et l’échéance. Ne joignez aucun document confidentiel à ce premier message."
+    }
+  },
+  "privacy": "Vos informations servent uniquement à répondre à votre demande, sont conservées de manière sécurisée et ne sont communiquées à aucun tiers en dehors de l’interlocuteur concerné. Vous pouvez en demander la suppression à tout moment."
+}

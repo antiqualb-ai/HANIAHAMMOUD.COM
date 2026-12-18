@@ -13,5 +13,5 @@ export function proxy(req: NextRequest) {
   return NextResponse.redirect(url, 307);
 }
 export const config = {
-  matcher: ['/((?!api|studio|_next|brand|cv|favicon|apple-touch-icon|manifest|robots.txt|sitemap.xml|.*\\..*).*)'],
+  matcher: ['/((?!api|admin|studio|uploads|_next|brand|cv|favicon|apple-touch-icon|manifest|robots.txt|sitemap.xml|.*\\..*).*)'],
 };

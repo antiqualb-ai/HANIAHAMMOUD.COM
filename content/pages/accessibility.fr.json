@@ -1,0 +1,32 @@
+{
+  "crumb": "Informations juridiques",
+  "title": "Déclaration d’accessibilité",
+  "lead": "Ce site vise la conformité aux Règles pour l’accessibilité des contenus Web (WCAG) 2.2, niveau AA.",
+  "blocks": [
+    {
+      "type": "grid",
+      "items": [
+        {
+          "t": "Clavier",
+          "d": "Toutes les fonctions, y compris le modèle à quatre cercles et l’auto-évaluation, sont utilisables au clavier."
+        },
+        {
+          "t": "Langues",
+          "d": "Chaque page déclare sa langue et son sens d’écriture, pour une lecture correcte de l’arabe, de l’anglais et du français par les lecteurs d’écran."
+        },
+        {
+          "t": "Animations",
+          "d": "Les animations s’arrêtent lorsque votre appareil demande une réduction des mouvements."
+        },
+        {
+          "t": "Contraste et texte",
+          "d": "Le texte respecte le contraste AA et peut être agrandi à 200 % sans perte de contenu."
+        },
+        {
+          "t": "Signalement",
+          "d": "Si vous rencontrez un obstacle, signalez-le via la page de contact."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "crumb": "Médiation",
+  "title": "Médiation et résolution des conflits",
+  "lead": "Un processus structuré et confidentiel pour préserver les relations, clarifier les intérêts et parvenir à des accords durables.",
+  "blocks": [
+    {
+      "type": "q3",
+      "items": [
+        {
+          "t": "Ce qui est souvent négligé",
+          "d": "Dans l’entreprise familiale, le différend porte rarement sur l’objet affiché. Parts, salaires et sièges au conseil recouvrent souvent des questions de reconnaissance et d’équité."
+        },
+        {
+          "t": "Ce qu’elle apporte",
+          "d": "Une médiatrice certifiée qui comprend aussi les structures juridiques et de gouvernance en jeu, ainsi que les codes culturels de la région."
+        },
+        {
+          "t": "Pourquoi la consulter",
+          "d": "Le procès désigne un gagnant. La médiation permet aux familles et aux associés de décider comment continuer."
+        }
+      ]
+    },
+    {
+      "type": "grid",
+      "bg": "alt",
+      "h": "Domaines de médiation",
+      "items": [
+        {
+          "t": "Médiation en entreprise familiale",
+          "d": "Différends entre associés, dirigeants et branches familiales."
+        },
+        {
+          "t": "Différends intergénérationnels",
+          "d": "Fondateurs et successeurs : calendrier, rôles et reconnaissance."
+        },
+        {
+          "t": "Conflits entre associés",
+          "d": "Blocage, dividendes, information et sortie."
+        },
+        {
+          "t": "Différends entre partenaires",
+          "d": "Désaccords entre partenaires d’affaires, familiaux ou non."
+        },
+        {
+          "t": "Gestion préventive des conflits",
+          "d": "Clauses de règlement des différends et procédures d’alerte dans les protocoles."
+        },
+        {
+          "t": "Conciliation et dialogue structuré",
+          "d": "Conversations facilitées avant que les positions ne se figent."
+        },
+        {
+          "t": "Approches interculturelles",
+          "d": "Des processus adaptés aux contextes arabe, francophone et anglophone, et aux familles mixtes."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "h": "Le processus de médiation",
+      "items": [
+        {
+          "t": "Accueil",
+          "d": "Entretiens confidentiels séparés et accord sur le processus."
+        },
+        {
+          "t": "Clarifier les intérêts",
+          "d": "Passer des positions aux besoins et préoccupations sous-jacents."
+        },
+        {
+          "t": "Élaborer des options",
+          "d": "Explorer des solutions adaptées à la famille, à l’entreprise et à chacun."
+        },
+        {
+          "t": "Accord",
+          "d": "Un accord écrit, avec, le cas échéant, un conseil juridique indépendant pour chaque partie."
+        },
+        {
+          "t": "Suivi",
+          "d": "Des ajustements de gouvernance qui évitent le retour du même différend."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "bg": "dark",
+      "h": "Tasweya",
+      "p": [
+        "Tasweya est une initiative de médiation et de conciliation créée en 2023. Les médiations de la Dre Hammoud peuvent être conduites par l’intermédiaire de Tasweya lorsque cela est approprié. Tasweya possède sa propre identité institutionnelle ; ce site la présente à titre d’information et ne s’exprime pas en son nom."
+      ]
+    },
+    {
+      "type": "note",
+      "p": "Le médiateur est neutre et ne donne de conseil juridique à aucune partie. La Dre Hammoud n’agit comme avocate d’aucune partie dans un dossier où elle intervient comme médiatrice, et Hammoud Law Firm n’accepte pas de dossier dans lequel elle a agi comme médiatrice, sous réserve des règles professionnelles applicables."
+    },
+    {
+      "type": "cta",
+      "h": "Demander un entretien de médiation confidentiel",
+      "p": "Décrivez la nature de la situation en termes généraux. Les détails ne sont abordés qu’une fois un cadre confidentiel convenu.",
+      "btn": "Demander une médiation",
+      "to": "contact"
+    }
+  ]
+}

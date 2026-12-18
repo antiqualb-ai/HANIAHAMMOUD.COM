@@ -1,0 +1,102 @@
+{
+  "crumb": "Pratique juridique",
+  "title": "Pratique juridique",
+  "lead": "Conseil juridique aux familles, entreprises et institutions, fourni par l’intermédiaire de Hammoud Law Firm.",
+  "blocks": [
+    {
+      "type": "note",
+      "p": "Ce site est le site professionnel personnel de la Dre Hammoud. Les services juridiques sont fournis par Hammoud Law Firm, cabinet distinct doté de sa propre identité institutionnelle, de ses conditions d’intervention et de ses obligations professionnelles. La Dre Hammoud est inscrite au Barreau de Beyrouth. La représentation et les avis juridiques sont soumis à la réglementation professionnelle de la juridiction concernée. L’inscription dans une juridiction n’autorise pas l’exercice dans une autre ; les dossiers transfrontaliers sont traités avec des avocats locaux dûment habilités."
+    },
+    {
+      "type": "grid",
+      "h": "Hammoud Law Firm",
+      "items": [
+        {
+          "t": "Hammoud Law Firm, Beyrouth",
+          "d": "Plaidoirie et conseil depuis 1972. Contentieux, conseil et droit des sociétés, médiation et MARC, entreprise familiale et patrimoine, immigration au Canada et traduction. 8e étage, Sawaya Center, rue Mar Elias, Beyrouth. info@hammoudlawfirm.com",
+          "href": "https://hammoudlawfirm.com"
+        }
+      ]
+    },
+    {
+      "type": "grid",
+      "h": "Domaines de pratique",
+      "items": [
+        {
+          "t": "Droit de l’entreprise familiale",
+          "d": "L’architecture juridique de l’entreprise familiale, du protocole aux documents sociaux."
+        },
+        {
+          "t": "Droit des sociétés et droit commercial",
+          "d": "Constitution de sociétés, documents de gouvernance et contrats commerciaux."
+        },
+        {
+          "t": "Structuration et restructuration",
+          "d": "Holdings, réorganisations et séparation de branches ou d’activités."
+        },
+        {
+          "t": "Pactes d’associés et de partenariat",
+          "d": "Accords sur le contrôle, la cession, le blocage et la sortie."
+        },
+        {
+          "t": "Successions",
+          "d": "Aspects juridiques de la transmission intergénérationnelle, coordonnés avec la gouvernance."
+        },
+        {
+          "t": "Structures de détention patrimoniale",
+          "d": "Structures juridiques de détention des actifs familiaux, sans conseil en investissement."
+        },
+        {
+          "t": "Propriété intellectuelle et transfert de technologie",
+          "d": "Enregistrement, protection, licences et valorisation."
+        },
+        {
+          "t": "Immobilier",
+          "d": "Transactions, copropriété et immobilier familial."
+        },
+        {
+          "t": "Agriculture et agro-industrie",
+          "d": "Tenure foncière, bail, métayage et structures agro-industrielles."
+        },
+        {
+          "t": "Waqf et structures institutionnelles",
+          "d": "Fondations pieuses et véhicules institutionnels lorsque le droit applicable le permet."
+        },
+        {
+          "t": "Immigration",
+          "d": "Questions juridiques liées à la résidence et à la mobilité des familles et des professionnels."
+        },
+        {
+          "t": "Risque juridique et contrats",
+          "d": "Rédaction contractuelle et prévention du risque juridique."
+        }
+      ]
+    },
+    {
+      "type": "q3",
+      "bg": "alt",
+      "items": [
+        {
+          "t": "Ce qui est souvent négligé",
+          "d": "Les statuts, le pacte d’associés et le protocole familial se contredisent souvent. Les tribunaux appliquent les documents juridiques."
+        },
+        {
+          "t": "Ce qu’elle apporte",
+          "d": "Plus de deux décennies de pratique juridique alliées à une recherche doctorale sur l’entreprise familiale en droit civil et en common law."
+        },
+        {
+          "t": "Pourquoi la consulter",
+          "d": "Pour que les intentions de la famille produisent leurs effets juridiques dans les juridictions qui comptent."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "bg": "dark",
+      "h": "Demandes juridiques",
+      "p": "Les demandes juridiques sont transmises à Hammoud Law Firm, qui vérifie l’absence de conflit d’intérêts avant toute intervention. Ne transmettez pas d’informations confidentielles dans un premier message.",
+      "btn": "Envoyer une demande juridique",
+      "to": "contact"
+    }
+  ]
+}

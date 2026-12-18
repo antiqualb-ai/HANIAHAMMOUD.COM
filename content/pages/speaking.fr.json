@@ -1,0 +1,55 @@
+{
+  "crumb": "Conférences",
+  "title": "Conférences, colloques et médias",
+  "lead": "Conférences, tables rondes, ateliers et entretiens en arabe, en anglais et en français.",
+  "blocks": [
+    {
+      "type": "grid",
+      "h": "Thèmes proposés",
+      "items": [
+        {
+          "t": "L’entreprise familiale comme écosystème",
+          "d": "Pourquoi famille, entreprise, propriété et individus doivent être gouvernés ensemble."
+        },
+        {
+          "t": "La constitution non écrite",
+          "d": "Règles informelles, promesses verbales et comment les formaliser avec discernement."
+        },
+        {
+          "t": "Transmettre sans rompre",
+          "d": "Transitions de direction et de propriété dans les familles en affaires du Moyen-Orient."
+        },
+        {
+          "t": "Les femmes dans l’entreprise familiale",
+          "d": "De la contribution invisible à la propriété et au leadership reconnus."
+        },
+        {
+          "t": "La médiation dans l’entreprise familiale",
+          "d": "Préserver les relations tout en réglant les différends."
+        },
+        {
+          "t": "La gouvernance à l’ère de l’IA",
+          "d": "Ce que la technologie change, et ne change pas, pour les conseils et les familles."
+        }
+      ]
+    },
+    {
+      "type": "talks",
+      "bg": "alt",
+      "h": "Interventions choisies"
+    },
+    {
+      "type": "text",
+      "h": "Profil de conférencière",
+      "p": [
+        "La Dre Hania M. Hammoud, LL.D., est avocate, conseillère certifiée en entreprise familiale et en patrimoine familial (CFBA, CFWA), médiatrice certifiée et professeure adjointe d’université. Elle enseigne à l’American University of Sharjah et dans l’Executive MBA de l’Université américaine de Beyrouth, et est associée directrice de Hammoud Law Firm. Elle intervient sur le droit et la gouvernance de l’entreprise familiale, la succession, la médiation et la place des femmes dans l’entreprise familiale."
+      ]
+    },
+    {
+      "type": "form",
+      "bg": "alt",
+      "path": "speaking",
+      "h": "Inviter la Dre Hammoud à intervenir"
+    }
+  ]
+}

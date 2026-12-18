@@ -1,0 +1,120 @@
+{
+  "kicker": "Dre Hania M. Hammoud, LL.D.",
+  "h1": "Là où le droit rencontre la famille, l’entreprise, la gouvernance et l’avenir.",
+  "lead": "Une entreprise familiale est plus qu’une société. C’est une structure juridique, un système familial, un écosystème de propriété et un héritage humain. La Dre Hammoud travaille à leur point de rencontre : comme avocate, conseillère en gouvernance, médiatrice et enseignante.",
+  "creds": [
+    "Avocate",
+    "Professeure adjointe d’université",
+    "Conseillère certifiée en entreprise familiale et patrimoine familial (CFBA, CFWA)",
+    "Médiatrice certifiée",
+    "LL.D., droit civil et common law",
+    "LL.M."
+  ],
+  "cta1": "Explorer les quatre cercles",
+  "cta2": "Engager la conversation",
+  "ecoCaption": "Famille, Entreprise, Propriété, Individus : quatre cercles reliés par la gouvernance. Sélectionnez un cercle.",
+  "whoH": "Clarifier la complexité. Renforcer la gouvernance. Faire vivre les héritages.",
+  "whoP": [
+    "La plupart des conseillers ne voient qu’un cercle. L’avocat d’affaires voit la société, le gestionnaire de patrimoine voit les actifs, le thérapeute familial voit les relations. Les familles en affaires vivent dans tous ces cercles à la fois, et leurs difficultés les plus sérieuses naissent souvent là où ils se chevauchent : une succession qui modifie en silence le contrôle du conseil, un membre de la famille employé sans définition de poste, une promesse verbale du fondateur qu’aucun document ne consigne.",
+    "Le travail de la Dre Hammoud part de ce chevauchement. Formée au droit civil comme à la common law et certifiée en conseil aux entreprises familiales et au patrimoine familial, elle allie la précision juridique à une compréhension fine de la manière dont les familles décident, se divisent et transmettent."
+  ],
+  "q3": [
+    {
+      "t": "Ce qui est souvent négligé",
+      "d": "Les règles non écrites. Ententes verbales, obligations de confiance et usages familiaux gouvernent souvent l’entreprise familiale davantage que ses statuts."
+    },
+    {
+      "t": "Ce qu’elle apporte",
+      "d": "Structuration juridique, conception de la gouvernance, médiation et formation, réunies dans une lecture intégrée de la famille, de l’entreprise, de la propriété et de l’individu."
+    },
+    {
+      "t": "Pourquoi la consulter",
+      "d": "Pour transformer des arrangements informels en structures claires, équitables et durables, avant qu’une transition ou un conflit n’impose la question."
+    }
+  ],
+  "pathH": "Comment travailler avec la Dre Hammoud",
+  "pathP": "Chaque voie est distincte, avec ses propres règles professionnelles et conditions d’intervention.",
+  "paths": [
+    {
+      "to": "family",
+      "t": "Gouvernance de l’entreprise et du patrimoine familiaux",
+      "d": "Chartes familiales, conseils de famille, propriété et cadres de succession."
+    },
+    {
+      "to": "legal",
+      "t": "Pratique juridique",
+      "d": "Par l’intermédiaire de Hammoud Law Firm : structuration, pactes d’associés, successions."
+    },
+    {
+      "to": "mediation",
+      "t": "Médiation et conciliation",
+      "d": "Un dialogue structuré pour les différends intergénérationnels, entre associés ou partenaires."
+    },
+    {
+      "to": "academia",
+      "t": "Enseignement et formation des dirigeants",
+      "d": "Enseignement universitaire, programmes exécutifs, ateliers et collaborations académiques."
+    },
+    {
+      "to": "research",
+      "t": "Recherche et publications",
+      "d": "Recherche doctorale, études, documents de politique et études de cas, dans une bibliothèque consultable."
+    },
+    {
+      "to": "speaking",
+      "t": "Conférences et médias",
+      "d": "Conférences, tables rondes et entretiens en arabe, en anglais et en français."
+    }
+  ],
+  "toolsH": "Des outils pour les familles en affaires",
+  "tools": [
+    {
+      "to": "ecosystem",
+      "t": "L’écosystème de l’entreprise familiale",
+      "d": "Une carte interactive des quatre cercles et des questions juridiques et de gouvernance qui naissent à leurs intersections."
+    },
+    {
+      "to": "diagnostic",
+      "t": "Auto-évaluation de la gouvernance",
+      "d": "Seize questions, dix minutes. Un aperçu pédagogique de la maturité de gouvernance dans les quatre cercles."
+    }
+  ],
+  "featH": "Analyses à la une",
+  "credH": "Fonctions et qualifications",
+  "creds2": [
+    {
+      "t": "American University of Sharjah",
+      "d": "Professeure adjointe invitée, School of Business Administration"
+    },
+    {
+      "t": "Université américaine de Beyrouth",
+      "d": "Chargée de cours principale en gouvernance d’entreprise, EMBA, Suliman S. Olayan School of Business"
+    },
+    {
+      "t": "Hammoud Law Firm",
+      "d": "Associée directrice depuis 1996 du cabinet familial fondé en 1972"
+    },
+    {
+      "t": "Université de Montréal",
+      "d": "Doctorat en droit (LL.D.), droit civil et common law, mention honneur et distinction"
+    },
+    {
+      "t": "Family Firm Institute",
+      "d": "Certificats en conseil aux entreprises familiales (CFBA) et en conseil patrimonial familial (CFWA)"
+    },
+    {
+      "t": "Université Saint-Joseph",
+      "d": "Certificat en médiation"
+    }
+  ],
+  "ctaH": "Tout commence par une conversation.",
+  "ctaP": "Famille en affaires préparant une transition, institution concevant un programme ou organisateur d’événement : choisissez la voie qui vous correspond et votre demande parviendra au bon interlocuteur.",
+  "ctaB": "Choisir une voie de contact",
+  "trans": {
+    "k": "Arabe · Anglais · Français",
+    "h": "Traduction juridique et documentation",
+    "p": "Traduction juridique, relecture et révision de contrats, de politiques et de documents de gouvernance, et tenue des registres officiels (procès-verbaux, résolutions, registres), en arabe, en anglais et en français.",
+    "b1": "Voir le service",
+    "b2": "Demander une traduction"
+  }
+}

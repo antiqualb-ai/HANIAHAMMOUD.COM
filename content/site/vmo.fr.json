@@ -1,0 +1,38 @@
+{
+  "h": "Vision, mission et objectifs",
+  "vision": {
+    "h": "Vision",
+    "p": "Des entreprises familiales, des institutions et des communautés, dans la région arabe et au-delà, gouvernées de façon équitable, transparente et durable, afin qu’elles restent unies d’une génération à l’autre et contribuent à un développement inclusif."
+  },
+  "mission": {
+    "h": "Mission",
+    "p": "Relier le droit, la gouvernance, l’éthique et la dynamique familiale par une recherche rigoureuse, un conseil pratique, la médiation et l’enseignement, en arabe, en anglais et en français, pour aider familles, entreprises et institutions à prendre des décisions durables, à prévenir et résoudre les conflits, et à ouvrir le leadership aux femmes et à la génération suivante."
+  },
+  "objH": "Objectifs",
+  "obj": [
+    {
+      "t": "Clarifier le droit de l’entreprise familiale",
+      "d": "Traduire la recherche comparée en droit civil et en common law en repères clairs pour les familles, les conseillers et les décideurs."
+    },
+    {
+      "t": "Renforcer la gouvernance",
+      "d": "Aider familles et conseils d’administration à adopter chartes, conseils de famille, structures de conseil, règles de propriété et plans de succession."
+    },
+    {
+      "t": "Prévenir et résoudre les différends",
+      "d": "Recourir à la médiation et au dialogue structuré pour régler les conflits entre générations, branches et associés avant qu’ils n’arrivent au tribunal."
+    },
+    {
+      "t": "Former des dirigeants responsables",
+      "d": "Enseigner la gouvernance, le droit des affaires et l’éthique, y compris l’ESG, la durabilité et la gouvernance de l’IA, par des cours, la formation des cadres et des études de cas."
+    },
+    {
+      "t": "Faire progresser l’égalité et l’inclusion",
+      "d": "Promouvoir les droits et le rôle des femmes dans l’entreprise familiale, l’économie et la prise de décision."
+    },
+    {
+      "t": "Soutenir l’agriculture durable et l’entreprise sociale",
+      "d": "Élaborer des cadres fonciers équitables et une gouvernance solide pour les entreprises sociales et les communautés rurales."
+    }
+  ]
+}

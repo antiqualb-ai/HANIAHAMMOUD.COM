@@ -1,0 +1,55 @@
+{
+  "crumb": "Speaking",
+  "title": "Speaking, conferences and media",
+  "lead": "Keynotes, panels, workshops and interviews in Arabic, English and French.",
+  "blocks": [
+    {
+      "type": "grid",
+      "h": "Suggested topics",
+      "items": [
+        {
+          "t": "The family enterprise as an ecosystem",
+          "d": "Why family, business, ownership and individuals must be governed together."
+        },
+        {
+          "t": "The unwritten constitution",
+          "d": "Informal rules, verbal promises and how to formalise them wisely."
+        },
+        {
+          "t": "Succession without rupture",
+          "d": "Leadership and ownership transitions in Middle Eastern business families."
+        },
+        {
+          "t": "Women in family enterprises",
+          "d": "From invisible contribution to recognised ownership and leadership."
+        },
+        {
+          "t": "Mediation in the family firm",
+          "d": "Preserving relationships while resolving disputes."
+        },
+        {
+          "t": "Governance in the age of AI",
+          "d": "What technology changes, and does not change, for boards and families."
+        }
+      ]
+    },
+    {
+      "type": "talks",
+      "bg": "alt",
+      "h": "Selected engagements"
+    },
+    {
+      "type": "text",
+      "h": "Speaker profile",
+      "p": [
+        "Dr. Hania M. Hammoud, LL.D., is a lawyer, certified family business and wealth advisor (CFBA, CFWA), certified mediator and university assistant professor. She teaches at the American University of Sharjah and on the Executive MBA of the American University of Beirut, and is Managing Partner of Hammoud Law Firm. She speaks on family enterprise law and governance, succession, mediation and women in family business."
+      ]
+    },
+    {
+      "type": "form",
+      "bg": "alt",
+      "path": "speaking",
+      "h": "Invite Dr. Hammoud to speak"
+    }
+  ]
+}

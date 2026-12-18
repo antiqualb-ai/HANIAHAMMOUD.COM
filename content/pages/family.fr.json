@@ -1,0 +1,271 @@
+{
+  "crumb": "Entreprise familiale",
+  "title": "Gouvernance de l’entreprise et du patrimoine familiaux",
+  "lead": "Pour les familles en affaires qui veulent que leur entreprise, leur patrimoine et leurs relations survivent à la génération actuelle.",
+  "blocks": [
+    {
+      "type": "q3",
+      "items": [
+        {
+          "t": "Ce qui est souvent négligé",
+          "d": "Les documents de gouvernance échouent lorsqu’ils ignorent la manière dont la famille décide réellement. Il faut comprendre le système informel avant de concevoir le système formel."
+        },
+        {
+          "t": "Ce qu’elle apporte",
+          "d": "Une expertise juridique, de gouvernance et relationnelle dans une même intervention, attentive au droit régional, y compris les règles successorales et le waqf."
+        },
+        {
+          "t": "Pourquoi la consulter",
+          "d": "Parce que le meilleur moment pour concevoir la gouvernance précède la transition ou le conflit qui la rend urgente."
+        }
+      ]
+    },
+    {
+      "type": "eco",
+      "bg": "alt"
+    },
+    {
+      "type": "grid",
+      "h": "Domaines de conseil",
+      "items": [
+        {
+          "t": "Gouvernance familiale",
+          "d": "Assemblées, conseils et comités familiaux : qui se réunit, sur quoi, et avec quelle autorité."
+        },
+        {
+          "t": "Chartes et protocoles familiaux",
+          "d": "L’expression écrite des valeurs, règles et procédures, alignée sur les documents juridiques de la société."
+        },
+        {
+          "t": "Propriété et contrôle",
+          "d": "Vote, dividendes, cession et sortie, et leur articulation avec le droit des successions."
+        },
+        {
+          "t": "Succession et continuité",
+          "d": "La succession à la direction et à la propriété traitée comme un processus pluriannuel, non comme un événement."
+        },
+        {
+          "t": "Gouvernance du patrimoine familial",
+          "d": "Gouvernance des actifs communs et des structures familiales. La Dre Hammoud ne fournit pas de conseil en investissement ni de planification financière."
+        },
+        {
+          "t": "Restructuration",
+          "d": "Réorganiser holdings, branches et entités lorsque la famille ou l’entreprise a dépassé sa structure."
+        },
+        {
+          "t": "Génération montante",
+          "d": "Politiques d’emploi familial, parcours de développement et préparation à une propriété responsable."
+        },
+        {
+          "t": "Les femmes dans l’entreprise familiale",
+          "d": "Reconnaître la contribution, sécuriser les droits et ouvrir les fonctions de gouvernance."
+        },
+        {
+          "t": "Frontières entre famille et entreprise",
+          "d": "Séparer finances, rôles et décisions du foyer et de la société."
+        },
+        {
+          "t": "Arrangements informels",
+          "d": "Identifier les règles non écrites et les promesses verbales, et décider lesquelles formaliser."
+        },
+        {
+          "t": "Prévention des conflits",
+          "d": "Des procédures qui permettent aux désaccords d’émerger tôt et d’être réglés équitablement."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "bg": "dark",
+      "h": "Le déroulement d’une intervention",
+      "items": [
+        {
+          "t": "Écouter et cartographier",
+          "d": "Entretiens confidentiels avec les membres de la famille et les dirigeants, entre générations et branches."
+        },
+        {
+          "t": "Lire les quatre cercles",
+          "d": "Un examen structuré des enjeux familiaux, d’entreprise, de propriété et individuels, y compris des documents juridiques existants."
+        },
+        {
+          "t": "Concevoir ensemble",
+          "d": "Des options discutées avec la famille, avec l’explication de leurs incidences juridiques dans la juridiction concernée."
+        },
+        {
+          "t": "Formaliser",
+          "d": "Protocole, politiques et, si nécessaire, documents juridiques préparés par le canal juridique approprié."
+        },
+        {
+          "t": "Accompagner et réviser",
+          "d": "Soutien lors des premières réunions, formation de la génération montante et révision périodique."
+        }
+      ]
+    },
+    {
+      "type": "grid",
+      "h": "Conseil familial",
+      "intro": "Les familles en affaires sont d’abord des familles. Le conseil couvre aussi les relations familiales et la planification personnelle qui façonnent l’entreprise.",
+      "items": [
+        {
+          "t": "Relations conjugales et parentales",
+          "d": "Comment le mariage, le divorce, la tutelle et les responsabilités parentales affectent la position des membres et l’entreprise."
+        },
+        {
+          "t": "Planification successorale",
+          "d": "Anticiper l’application des règles successorales et coordonner des arrangements licites avec les intentions de la famille."
+        },
+        {
+          "t": "Orientation patrimoniale familiale",
+          "d": "Gouvernance des actifs familiaux communs, règles de décision et transmission entre générations. Aucun conseil en investissement ou en gestion de portefeuille."
+        },
+        {
+          "t": "Planification de la transmission et de la sortie",
+          "d": "Une sortie ordonnée pour les associés qui souhaitent partir, et des plans successoraux qui protègent bénéficiaires et continuité."
+        },
+        {
+          "t": "Emploi familial et droits",
+          "d": "Des règles équitables pour travailler dans l’entreprise, la rémunération et les avantages des membres actifs et non actifs."
+        },
+        {
+          "t": "Préparation de la génération montante",
+          "d": "Formation, parcours de développement et propriété responsable pour les héritiers et successeurs."
+        }
+      ]
+    },
+    {
+      "type": "grid",
+      "bg": "alt",
+      "h": "Qualifications en entreprise familiale",
+      "items": [
+        {
+          "t": "CFBA, 2013",
+          "d": "Certificat en conseil aux entreprises familiales, Family Firm Institute, États-Unis."
+        },
+        {
+          "t": "CFWA, 2014",
+          "d": "Certificat en conseil patrimonial familial, Family Firm Institute, États-Unis."
+        },
+        {
+          "t": "Bourse GEN, 2013",
+          "d": "Bourse Global Education Network, Family Firm Institute et Business Families Foundation."
+        },
+        {
+          "t": "Recherche doctorale",
+          "d": "Thèse de LL.D. « Clearing Away the Legal Mist of the Family Business », Université de Montréal ; consortium doctoral de la Family Enterprise Research Conference, 2011."
+        },
+        {
+          "t": "Pôle Entreprise familiale et patrimoine",
+          "d": "Responsable du pôle au sein de Hammoud Law Firm, cabinet familial de deuxième génération."
+        },
+        {
+          "t": "Usuluna",
+          "d": "Fondatrice et directrice exécutive d’Usuluna, Centre pour la famille, les entreprises familiales et le patrimoine (2020)."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "h": "Recherche et engagement sur l’entreprise familiale",
+      "items": [
+        {
+          "y": "2025",
+          "t": "Études de cas Catalyst of Growth",
+          "d": "Session sur l’évolution et l’écosystème de l’entreprise familiale, OSB, AUB ; cas fondés sur des entretiens avec fondateurs, successeurs et responsables de gouvernance."
+        },
+        {
+          "y": "2023",
+          "t": "Résilience des entreprises familiales libanaises en temps de crise",
+          "d": "Membre du comité d’organisation de la table ronde, OSB, AUB et FBN Levant."
+        },
+        {
+          "y": "2022",
+          "t": "Le rôle des femmes dans l’entreprise familiale",
+          "d": "Conférencière, Centre national des entreprises familiales, Arabie saoudite."
+        },
+        {
+          "y": "2019",
+          "t": "Les femmes dans l’entreprise familiale : droits juridiques et dynamiques familiales",
+          "d": "Étude et présentation, Organisation de la femme arabe (en arabe)."
+        },
+        {
+          "y": "2019",
+          "t": "Les défis des entreprises familiales, source de conflits",
+          "d": "Invitée de l’émission Bala Toul Sire, Future TV."
+        },
+        {
+          "y": "2018",
+          "t": "Les femmes dans l’entreprise familiale, entre droit et devoirs familiaux",
+          "d": "Conférencière, Organisation de la femme arabe, Mascate ; et impact économique et social des entreprises familiales, Beyrouth."
+        },
+        {
+          "y": "2017",
+          "t": "La taxonomie juridique de l’entreprise familiale",
+          "d": "Conférencière, 1re Conférence internationale sur l’entreprise familiale et l’entrepreneuriat, Bali ; et Resilient Women, ONUDI, Beyrouth."
+        },
+        {
+          "y": "2013",
+          "t": "Mentore auprès d’entreprises familiales",
+          "d": "Blessing Foundation, Beyrouth ; et start-up et entreprises familiales, Futurpreneur, Montréal (2016)."
+        }
+      ]
+    },
+    {
+      "type": "glossary",
+      "bg": "alt",
+      "h": "Terminologie de la gouvernance",
+      "items": [
+        {
+          "t": "Charte familiale (protocole familial)",
+          "d": "Document par lequel une famille en affaires énonce ses valeurs communes, ses intentions pour l’entreprise ainsi que les règles et organes de décision pour les questions familiales, entrepreneuriales et de propriété. Sa force juridique dépend de la juridiction et de sa transposition dans des documents contraignants, comme les statuts et le pacte d’associés."
+        },
+        {
+          "t": "Assemblée familiale",
+          "d": "Forum réunissant tous les membres adultes de la famille, généralement une ou deux fois par an, pour partager l’information, débattre des valeurs et élire des représentants."
+        },
+        {
+          "t": "Conseil de famille",
+          "d": "Organe représentatif restreint qui agit pour la famille entre les assemblées, prépare les politiques et assure le lien avec le conseil d’administration."
+        },
+        {
+          "t": "Pacte d’associés",
+          "d": "Contrat entre associés régissant le vote, les dividendes, la cession des parts, les situations de blocage et la sortie. Il lie les parties et constitue le principal outil juridique pour donner effet aux règles de propriété de la famille."
+        },
+        {
+          "t": "Plan de succession",
+          "d": "Plan écrit et progressif de transmission de la direction et de la propriété, avec calendrier, critères de sélection et rôle de la génération sortante."
+        },
+        {
+          "t": "Administrateur indépendant",
+          "d": "Membre du conseil sans lien familial, capitalistique ou d’affaires susceptible de compromettre son jugement."
+        },
+        {
+          "t": "Opération avec une partie liée",
+          "d": "Transaction entre la société et un membre de la famille, un associé ou une entité qui leur est liée. La gouvernance impose des règles de transparence et d’approbation."
+        },
+        {
+          "t": "Waqf",
+          "d": "Fondation de droit musulman par laquelle un bien est affecté de manière perpétuelle et ses revenus attribués à des bénéficiaires ou à des fins déterminés. Sa disponibilité et son régime dépendent du droit applicable."
+        },
+        {
+          "t": "Médiation",
+          "d": "Processus volontaire et confidentiel dans lequel un médiateur neutre aide les parties à clarifier leurs intérêts et à parvenir à leur propre accord."
+        },
+        {
+          "t": "Conciliation",
+          "d": "Processus proche de la médiation dans lequel le tiers neutre peut proposer des termes d’accord aux parties."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "p": "Les missions de conseil portent sur la gouvernance, la structure et les processus. Lorsqu’une mission requiert des documents ou avis juridiques, ceux-ci sont fournis par Hammoud Law Firm ou, pour d’autres juridictions, avec des avocats locaux dûment habilités. La Dre Hammoud n’exerce pas comme planificatrice financière, gestionnaire de placements ou conseillère en investissement."
+    },
+    {
+      "type": "cta",
+      "h": "Évaluez où en est votre famille",
+      "p": "L’auto-évaluation donne en dix minutes environ un aperçu pédagogique des quatre cercles.",
+      "btn": "Faire l’auto-évaluation",
+      "to": "diagnostic"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "crumb": "S’engager",
+  "title": "Prendre rendez-vous",
+  "lead": "Choisissez un créneau pour un premier échange avec la Dre Hania M. Hammoud, en ligne ou en personne.",
+  "how": [
+    {
+      "t": "Choisir un créneau",
+      "d": "Les horaires s’affichent dans votre fuseau horaire."
+    },
+    {
+      "t": "Indiquer le sujet",
+      "d": "Une brève description suffit. Merci de ne pas inclure d’informations confidentielles."
+    },
+    {
+      "t": "Recevoir la confirmation",
+      "d": "Vous recevez un courriel avec les détails et un lien pour modifier ou annuler."
+    }
+  ],
+  "load": "Afficher le calendrier de réservation",
+  "open": "Ouvrir le calendrier dans un nouvel onglet",
+  "privacy": "Le calendrier est fourni par YouCanBook.me et ne se charge que si vous choisissez de l’afficher. Il utilise des cookies essentiels pour finaliser la réservation. Un premier échange ne crée pas de relation avocat-client ; les questions juridiques sont traitées par le cabinet Hammoud Law Firm.",
+  "alt": "Vous préférez écrire d’abord ?",
+  "altBtn": "Envoyer une demande"
+}

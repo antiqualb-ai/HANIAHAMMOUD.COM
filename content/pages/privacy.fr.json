@@ -1,0 +1,48 @@
+{
+  "crumb": "Informations juridiques",
+  "title": "Politique de confidentialité",
+  "lead": "Le traitement des données personnelles sur ce site. Projet à valider avant la mise en ligne.",
+  "blocks": [
+    {
+      "type": "grid",
+      "items": [
+        {
+          "t": "Données collectées",
+          "d": "Uniquement ce que vous saisissez dans un formulaire (nom, courriel, organisation, pays, message) et, avec votre accord, des statistiques d’usage anonymes."
+        },
+        {
+          "t": "Finalités",
+          "d": "Répondre à votre demande, envoyer la lettre à laquelle vous êtes abonné et améliorer le site."
+        },
+        {
+          "t": "Base juridique",
+          "d": "Votre consentement et, pour les demandes, les mesures précontractuelles prises à votre demande."
+        },
+        {
+          "t": "Destinataires",
+          "d": "Uniquement l’interlocuteur qui traite votre demande. Les demandes juridiques sont adressées à Hammoud Law Firm. Rien n’est vendu ni utilisé à des fins publicitaires."
+        },
+        {
+          "t": "Durée de conservation",
+          "d": "Les demandes qui n’aboutissent pas à une mission sont supprimées après 12 mois. Les données de la lettre sont conservées jusqu’à votre désabonnement."
+        },
+        {
+          "t": "Vos droits",
+          "d": "Accès, rectification, effacement, opposition et retrait du consentement, conformément au RGPD et aux lois régionales applicables, telle la loi émirienne sur la protection des données personnelles."
+        },
+        {
+          "t": "Assistant documentaire",
+          "d": "Les questions ne sont pas reliées à votre identité, ne servent à entraîner aucun modèle et ne doivent contenir aucune information confidentielle."
+        },
+        {
+          "t": "Sécurité",
+          "d": "Chiffrement des échanges (TLS), accès selon les rôles, sauvegardes régulières et protection anti-spam."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "p": "Cette politique est un projet de travail préparé pour la démonstration. Elle doit être vérifiée au regard du droit de chaque juridiction concernée avant publication."
+    }
+  ]
+}

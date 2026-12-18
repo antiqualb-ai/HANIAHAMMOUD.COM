@@ -1,0 +1,271 @@
+{
+  "crumb": "Family enterprise",
+  "title": "Family business and wealth governance",
+  "lead": "For business families who want their enterprise, their wealth and their relationships to outlast the current generation.",
+  "blocks": [
+    {
+      "type": "q3",
+      "items": [
+        {
+          "t": "What is often overlooked",
+          "d": "Governance documents fail when they ignore how the family really decides. The informal system has to be understood before the formal one is designed."
+        },
+        {
+          "t": "What she brings",
+          "d": "Legal, governance and relational expertise in one engagement, sensitive to regional law, including inheritance rules and waqf."
+        },
+        {
+          "t": "Why engage",
+          "d": "Because the best time to design governance is before a transition or a dispute makes it urgent."
+        }
+      ]
+    },
+    {
+      "type": "eco",
+      "bg": "alt"
+    },
+    {
+      "type": "grid",
+      "h": "Advisory areas",
+      "items": [
+        {
+          "t": "Family governance",
+          "d": "Family assemblies, councils and committees: who meets, about what, and with what authority."
+        },
+        {
+          "t": "Family constitutions and protocols",
+          "d": "A written expression of values, rules and procedures, aligned with the company’s legal documents."
+        },
+        {
+          "t": "Ownership and control",
+          "d": "Voting, dividends, transfer and exit, and how they interact with succession law."
+        },
+        {
+          "t": "Succession and continuity",
+          "d": "Leadership and ownership succession treated as a multi-year process, not a single event."
+        },
+        {
+          "t": "Family wealth governance",
+          "d": "Governance of shared assets and family structures. Dr. Hammoud does not provide investment or financial planning advice."
+        },
+        {
+          "t": "Restructuring",
+          "d": "Reorganising family holdings, branches and entities when the family or the business has outgrown its structure."
+        },
+        {
+          "t": "Next generation",
+          "d": "Family employment policies, development paths and preparation for responsible ownership."
+        },
+        {
+          "t": "Women in family enterprises",
+          "d": "Recognising contribution, securing rights and opening governance roles."
+        },
+        {
+          "t": "Family and business boundaries",
+          "d": "Separating household and company finances, roles and decisions."
+        },
+        {
+          "t": "Informal arrangements",
+          "d": "Identifying unwritten rules and verbal promises, and deciding which to formalise."
+        },
+        {
+          "t": "Conflict prevention",
+          "d": "Procedures that let disagreements surface early and be resolved fairly."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "bg": "dark",
+      "h": "How an engagement unfolds",
+      "items": [
+        {
+          "t": "Listen and map",
+          "d": "Confidential conversations with family members and leaders, across generations and branches."
+        },
+        {
+          "t": "Read the four circles",
+          "d": "A structured review of family, business, ownership and individual issues, including existing legal documents."
+        },
+        {
+          "t": "Design together",
+          "d": "Options discussed with the family, with explanation of legal implications in the relevant jurisdiction."
+        },
+        {
+          "t": "Formalise",
+          "d": "Protocol, policies and, where needed, legal documents prepared through the appropriate legal channel."
+        },
+        {
+          "t": "Accompany and review",
+          "d": "Support for first meetings, education for the next generation and periodic review."
+        }
+      ]
+    },
+    {
+      "type": "grid",
+      "h": "Family advisory",
+      "intro": "Business families are families first. Advisory work also covers the family relationships and personal planning that shape the enterprise.",
+      "items": [
+        {
+          "t": "Marital and parental relations",
+          "d": "How marriage, divorce, guardianship and parental responsibilities affect family members’ positions and the enterprise."
+        },
+        {
+          "t": "Inheritance planning",
+          "d": "Anticipating how succession rules will apply and coordinating lawful arrangements with the family’s intentions."
+        },
+        {
+          "t": "Family wealth guidance",
+          "d": "Governance of shared family assets, decision rules and transfer across generations. No investment or portfolio advice is given."
+        },
+        {
+          "t": "Estate and exit planning",
+          "d": "Orderly exit for owners who wish to leave, and estate plans that protect beneficiaries and continuity."
+        },
+        {
+          "t": "Family employment and entitlement",
+          "d": "Fair rules for working in the business, remuneration and benefits for active and non-active members."
+        },
+        {
+          "t": "Next-generation preparation",
+          "d": "Education, development paths and responsible ownership for heirs and successors."
+        }
+      ]
+    },
+    {
+      "type": "grid",
+      "bg": "alt",
+      "h": "Credentials in family enterprise",
+      "items": [
+        {
+          "t": "CFBA, 2013",
+          "d": "Certificate in Family Business Advising, Family Firm Institute, USA."
+        },
+        {
+          "t": "CFWA, 2014",
+          "d": "Certificate in Family Wealth Advising, Family Firm Institute, USA."
+        },
+        {
+          "t": "GEN Scholarship, 2013",
+          "d": "Global Education Network scholarship, Family Firm Institute and Business Families Foundation."
+        },
+        {
+          "t": "Doctoral research",
+          "d": "LL.D. dissertation “Clearing Away the Legal Mist of the Family Business”, Université de Montréal; doctoral consortium at the Family Enterprise Research Conference, 2011."
+        },
+        {
+          "t": "Family Business and Wealth Division",
+          "d": "Head of the division at Hammoud Law Firm, a second-generation family firm."
+        },
+        {
+          "t": "Usuluna",
+          "d": "Founder and Executive Director of Usuluna, Center for Family, Family Enterprises and Wealth (2020)."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "h": "Family enterprise research and engagement",
+      "items": [
+        {
+          "y": "2025",
+          "t": "Catalyst of Growth case studies",
+          "d": "Session on family business evolution and the family business ecosystem, OSB, AUB; case studies from interviews with founders, successors and governance officers."
+        },
+        {
+          "y": "2023",
+          "t": "Resilience of Lebanese family businesses during crises",
+          "d": "Organising committee member of the roundtable, OSB, AUB and FBN Levant."
+        },
+        {
+          "y": "2022",
+          "t": "The Role of Women in Family Business",
+          "d": "Speaker, National Center for Family Enterprises, Saudi Arabia."
+        },
+        {
+          "y": "2019",
+          "t": "Women in Family Business: Navigating Legal Rights and Family Dynamics",
+          "d": "Study and presentation, Arab Women Organization (Arabic)."
+        },
+        {
+          "y": "2019",
+          "t": "The Challenges of Family Businesses: Source of Conflicts",
+          "d": "Television guest, Bala Toul Sire, Future TV."
+        },
+        {
+          "y": "2018",
+          "t": "Women in family business, between legal right and family duties",
+          "d": "Speaker, Arab Women Organization, Muscat; and the economic and social impact of family businesses, Beirut."
+        },
+        {
+          "y": "2017",
+          "t": "The Legal Taxonomy of the Family Business",
+          "d": "Speaker, 1st International Conference on Family Business and Entrepreneurship, Bali; and Resilient Women, UNIDO, Beirut."
+        },
+        {
+          "y": "2013",
+          "t": "Mentor to family businesses",
+          "d": "Blessing Foundation, Beirut; and startups and family businesses, Futurpreneur, Montreal (2016)."
+        }
+      ]
+    },
+    {
+      "type": "glossary",
+      "bg": "alt",
+      "h": "Governance terminology",
+      "items": [
+        {
+          "t": "Family constitution (family protocol)",
+          "d": "A document in which a business family sets out its shared values, its intentions for the enterprise and the rules and bodies through which family, business and ownership matters are decided. Its legal force depends on the jurisdiction and on how it is reflected in binding documents such as the articles and a shareholders’ agreement."
+        },
+        {
+          "t": "Family assembly",
+          "d": "A forum of all adult family members, usually meeting once or twice a year, to share information, discuss values and elect representatives."
+        },
+        {
+          "t": "Family council",
+          "d": "A smaller representative body that acts for the family between assemblies, prepares policies and liaises with the board."
+        },
+        {
+          "t": "Shareholders’ agreement",
+          "d": "A contract between owners that regulates voting, dividends, transfer of shares, deadlock and exit. It binds the parties and is the main legal tool to give effect to the family’s ownership rules."
+        },
+        {
+          "t": "Succession plan",
+          "d": "A written, staged plan for transferring leadership and ownership, with timelines, selection criteria and the role of the outgoing generation."
+        },
+        {
+          "t": "Independent director",
+          "d": "A board member with no family, ownership or business ties that could compromise objective judgement."
+        },
+        {
+          "t": "Related-party transaction",
+          "d": "A dealing between the company and a family member, owner or entity linked to them. Governance requires disclosure and approval rules."
+        },
+        {
+          "t": "Waqf",
+          "d": "An Islamic endowment in which an asset is dedicated permanently and its benefits allocated to designated beneficiaries or purposes. Its availability and rules depend on the applicable law."
+        },
+        {
+          "t": "Mediation",
+          "d": "A voluntary, confidential process in which a neutral mediator helps parties clarify interests and reach their own agreement."
+        },
+        {
+          "t": "Conciliation",
+          "d": "A process close to mediation in which the neutral may propose terms of settlement to the parties."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "p": "Advisory engagements concern governance, structure and process. Where an engagement requires legal documents or legal opinions, these are provided through Hammoud Law Firm or, for other jurisdictions, with appropriately licensed local counsel. Dr. Hammoud does not act as a financial planner, investment manager or investment adviser."
+    },
+    {
+      "type": "cta",
+      "h": "Assess where your family stands",
+      "p": "The self-assessment gives an educational picture across the four circles in about ten minutes.",
+      "btn": "Take the self-assessment",
+      "to": "diagnostic"
+    }
+  ]
+}

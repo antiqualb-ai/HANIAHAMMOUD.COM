@@ -1,0 +1,18 @@
+{
+  "crumb": "Écrits",
+  "title": "Blogs",
+  "lead": "Les blogs de la Dre Hammoud et leurs derniers billets. Chaque billet s’ouvre sur le blog où il a été publié.",
+  "latest": "Derniers billets",
+  "visit": "Visiter le blog",
+  "none": "Les derniers billets ne peuvent pas être affichés pour le moment. Veuillez consulter le blog directement.",
+  "blogs": {
+    "familybusiness": {
+      "t": "Family Business Insights",
+      "d": "Réflexions sur l’identité, la gouvernance, la succession, la communication, le leadership, la médiation et le patrimoine des entreprises familiales, en anglais et en arabe."
+    },
+    "sparkles": {
+      "t": "Hammoud Sparkles",
+      "d": ""
+    }
+  }
+}

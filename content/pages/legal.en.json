@@ -1,0 +1,102 @@
+{
+  "crumb": "Legal practice",
+  "title": "Legal practice",
+  "lead": "Legal counsel for families, enterprises and institutions, provided through Hammoud Law Firm.",
+  "blocks": [
+    {
+      "type": "note",
+      "p": "This is Dr. Hammoud’s personal professional website. Legal services are provided through Hammoud Law Firm, a separate law practice with its own institutional identity, engagement terms and professional obligations. Dr. Hammoud is admitted to the Beirut Bar Association. Legal representation and legal opinions are subject to the professional regulations of the jurisdiction concerned. Admission in one jurisdiction does not authorise practice in another; cross-border matters are handled with appropriately licensed local counsel."
+    },
+    {
+      "type": "grid",
+      "h": "Hammoud Law Firm",
+      "items": [
+        {
+          "t": "Hammoud Law Firm, Beirut",
+          "d": "Advocacy and consultancy since 1972. Litigation, advisory and corporate, mediation and ADR, family business and wealth, immigration to Canada, and translation. 8th Floor, Sawaya Center, Mar Elias Street, Beirut. info@hammoudlawfirm.com",
+          "href": "https://hammoudlawfirm.com"
+        }
+      ]
+    },
+    {
+      "type": "grid",
+      "h": "Areas of legal practice",
+      "items": [
+        {
+          "t": "Family business law",
+          "d": "The legal architecture of family enterprises, from protocols to corporate documents."
+        },
+        {
+          "t": "Corporate and commercial law",
+          "d": "Company formation, governance documents and commercial contracts."
+        },
+        {
+          "t": "Structuring and restructuring",
+          "d": "Holding structures, reorganisations and separation of branches or activities."
+        },
+        {
+          "t": "Shareholder and partnership arrangements",
+          "d": "Agreements on control, transfer, deadlock and exit."
+        },
+        {
+          "t": "Succession and estate matters",
+          "d": "Legal aspects of inheritance and intergenerational transfer, coordinated with governance."
+        },
+        {
+          "t": "Wealth ownership structures",
+          "d": "Legal ownership structures for family assets, without investment advice."
+        },
+        {
+          "t": "Intellectual property and technology transfer",
+          "d": "Registration, protection, licensing and commercialisation."
+        },
+        {
+          "t": "Real estate",
+          "d": "Property transactions, co-ownership and family real estate."
+        },
+        {
+          "t": "Agriculture and agribusiness",
+          "d": "Land tenure, leasing, sharecropping and agribusiness structures."
+        },
+        {
+          "t": "Waqf and institutional structures",
+          "d": "Endowments and institutional vehicles where the applicable law permits."
+        },
+        {
+          "t": "Immigration",
+          "d": "Legal matters relating to residence and mobility of families and professionals."
+        },
+        {
+          "t": "Legal risk and contracts",
+          "d": "Contract design and legal risk prevention."
+        }
+      ]
+    },
+    {
+      "type": "q3",
+      "bg": "alt",
+      "items": [
+        {
+          "t": "What is often overlooked",
+          "d": "A company’s articles, a shareholders’ agreement and a family protocol often contradict each other. Courts apply the legal documents."
+        },
+        {
+          "t": "What she brings",
+          "d": "Over two decades of legal practice combined with doctoral research on the family business in civil and common law."
+        },
+        {
+          "t": "Why engage",
+          "d": "To make sure the family’s intentions are legally effective in the jurisdictions that matter."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "bg": "dark",
+      "h": "Legal inquiries",
+      "p": "Legal inquiries are routed to Hammoud Law Firm, which carries out a conflict check before any engagement. Please do not send confidential details in a first message.",
+      "btn": "Send a legal inquiry",
+      "to": "contact"
+    }
+  ]
+}

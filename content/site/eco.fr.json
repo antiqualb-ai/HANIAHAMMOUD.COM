@@ -1,0 +1,122 @@
+{
+  "title": "L’écosystème de l’entreprise familiale",
+  "lead": "L’entreprise familiale ne se comprend ni par le seul droit des sociétés, ni par le seul management. Le modèle à quatre cercles de la Dre Hammoud la traite comme un écosystème dont les dimensions juridiques, économiques, relationnelles, institutionnelles et individuelles sont interdépendantes.",
+  "centre": "Gouvernance",
+  "pick": "Sélectionnez un cercle pour voir sa question centrale, ses enjeux typiques et les instruments qui y répondent.",
+  "issuesH": "Enjeux typiques",
+  "toolsH": "Instruments juridiques et de gouvernance",
+  "qH": "La question centrale",
+  "dims": {
+    "family": {
+      "name": "Famille",
+      "q": "Comment la famille reste-t-elle unie alors que ses membres grandissent, se marient, s’éloignent et divergent ?",
+      "d": "Le cercle familial porte les valeurs, les relations, l’histoire et les attentes. C’est là que se construit la loyauté, et là que le conflit est le plus personnel.",
+      "issues": [
+        "Communication entre générations et branches",
+        "Valeurs partagées et récit commun",
+        "Emploi familial et sentiment de droit acquis",
+        "Mariage, divorce et belles-familles",
+        "Règles non écrites et promesses verbales"
+      ],
+      "tools": [
+        "Charte ou protocole familial",
+        "Assemblée et conseil de famille",
+        "Code de conduite et procédure de règlement des conflits",
+        "Politique d’emploi des membres de la famille"
+      ]
+    },
+    "business": {
+      "name": "Entreprise",
+      "q": "Comment l’entreprise est-elle dirigée de façon professionnelle, quel que soit le lien familial ?",
+      "d": "Le cercle de l’entreprise concerne la stratégie, la direction et la performance. Il exige compétence, responsabilité et des décisions qui ne soient pas prises en otage par les dynamiques familiales.",
+      "issues": [
+        "Confusion des rôles entre associés, administrateurs et dirigeants",
+        "Conseil sans regard indépendant",
+        "Opérations avec des parties liées",
+        "Professionnalisation de la direction",
+        "Résilience en temps de crise"
+      ],
+      "tools": [
+        "Charte et composition du conseil",
+        "Délégations de pouvoirs",
+        "Politique sur les parties liées",
+        "Plan de succession de la direction"
+      ]
+    },
+    "owner": {
+      "name": "Propriété",
+      "q": "Qui détient quoi, qui décide, et comment les parts peuvent-elles circuler ?",
+      "d": "Le cercle de la propriété couvre les parts, les droits de vote, les dividendes et les transferts. Sous l’effet du droit des successions, il évolue souvent sans que personne ne l’ait décidé.",
+      "issues": [
+        "Fragmentation du capital au fil des générations",
+        "Contrôle et droits économiques",
+        "Restrictions de cession et sorties",
+        "Articulation avec les règles successorales",
+        "Holdings et waqf"
+      ],
+      "tools": [
+        "Pacte d’associés",
+        "Statuts alignés sur le protocole familial",
+        "Clauses de préemption, de rachat et d’évaluation",
+        "Holdings ou structures fiduciaires lorsque la loi le permet"
+      ]
+    },
+    "indiv": {
+      "name": "Individus",
+      "q": "Comment protéger les droits, les choix et les aspirations de chacun ?",
+      "d": "Les individus ne sont pas seulement membres d’une famille ou détenteurs de parts. Chacun a des droits, une carrière, un conjoint et une vie propre. Une gouvernance qui les ignore finit par perdre leur adhésion.",
+      "issues": [
+        "Autonomie personnelle et liberté de partir",
+        "Droits et reconnaissance des femmes",
+        "Parcours de la génération montante",
+        "Traitement équitable des membres non actifs",
+        "Capacité, santé et incapacité"
+      ],
+      "tools": [
+        "Plan de développement de la génération montante",
+        "Mécanismes de sortie et de liquidité",
+        "Règles claires de rémunération et d’avantages",
+        "Planification successorale individuelle coordonnée avec le cadre familial"
+      ]
+    }
+  },
+  "overH": "Là où les cercles se rencontrent",
+  "over": [
+    {
+      "a": "family",
+      "b": "business",
+      "t": "Emploi familial",
+      "d": "Qui peut travailler dans l’entreprise, à quelles conditions, et qui évalue."
+    },
+    {
+      "a": "family",
+      "b": "owner",
+      "t": "Succession et transmission",
+      "d": "Comment le droit successoral, les donations et les mariages modifient le registre des associés."
+    },
+    {
+      "a": "business",
+      "b": "owner",
+      "t": "Conseils et droits des associés",
+      "d": "Comment les propriétaires contrôlent la direction sans s’y substituer."
+    },
+    {
+      "a": "indiv",
+      "b": "family",
+      "t": "Appartenance et autonomie",
+      "d": "Reconnaître les choix personnels sans fracturer l’unité familiale."
+    },
+    {
+      "a": "indiv",
+      "b": "owner",
+      "t": "Sortie et liquidité",
+      "d": "Permettre à un associé de partir équitablement sans déstabiliser l’entreprise."
+    },
+    {
+      "a": "indiv",
+      "b": "business",
+      "t": "Mérite et carrière",
+      "d": "Développer les talents, familiaux ou non, selon des critères transparents."
+    }
+  ]
+}

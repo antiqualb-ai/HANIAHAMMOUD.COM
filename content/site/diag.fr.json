@@ -1,0 +1,76 @@
+{
+  "title": "Auto-évaluation de la gouvernance de l’entreprise familiale",
+  "lead": "Seize questions réparties sur les quatre cercles. Répondez pour votre entreprise familiale telle qu’elle est aujourd’hui, et non telle que vous la souhaiteriez.",
+  "disc": "Cet outil est pédagogique. Ses résultats sont des repères généraux et non un avis juridique, un diagnostic professionnel ou un conseil sur votre situation. Vos réponses restent dans votre navigateur et ne sont transmises nulle part.",
+  "scale": [
+    "Inexistant",
+    "Informel ou partiel",
+    "Défini, appliqué inégalement",
+    "Établi et révisé"
+  ],
+  "groups": [
+    {
+      "k": "family",
+      "qs": [
+        "La famille dispose d’une déclaration écrite et partagée de ses valeurs et de ses intentions pour l’entreprise.",
+        "Un forum régulier (assemblée ou conseil) traite des questions familiales séparément des questions d’entreprise.",
+        "Des règles claires encadrent l’emploi des membres de la famille dans l’entreprise.",
+        "Une procédure convenue permet de soulever et de résoudre les désaccords avant qu’ils ne s’aggravent."
+      ],
+      "lo": "Les questions familiales reposent sans doute sur la bonne volonté et les relations personnelles. Cela fonctionne jusqu’à ce qu’un décès, un mariage ou un désaccord les mette à l’épreuve. Une première étape consiste souvent en une conversation familiale facilitée aboutissant à une déclaration d’intentions communes.",
+      "mid": "Des fondations existent mais dépendent peut-être de quelques personnes. Les formaliser dans un protocole familial et fixer un rythme de réunions les rend durables.",
+      "hi": "La dimension familiale paraît bien structurée. Une révision périodique, surtout lors des transitions générationnelles, la maintient pertinente."
+    },
+    {
+      "k": "business",
+      "qs": [
+        "La société dispose d’un conseil aux responsabilités définies, qui se réunit régulièrement.",
+        "Le conseil comprend au moins un regard indépendant ou extérieur à la famille.",
+        "Les rôles des associés, des administrateurs et des dirigeants sont clairement distingués.",
+        "Les opérations entre la société et des membres de la famille suivent une politique écrite."
+      ],
+      "lo": "Propriété, administration et direction sont peut-être confondues dans les mêmes personnes et les mêmes conversations. Distinguer ces rôles est généralement la première étape de gouvernance la plus concrète.",
+      "mid": "Une structure de gouvernance existe. Les progrès suivants viennent souvent d’un regard indépendant au conseil et de règles claires sur les parties liées.",
+      "hi": "La gouvernance de l’entreprise paraît mature. L’attention peut se porter sur l’évaluation du conseil et son alignement avec le cadre familial."
+    },
+    {
+      "k": "owner",
+      "qs": [
+        "Un pacte d’associés régit les droits de vote, les dividendes et la cession des parts.",
+        "Les documents juridiques de la société sont cohérents avec les règles convenues par la famille.",
+        "Les associés savent comment les règles successorales affecteront la répartition du capital.",
+        "Un mécanisme et une méthode d’évaluation sont convenus pour l’associé qui souhaite sortir."
+      ],
+      "lo": "La propriété peut évoluer d’une manière que personne n’a choisie, par l’effet des règles successorales ou d’événements personnels. Cartographier l’actionnariat actuel et futur est une première étape essentielle, avec l’avis d’un juriste qualifié dans la juridiction concernée.",
+      "mid": "Certaines règles de propriété existent. Vérifier que le pacte, les statuts et le protocole familial disent la même chose est souvent révélateur.",
+      "hi": "Les arrangements de propriété paraissent cohérents. Revoyez-les à chaque évolution de la loi, de la composition familiale ou de la structure sociale."
+    },
+    {
+      "k": "indiv",
+      "qs": [
+        "Les membres de la génération montante disposent d’un parcours de développement, y compris hors de l’entreprise.",
+        "Les membres non actifs de la famille sont informés et traités équitablement.",
+        "Les femmes de la famille ont un accès égal à l’information, aux fonctions et aux décisions de propriété.",
+        "Des successeurs aux fonctions clés de direction et de propriété ont été identifiés et préparés."
+      ],
+      "lo": "Les attentes individuelles sont peut-être tues, et donc insatisfaites. Écouter chaque génération séparément, et en particulier les femmes de la famille, révèle souvent ce que la gouvernance doit traiter.",
+      "mid": "Les individus sont pris en compte, mais pas encore de manière systématique. Un plan pour la génération montante et un calendrier de succession écrit rendent les attentes visibles.",
+      "hi": "Les droits individuels et la succession paraissent bien pris en compte. Gardez le dialogue ouvert à mesure que la situation de chacun évolue."
+    }
+  ],
+  "bands": [
+    {
+      "t": "Fondations",
+      "d": "La gouvernance est largement informelle. C’est fréquent et ce n’est pas un échec : de nombreuses familles prospèrent ainsi pendant une génération. Le risque se situe dans les transitions."
+    },
+    {
+      "t": "En développement",
+      "d": "Des structures importantes existent mais restent inégales entre les quatre cercles. Les aligner est la tâche principale."
+    },
+    {
+      "t": "Établie",
+      "d": "La gouvernance est définie dans les quatre cercles. Il s’agit désormais de la réviser, de former et de la renouveler."
+    }
+  ],
+  "next": "Si vous souhaitez discuter de vos résultats en toute confidentialité, vous pouvez demander un entretien de conseil en entreprise familiale."
+}

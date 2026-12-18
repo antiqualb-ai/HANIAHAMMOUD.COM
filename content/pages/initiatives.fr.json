@@ -1,0 +1,54 @@
+{
+  "crumb": "Initiatives",
+  "title": "Initiatives et projets institutionnels",
+  "lead": "Chaque initiative a sa propre identité, son statut juridique et sa mission. Elles sont présentées ici pour préciser le rôle de la Dre Hammoud dans chacune.",
+  "blocks": [
+    {
+      "type": "grid",
+      "h": "Initiatives",
+      "items": [
+        {
+          "t": "Hammoud Law Firm",
+          "d": "Cabinet juridique pluridisciplinaire à Beyrouth, fondé en 1972 par Mustafa Y. Hammoud et dirigé aujourd’hui par la deuxième génération de la famille Hammoud. La Dre Hammoud en est l’associée directrice depuis 1996 et dirige son pôle Entreprise familiale et patrimoine. Tous les services juridiques sont fournis par le cabinet.",
+          "href": "https://hammoudlawfirm.com"
+        },
+        {
+          "t": "Usuluna : Centre pour la famille, les entreprises familiales et le patrimoine",
+          "d": "Créé en mai 2020. Entreprise sociale à but lucratif qui accompagne les familles, les entreprises familiales et le patrimoine par la connaissance, la gouvernance et le développement institutionnel. Ses activités comprennent la recherche, le conseil, la médiation, le renforcement des capacités et les Assemblées des entreprises familiales. La Dre Hammoud en est la fondatrice et la directrice exécutive.",
+          "href": "https://usuluna.org"
+        },
+        {
+          "t": "Tasweya : médiation et conciliation",
+          "d": "Initiative créée en 2023, consacrée à la médiation, à la conciliation et à la prévention des conflits."
+        }
+      ]
+    },
+    {
+      "type": "grid",
+      "bg": "alt",
+      "h": "Domaines de travail institutionnel",
+      "items": [
+        {
+          "t": "Développement des entreprises familiales",
+          "d": "Programmes, études de cas et appui à la gouvernance des entreprises familiales de la région."
+        },
+        {
+          "t": "Développement agricole et rural",
+          "d": "Modèles de tenure foncière, structuration juridique et formation pour une agriculture durable et la sécurité alimentaire."
+        },
+        {
+          "t": "Conseils et service public",
+          "d": "Les fonctions au sein d’Ardi Ardak S.A.L. et de la Commission nationale de la femme libanaise sont présentées séparément, sur la page Conseils et service public."
+        },
+        {
+          "t": "Initiatives académiques et de recherche",
+          "d": "Partenariats de recherche avec des universités et des organisations internationales."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "p": "Les descriptions ci-dessus sont fournies à titre d’information. Chaque organisation s’exprime par ses propres canaux."
+    }
+  ]
+}

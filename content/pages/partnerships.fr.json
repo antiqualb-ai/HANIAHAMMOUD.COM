@@ -1,0 +1,141 @@
+{
+  "crumb": "S’engager",
+  "title": "Partenariats stratégiques",
+  "lead": "La Dre Hania M. Hammoud collabore avec des universités, des écoles de commerce, des réseaux d’entreprises familiales, des organisations internationales, des ONG et des institutions publiques sur des programmes qui relient droit, gouvernance, éthique, entreprise familiale et inclusion.",
+  "blocks": [
+    {
+      "type": "text",
+      "h": "Pourquoi s’associer",
+      "p": [
+        "Les partenaires trouvent un interlocuteur unique qui réunit une pratique juridique depuis 1996, un doctorat comparant le droit civil et la common law, les certifications du Family Firm Institute en conseil aux entreprises familiales et en conseil patrimonial familial, la médiation certifiée et l’enseignement universitaire de la gouvernance, du droit des affaires et de l’éthique.",
+        "Elle travaille en arabe, en anglais et en français, au Liban, aux Émirats arabes unis, dans la région arabe et en Amérique du Nord, et a conduit des programmes pour des partenaires universitaires, de développement, de la société civile et du secteur public."
+      ]
+    },
+    {
+      "type": "grid",
+      "h": "Formes de collaboration",
+      "items": [
+        {
+          "t": "Enseignement universitaire et formation des cadres",
+          "d": "Conception et enseignement de cours, de modules pour cadres et d’études de cas en gouvernance d’entreprise, entreprise familiale, droit des affaires, éthique et responsabilité sociale."
+        },
+        {
+          "t": "Recherche et politiques publiques",
+          "d": "Études commandées, notes de politique et recherche juridique, y compris l’adaptation de cadres internationaux aux contextes arabophones."
+        },
+        {
+          "t": "Renforcement des capacités et formation",
+          "d": "Ateliers, formation de formateurs et outils pratiques pour entrepreneurs, petites entreprises, équipes de terrain et femmes entrepreneures."
+        },
+        {
+          "t": "Réseaux d’entreprises familiales",
+          "d": "Tables rondes, programmes pour entreprises familiales, études de cas et contenus de gouvernance pour les familles en affaires et leurs conseillers."
+        },
+        {
+          "t": "Médiation et prévention des conflits",
+          "d": "Programmes de médiation et de dialogue structuré pour les familles, les associés, les organisations et les communautés."
+        },
+        {
+          "t": "Agroalimentaire et régime foncier",
+          "d": "Cadres juridiques, contrats types et consultation des parties prenantes pour l’agriculture durable et le développement rural."
+        },
+        {
+          "t": "Égalité des genres et inclusion",
+          "d": "Analyse juridique et de gouvernance, animation de conférences et rapports sur la participation économique et politique des femmes."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "h": "Collaborations passées (sélection)",
+      "bg": "alt",
+      "items": [
+        {
+          "y": "2021 –",
+          "t": "Suliman S. Olayan School of Business, Université américaine de Beyrouth",
+          "d": "Cours de gouvernance d’entreprise de l’EMBA depuis 2021 ; en 2025, formation et études de cas sur l’évolution des entreprises familiales pour le programme Catalyst of Growth, et atelier juridique de quatre jours pour des femmes entrepreneures dans le projet Qudwa."
+        },
+        {
+          "y": "2022 – 2025",
+          "t": "CARE International Liban, projet BASATINE",
+          "d": "Méthodologie foncière et deux contrats types de bail agricole de longue durée et de métayage (2022 à 2023), puis atelier de trois jours pour des ingénieurs de terrain et des parties prenantes (2025)."
+        },
+        {
+          "y": "2020 – 2025",
+          "t": "Faculté des sciences agricoles et alimentaires, AUB (ESDU)",
+          "d": "Formation de formateurs sur le statut juridique et l’immatriculation des petites entreprises (2020), formation sur les marques et la restructuration d’entreprise (2021), et conférence en 2025 sur l’avenir agricole du Liban avec Ardi Ardak S.A.L."
+        },
+        {
+          "y": "2023",
+          "t": "OSB, AUB et FBN Levant",
+          "d": "Comité d’organisation de la table ronde sur la résilience des entreprises familiales libanaises en temps de crise."
+        },
+        {
+          "y": "2017 – 2019",
+          "t": "CESAO (ESCWA), Nations Unies",
+          "d": "Note sur les institutions religieuses (E/ESCWA/ECW/2017/Brief.10-8) ; rapporteuse et animatrice de la conférence de haut niveau Beijing +25 avec l’Organisation de la femme arabe (2019) ; intervenante sur la participation politique des femmes avec la NCLW (2019)."
+        },
+        {
+          "y": "2018 – 2019",
+          "t": "Organisation de la femme arabe",
+          "d": "Étude et présentation sur les femmes dans l’entreprise familiale (2019) et conférence à Mascate sur les femmes dans l’entreprise familiale, entre droit et devoirs familiaux (2018)."
+        },
+        {
+          "y": "2018 – 2020",
+          "t": "GIZ Liban",
+          "d": "Mentore de membres de conseils municipaux de Beyrouth et du Akkar dans le cadre du programme LEAD sur la place des femmes dans la prise de décision."
+        },
+        {
+          "y": "2018 – 2019",
+          "t": "Justice Without Frontiers",
+          "d": "Adaptation locale de la note de politique sur les personnes apatrides et tables rondes sur l’apatridie et l’accès à la justice des réfugiés et migrants."
+        },
+        {
+          "y": "2018",
+          "t": "Fondation Berghof",
+          "d": "Recherche sur l’alignement de la stratégie nationale et de la stratégie de Dar El Fatwa contre l’extrémisme violent."
+        },
+        {
+          "y": "2017 – 2019",
+          "t": "Ligue des États arabes, HCDH MENA, UNFPA et ONUDI",
+          "d": "Intervenante, panéliste et animatrice lors d’événements régionaux sur le droit à la nationalité, les droits humains, la justice de genre et l’autonomisation économique des femmes."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "h": "Comment naît un partenariat",
+      "items": [
+        {
+          "t": "Échange",
+          "d": "Objectifs, public, langues et contexte."
+        },
+        {
+          "t": "Proposition",
+          "d": "Périmètre, format, livrables et calendrier."
+        },
+        {
+          "t": "Réalisation",
+          "d": "En arabe, en anglais ou en français, en présentiel ou à distance."
+        },
+        {
+          "t": "Bilan",
+          "d": "Résultats, enseignements et prochaines étapes."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "p": "Les organisations ci-dessus sont des collaborations passées figurant dans le CV de la Dre Hammoud. Elles sont présentées comme un relevé d’activités, et non comme des partenariats formels en cours ou des recommandations. Les services juridiques sont fournis uniquement par l’intermédiaire du cabinet Hammoud Law Firm."
+    },
+    {
+      "type": "cta",
+      "bg": "dark",
+      "h": "Proposer un partenariat",
+      "p": "Présentez votre organisation et la collaboration envisagée.",
+      "btn": "Engager la discussion",
+      "to": "contact",
+      "path": "partnership"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "title": "Family business governance self-assessment",
+  "lead": "Sixteen questions across the four circles. Answer for your family enterprise as it is today, not as you would like it to be.",
+  "disc": "This tool is educational. Its results are general insights, not a legal opinion, a professional diagnosis or advice on your situation. Your answers stay in your browser and are not sent anywhere.",
+  "scale": [
+    "Not in place",
+    "Informal or partial",
+    "Defined, not consistently applied",
+    "Established and reviewed"
+  ],
+  "groups": [
+    {
+      "k": "family",
+      "qs": [
+        "The family has a shared, written statement of its values and its intentions for the enterprise.",
+        "There is a regular forum (assembly or council) where family matters are discussed separately from business matters.",
+        "Clear rules govern whether and how family members may work in the business.",
+        "There is an agreed process for raising and resolving disagreements before they escalate."
+      ],
+      "lo": "Family matters are probably being managed through goodwill and personal relationships. That works until a death, a marriage or a disagreement tests it. A first step is often a facilitated family conversation leading to a statement of shared intentions.",
+      "mid": "Foundations exist but may depend on a few individuals. Formalising them in a family protocol and setting a rhythm for family meetings makes them durable.",
+      "hi": "The family dimension appears well structured. Periodic review, especially at generational transitions, keeps it relevant."
+    },
+    {
+      "k": "business",
+      "qs": [
+        "The company has a board with defined responsibilities that meets regularly.",
+        "The board includes at least one independent or non-family perspective.",
+        "Roles of owners, directors and managers are clearly distinguished.",
+        "Transactions between the company and family members follow a written policy."
+      ],
+      "lo": "Ownership, direction and management may be merged in the same people and the same conversations. Distinguishing these roles is usually the most practical first governance step.",
+      "mid": "A governance structure exists. The next gains often come from independent perspectives on the board and clear rules for related-party dealings.",
+      "hi": "Business governance appears mature. Attention can shift to board evaluation and to aligning the board with the family framework."
+    },
+    {
+      "k": "owner",
+      "qs": [
+        "A shareholders’ agreement sets out voting, dividends and transfer of shares.",
+        "The company’s legal documents are consistent with the family’s agreed rules.",
+        "Owners understand how inheritance rules will affect shareholding.",
+        "There is an agreed mechanism and valuation method for an owner who wishes to exit."
+      ],
+      "lo": "Ownership may change in ways no one has chosen, through succession rules or personal events. Mapping the current and future shareholding is an essential first step, with qualified legal advice in the relevant jurisdiction.",
+      "mid": "Some ownership rules exist. Checking that the shareholders’ agreement, the articles and the family protocol say the same thing is often revealing.",
+      "hi": "Ownership arrangements appear coherent. Review them whenever laws, family composition or the corporate structure change."
+    },
+    {
+      "k": "indiv",
+      "qs": [
+        "Next-generation members have a development path that includes options outside the business.",
+        "Non-active family members are informed and treated fairly.",
+        "Women in the family have equal access to information, roles and ownership decisions.",
+        "Successors for key leadership and ownership roles have been identified and prepared."
+      ],
+      "lo": "Individual expectations may be unspoken and therefore unmet. Listening to each generation separately, and to women members in particular, often reveals what governance must address.",
+      "mid": "Individuals are considered but not yet in a systematic way. A next-generation plan and a written succession timetable make expectations visible.",
+      "hi": "Individual rights and succession appear well considered. Keep the dialogue open as each person’s circumstances change."
+    }
+  ],
+  "bands": [
+    {
+      "t": "Foundational",
+      "d": "Governance is largely informal. This is common and not a failure: many successful families operate this way for a generation. The risk lies in transitions."
+    },
+    {
+      "t": "Developing",
+      "d": "Important structures exist but are uneven across the four circles. Aligning them is the main task."
+    },
+    {
+      "t": "Established",
+      "d": "Governance is defined across the four circles. The task now is review, education and renewal."
+    }
+  ],
+  "next": "If you would like to discuss your results in confidence, you may request a family business advisory conversation."
+}

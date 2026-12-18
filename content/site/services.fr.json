@@ -1,0 +1,162 @@
+{
+  "crumb": "Services",
+  "title": "Services",
+  "lead": "Sept façons de travailler avec la Dre Hammoud. Chacune a son périmètre, ses conditions, ses règles professionnelles et sa voie de contact.",
+  "list": [
+    {
+      "id": "svc-consultancy",
+      "path": "advisory",
+      "t": "Conseil",
+      "d": "Conseil en gouvernance et en structuration pour les familles en affaires, les entreprises et les institutions.",
+      "long": "Les missions de conseil portent sur la gouvernance, la structure et l’organisation institutionnelle des entreprises familiales et des organisations. Elles allient compréhension juridique, conception de la gouvernance et lecture attentive des dynamiques familiales et organisationnelles.",
+      "incl": [
+        "Gouvernance de l’entreprise familiale : protocoles, chartes, conseils et assemblées de famille",
+        "Planification de la succession à la direction et à la propriété",
+        "Gouvernance d’entreprise : conseils, chartes, délégations de pouvoirs, parties liées",
+        "Secrétariat de conseil : ordres du jour, procès-verbaux, résolutions et registres",
+        "Développement institutionnel et restructuration d’entreprises sociales et d’ONG",
+        "Les femmes dans l’entreprise familiale et la génération montante"
+      ],
+      "who": "Familles en affaires, family offices, PME, entreprises sociales, ONG et organismes publics.",
+      "ex": [
+        "Responsable du pôle Entreprise familiale et patrimoine, Hammoud Law Firm",
+        "Secrétaire du conseil, Ardi Ardak S.A.L., depuis 2022",
+        "Membre du bureau exécutif et trésorière, Commission nationale de la femme libanaise, 2017-2020"
+      ],
+      "note": "Lorsque le conseil requiert des avis ou documents juridiques, ceux-ci sont fournis par Hammoud Law Firm. Le conseil n’inclut ni conseil en investissement ni planification financière."
+    },
+    {
+      "id": "svc-research",
+      "path": "research",
+      "t": "Recherche",
+      "d": "Études commandées, documents de politique et recherche juridique comparative en trois langues.",
+      "long": "Les services de recherche produisent un savoir rigoureux et utilisable pour les organisations qui doivent comprendre une question juridique, de gouvernance ou institutionnelle avant d’agir.",
+      "incl": [
+        "Recherche juridique comparative entre droit civil et common law",
+        "Documents de politique et localisation de cadres internationaux",
+        "Études sur l’entreprise familiale, la participation économique des femmes et les arrangements informels",
+        "Études juridiques foncières et agricoles",
+        "Études de cas fondées sur des entretiens",
+        "Recherche en arabe, en anglais et en français"
+      ],
+      "who": "Organisations internationales, universités, centres de recherche, ONG et projets de développement.",
+      "ex": [
+        "Étude sur les femmes dans l’entreprise familiale, Organisation de la femme arabe, 2019",
+        "Document de politique sur l’apatridie, Justice sans frontières, 2019",
+        "Recherche sur l’alignement stratégique, Fondation Berghof, 2018",
+        "Note de recherche, CESAO, 2017",
+        "Modèles de tenure foncière, projet BASATINE de CARE International, 2022-2023",
+        "Recherche doctorale, Université de Montréal"
+      ],
+      "link": "research"
+    },
+    {
+      "id": "svc-mediation",
+      "path": "mediation",
+      "t": "Médiation",
+      "d": "Médiation et conciliation confidentielles pour les différends familiaux, entre associés et entre partenaires.",
+      "long": "La médiation offre un processus structuré et confidentiel aux parties qui veulent régler un différend tout en préservant leurs relations et en gardant la maîtrise de l’issue.",
+      "incl": [
+        "Différends familiaux et intergénérationnels dans l’entreprise",
+        "Conflits entre associés et partenaires",
+        "Conciliation et dialogue structuré",
+        "Clauses et procédures de prévention des conflits",
+        "Processus interculturels en arabe, en anglais et en français"
+      ],
+      "who": "Familles en affaires, associés, partenaires et organisations.",
+      "ex": [
+        "Certificat en médiation, Université Saint-Joseph, 2023",
+        "Certificat sur l’arbitrage comme MARC, Chambre de commerce de Beyrouth, 2006",
+        "Initiative de médiation et de conciliation Tasweya, 2023"
+      ],
+      "link": "mediation"
+    },
+    {
+      "id": "svc-lecturing",
+      "path": "academic",
+      "t": "Enseignement",
+      "d": "Cours universitaires, conférences invitées et interventions sur le droit, l’éthique et la gouvernance.",
+      "long": "L’enseignement s’appuie sur trois décennies d’expérience, de l’enseignement technique aux classes de licence et d’Executive MBA, toujours à partir de cas réels.",
+      "incl": [
+        "Cours universitaires en droit des affaires, environnement juridique, éthique et responsabilité sociale",
+        "Gouvernance d’entreprise et gouvernance de l’entreprise familiale",
+        "Conférences invitées et cycles de séminaires",
+        "Conférences et tables rondes académiques et professionnelles",
+        "Enseignement en arabe, en anglais et en français"
+      ],
+      "who": "Universités, écoles de commerce, organismes de formation des dirigeants et organisateurs de conférences.",
+      "ex": [
+        "Professeure adjointe invitée, American University of Sharjah, depuis 2025",
+        "Chargée de cours principale en gouvernance d’entreprise, EMBA, AUB, depuis 2021",
+        "Enseignante de droit, enseignement technique et professionnel, Beyrouth, 1995-2006"
+      ],
+      "link": "academia"
+    },
+    {
+      "id": "svc-training",
+      "path": "training",
+      "t": "Formation",
+      "d": "Ateliers pratiques, formation des dirigeants et formation de formateurs.",
+      "long": "Les programmes de formation transforment le savoir juridique et de gouvernance en compétences immédiatement utilisables, par des cas, des exercices et des simulations.",
+      "incl": [
+        "Ateliers pour dirigeants sur la gouvernance et la succession de l’entreprise familiale",
+        "Formations juridiques intensives pour entrepreneurs : immatriculation, contrats, fiscalité, gouvernance, PI",
+        "Négociation, médiation et résolution des conflits",
+        "Contrats de tenure foncière pour les projets agricoles",
+        "Formation de formateurs pour les équipes de développement et d’appui aux PME",
+        "Marques et restructuration d’entreprise"
+      ],
+      "who": "Écoles de commerce, organisations de développement, chambres, associations et entreprises.",
+      "ex": [
+        "Programme Catalyst of Growth, OSB AUB, 2025",
+        "Formation juridique intensive de quatre jours Qudwa pour entrepreneures, 2025",
+        "Atelier de trois jours sur la tenure foncière, BASATINE, CARE International, 2025",
+        "Marques et restructuration, ESDU AUB, 2021",
+        "Formation de formateurs, FAFS AUB, 2020"
+      ]
+    },
+    {
+      "id": "svc-courses",
+      "path": "courses",
+      "t": "Conception et développement de cours",
+      "d": "Plans de cours, programmes, études de cas et évaluations pour les programmes universitaires et exécutifs.",
+      "long": "Les services de conception de cours créent des apprentissages rigoureux et concrets, alignés sur les standards académiques et les besoins professionnels.",
+      "incl": [
+        "Conception de cours et de plans de cours alignés sur les acquis d’apprentissage",
+        "Développement de programmes en droit, éthique, gouvernance et entreprise familiale",
+        "Études de cas originales rédigées à partir d’entretiens",
+        "Évaluations, grilles et dispositifs de rétroaction",
+        "Modules exécutifs et formats hybrides ou en ligne",
+        "Intégration des thèmes émergents : gouvernance de l’IA, ESG, durabilité"
+      ],
+      "who": "Universités, écoles de commerce, centres de formation des dirigeants et instituts de formation.",
+      "ex": [
+        "Co-autrice d’un nouveau programme de droit pour l’enseignement technique et professionnel au Liban",
+        "Conception des cours de droit des affaires et d’éthique, American University of Sharjah",
+        "Études de cas pour le programme Catalyst of Growth, OSB AUB, 2025",
+        "Conception du cours de gouvernance d’entreprise de l’EMBA, AUB"
+      ]
+    },
+    {
+      "id": "svc-translation",
+      "path": "translation",
+      "t": "Traduction juridique et documentation",
+      "d": "Traduction juridique, révision et tenue des registres officiels en arabe, en anglais et en français.",
+      "long": "La précision de la langue juridique conditionne la sécurité juridique. Les services de traduction et de documentation préservent le sens, la terminologie et la forme entre l’arabe, l’anglais et le français.",
+      "incl": [
+        "Traduction juridique entre l’arabe, l’anglais et le français",
+        "Relecture et révision de contrats, politiques et documents juridiques",
+        "Documents de gouvernance bilingues et trilingues",
+        "Tenue des registres officiels : procès-verbaux, résolutions et registres",
+        "Harmonisation terminologique entre notions de droit civil et de common law"
+      ],
+      "who": "Entreprises, entreprises familiales, conseils, ONG et organisations internationales.",
+      "ex": [
+        "Traduction et révision juridiques dans la pratique de Hammoud Law Firm",
+        "Secrétaire du conseil, Ardi Ardak S.A.L. : procès-verbaux, résolutions et registres",
+        "Pratique juridique et enseignement en trois langues"
+      ],
+      "note": "Les traductions assermentées sont fournies par le département de traduction de Hammoud Law Firm."
+    }
+  ]
+}

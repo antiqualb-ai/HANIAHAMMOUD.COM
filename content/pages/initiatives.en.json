@@ -1,0 +1,54 @@
+{
+  "crumb": "Initiatives",
+  "title": "Institutional initiatives and projects",
+  "lead": "Each initiative has its own identity, legal status and purpose. They are presented here to explain Dr. Hammoud’s role in each.",
+  "blocks": [
+    {
+      "type": "grid",
+      "h": "Initiatives",
+      "items": [
+        {
+          "t": "Hammoud Law Firm",
+          "d": "A multidisciplinary legal boutique in Beirut, founded in 1972 by Mustafa Y. Hammoud and led today by the second generation of the Hammoud family. Dr. Hammoud has been Managing Partner since 1996 and heads its Family Business and Wealth Division. All legal services are provided through the firm.",
+          "href": "https://hammoudlawfirm.com"
+        },
+        {
+          "t": "Usuluna: Center for Family, Family Enterprises and Wealth",
+          "d": "Established in May 2020. A for-profit social enterprise that supports families, family enterprises and wealth through knowledge, governance and institutional development. Its work includes research, consultancy, mediation, capacity building and the Family Business Assemblies. Dr. Hammoud is its founder and Executive Director.",
+          "href": "https://usuluna.org"
+        },
+        {
+          "t": "Tasweya: Mediation and Conciliation",
+          "d": "An initiative established in 2023 dedicated to mediation, conciliation and preventive conflict resolution."
+        }
+      ]
+    },
+    {
+      "type": "grid",
+      "bg": "alt",
+      "h": "Areas of institutional work",
+      "items": [
+        {
+          "t": "Family enterprise development",
+          "d": "Programmes, case studies and governance support for family businesses in the region."
+        },
+        {
+          "t": "Agricultural and rural development",
+          "d": "Land tenure templates, legal structuring and training for sustainable agriculture and food security."
+        },
+        {
+          "t": "Board and public service",
+          "d": "Board roles at Ardi Ardak S.A.L. and the National Commission for Lebanese Women are presented separately, on the board and public service page."
+        },
+        {
+          "t": "Academic and research initiatives",
+          "d": "Research partnerships with universities and international organisations."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "p": "The descriptions above are informational. Each organisation speaks for itself through its own channels."
+    }
+  ]
+}

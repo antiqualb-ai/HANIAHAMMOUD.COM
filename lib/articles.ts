@@ -1,13 +1,13 @@
-import published from '@/content/published.json';
+import settings from '@/content/settings.json';
 import { t, type Dict, type Lang } from './i18n';
 
-/** Drafts are visible only on preview builds; production shows approved articles only. */
+/** Drafts are visible only on preview builds; production shows articles switched to "Published" in the editing panel. */
 export const showDrafts = () => process.env.SHOW_DRAFTS === '1';
-export const isPublished = (id: string) => (published.articles as string[]).includes(id);
+const all = (l: Lang) => t(l, 'articles') as Dict[];
+export const isPublished = (id: string) => all('en').some((a) => a.id === id && a.published);
 export function articles(l: Lang): Dict[] {
-  const all = t(l, 'articles') as Dict[];
-  return showDrafts() ? all : all.filter((a) => isPublished(a.id));
+  return showDrafts() ? all(l) : all(l).filter((a) => isPublished(a.id));
 }
-/** Vision, mission and objectives appear only once approved (or on preview builds). */
-export const vmoApproved = () => (published as { vmo?: boolean }).vmo === true;
+/** Vision, mission and objectives appear only once approved (switch in the editing panel, "Site settings"). */
+export const vmoApproved = () => (settings as { vmo?: boolean }).vmo === true;
 export const isDraft = (id: string) => !isPublished(id);

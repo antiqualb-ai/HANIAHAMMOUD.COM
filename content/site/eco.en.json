@@ -1,0 +1,122 @@
+{
+  "title": "The family enterprise ecosystem",
+  "lead": "Family enterprises cannot be understood through corporate law or management alone. Dr. Hammoud’s four-circle framework treats them as one ecosystem in which legal, economic, relational, institutional and individual dimensions depend on each other.",
+  "centre": "Governance",
+  "pick": "Select a circle to see its questions, its typical issues and the instruments that address them.",
+  "issuesH": "Typical issues",
+  "toolsH": "Governance and legal instruments",
+  "qH": "The core question",
+  "dims": {
+    "family": {
+      "name": "Family",
+      "q": "How does the family stay united while its members grow, marry, move and disagree?",
+      "d": "The family circle holds values, relationships, history and expectations. It is where loyalty is built and where conflict is most personal.",
+      "issues": [
+        "Communication between generations and branches",
+        "Shared values and a common narrative",
+        "Family employment and entitlement",
+        "Marriage, divorce and in-laws",
+        "Unwritten rules and verbal promises"
+      ],
+      "tools": [
+        "Family constitution or protocol",
+        "Family assembly and family council",
+        "Code of conduct and conflict procedure",
+        "Family employment policy"
+      ]
+    },
+    "business": {
+      "name": "Business",
+      "q": "How is the company run professionally, whoever is family?",
+      "d": "The business circle concerns strategy, management and performance. It needs competence, accountability and decisions that are not hostage to family dynamics.",
+      "issues": [
+        "Role confusion between owners, directors and managers",
+        "Board without independent perspective",
+        "Related-party dealings",
+        "Professionalising management",
+        "Crisis resilience"
+      ],
+      "tools": [
+        "Board charter and board composition",
+        "Delegation of authority",
+        "Related-party policy",
+        "Management succession plan"
+      ]
+    },
+    "owner": {
+      "name": "Ownership",
+      "q": "Who owns what, who decides, and how can shares move?",
+      "d": "The ownership circle covers shares, voting, dividends and transfer. Under succession law it often changes without anyone deciding it should.",
+      "issues": [
+        "Fragmentation of shares across generations",
+        "Control versus economic rights",
+        "Transfer restrictions and exits",
+        "Interaction with inheritance rules",
+        "Holding structures and waqf"
+      ],
+      "tools": [
+        "Shareholders’ agreement",
+        "Articles of association aligned with the protocol",
+        "Pre-emption, buy-sell and valuation clauses",
+        "Holding or trust-like structures where lawful"
+      ]
+    },
+    "indiv": {
+      "name": "Individuals",
+      "q": "How are each person’s rights, choices and aspirations protected?",
+      "d": "Individuals are not only members of a family or owners of shares. Each has rights, a career, a spouse and a life of their own. Governance that ignores them eventually loses their consent.",
+      "issues": [
+        "Personal agency and freedom to leave",
+        "Women’s rights and recognition",
+        "Next-generation career paths",
+        "Fair treatment of non-active members",
+        "Capacity, health and incapacity"
+      ],
+      "tools": [
+        "Next-generation development plan",
+        "Exit and liquidity mechanisms",
+        "Clear entitlement and remuneration rules",
+        "Individual estate planning coordinated with the family framework"
+      ]
+    }
+  },
+  "overH": "Where the circles meet",
+  "over": [
+    {
+      "a": "family",
+      "b": "business",
+      "t": "Family employment",
+      "d": "Who may work in the business, on what terms, and who evaluates them."
+    },
+    {
+      "a": "family",
+      "b": "owner",
+      "t": "Inheritance and transfer",
+      "d": "How succession law, gifts and marriages change the shareholder register."
+    },
+    {
+      "a": "business",
+      "b": "owner",
+      "t": "Boards and shareholder rights",
+      "d": "How owners oversee management without running it."
+    },
+    {
+      "a": "indiv",
+      "b": "family",
+      "t": "Belonging and autonomy",
+      "d": "Recognising personal choices without fracturing family unity."
+    },
+    {
+      "a": "indiv",
+      "b": "owner",
+      "t": "Exit and liquidity",
+      "d": "Allowing an owner to leave fairly without destabilising the company."
+    },
+    {
+      "a": "indiv",
+      "b": "business",
+      "t": "Merit and career",
+      "d": "Developing talent, family or not, on transparent criteria."
+    }
+  ]
+}

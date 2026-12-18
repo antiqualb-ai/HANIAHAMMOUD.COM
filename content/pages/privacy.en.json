@@ -1,0 +1,48 @@
+{
+  "crumb": "Legal information",
+  "title": "Privacy notice",
+  "lead": "How personal information is handled on this website. Draft for review before launch.",
+  "blocks": [
+    {
+      "type": "grid",
+      "items": [
+        {
+          "t": "What is collected",
+          "d": "Only what you submit in a form (name, email, organisation, country, message) and, with consent, anonymous usage statistics."
+        },
+        {
+          "t": "Why",
+          "d": "To answer your inquiry, send the newsletter you subscribed to, and improve the website."
+        },
+        {
+          "t": "Legal basis",
+          "d": "Your consent and, for inquiries, steps taken at your request before any engagement."
+        },
+        {
+          "t": "Who sees it",
+          "d": "Only the desk that handles your inquiry. Legal inquiries go to Hammoud Law Firm. Nothing is sold or used for advertising."
+        },
+        {
+          "t": "How long",
+          "d": "Inquiries that do not lead to an engagement are deleted after 12 months. Newsletter data is kept until you unsubscribe."
+        },
+        {
+          "t": "Your rights",
+          "d": "Access, correction, deletion, objection and withdrawal of consent, in line with the GDPR and applicable regional laws such as the UAE Personal Data Protection Law."
+        },
+        {
+          "t": "AI assistant",
+          "d": "Questions are not linked to your identity, are not used to train any model, and must not contain confidential information."
+        },
+        {
+          "t": "Security",
+          "d": "Encrypted transport (TLS), access by role, regular backups and spam protection."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "p": "This notice is a working draft prepared for the demonstration. It must be reviewed against the laws of each jurisdiction in which the website operates before publication."
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "crumb": "À propos",
+  "title": "La personne derrière l’expertise",
+  "lead": "La précision de la juriste, la patience de l’enseignante et l’écoute de la médiatrice, au service des familles et des institutions qui portent un héritage.",
+  "blocks": [
+    {
+      "type": "bio",
+      "h": "Une pratique façonnée par deux générations",
+      "p": [
+        "La Dre Hania M. Hammoud a grandi au sein d’une entreprise familiale d’un genre particulier : Hammoud Law Firm, cabinet d’avocats fondé à Beyrouth en 1972 par son père, Mustafa Y. Hammoud (1940-2010). Avocate de deuxième génération, aujourd’hui associée directrice de Hammoud Law Firm à Beyrouth, elle a vu de l’intérieur ce qu’elle étudie et enseigne désormais : la continuité dépend autant des relations, de la confiance et des ententes non écrites que des contrats.",
+        "Sa recherche doctorale à l’Université de Montréal, achevée avec la mention honneur et distinction, s’est attachée à clarifier ce problème. Sa thèse, « Clearing Away the Legal Mist of the Family Business », compare la manière dont le droit civil et la common law appréhendent l’entreprise familiale, une entité que la plupart des systèmes juridiques ne reconnaissent pas formellement alors qu’elle domine leurs économies.",
+        "Certifiée par le Family Firm Institute en conseil aux entreprises familiales (CFBA) et en conseil patrimonial familial (CFWA), et médiatrice certifiée par l’Université Saint-Joseph, elle réunit ces approches dans son accompagnement des familles en affaires et dans la médiation des différends entre générations, branches et associés.",
+        "Elle enseigne à l’American University of Sharjah, où elle est professeure adjointe invitée à la School of Business Administration, et à la Suliman S. Olayan School of Business de l’Université américaine de Beyrouth, où elle est chargée de cours principale en gouvernance d’entreprise dans l’Executive MBA.",
+        "Canado-libanaise, de langue maternelle arabe et exerçant professionnellement en anglais et en français, elle a travaillé au Liban, aux Émirats arabes unis, en Arabie saoudite, au Qatar, au Koweït, à Oman et dans l’ensemble de la région, ainsi que dans des milieux universitaires nord-américains."
+      ]
+    },
+    {
+      "type": "vmo",
+      "bg": "dark"
+    },
+    {
+      "type": "q3",
+      "bg": "alt",
+      "items": [
+        {
+          "t": "Ce qu’elle comprend",
+          "d": "Que dans une entreprise familiale, la question juridique est rarement seulement juridique. La propriété, les relations familiales et les vies individuelles en façonnent la réponse."
+        },
+        {
+          "t": "Ce qu’elle apporte",
+          "d": "Une lecture intégrée du droit, de la gouvernance et des dynamiques familiales, entre traditions civiliste et de common law et entre cultures."
+        },
+        {
+          "t": "Pourquoi la consulter",
+          "d": "Pour un conseil juridiquement précis, culturellement averti et conçu pour durer au-delà de la génération actuelle."
+        }
+      ]
+    },
+    {
+      "type": "grid",
+      "h": "Philosophie",
+      "items": [
+        {
+          "t": "Clarifier la complexité",
+          "d": "Rendre visibles les règles qu’une famille applique déjà, écrites ou non, avant de les repenser."
+        },
+        {
+          "t": "Renforcer la gouvernance",
+          "d": "Bâtir des structures adaptées à la culture de la famille et au droit applicable, plutôt que d’importer des modèles."
+        },
+        {
+          "t": "Protéger l’autonomie individuelle",
+          "d": "Chaque membre de la famille est aussi un individu doté de droits. Une gouvernance durable obtient son adhésion."
+        },
+        {
+          "t": "Faciliter le dialogue",
+          "d": "La plupart des échecs de gouvernance sont d’abord des échecs de communication. Le dialogue structuré précède la structure."
+        },
+        {
+          "t": "Faire vivre l’héritage",
+          "d": "L’objectif est la continuité entre générations : celle de l’entreprise, des relations familiales et des valeurs partagées."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "bg": "alt",
+      "h": "Jalons choisis",
+      "items": [
+        {
+          "y": "1972",
+          "t": "Fondation de Hammoud Law Firm",
+          "d": "Le cabinet familial dont la Dre Hammoud représente la deuxième génération."
+        },
+        {
+          "y": "1996",
+          "t": "Associée directrice, Hammoud Law Firm",
+          "d": "Prend la direction du cabinet familial à Beyrouth, où elle dirige ensuite le pôle Entreprise familiale et patrimoine."
+        },
+        {
+          "y": "1995",
+          "t": "Licence en droit, Université libanaise",
+          "d": "Enseigne le droit dans l’enseignement technique et professionnel (1995-2006) et co-rédige un nouveau programme de droit."
+        },
+        {
+          "y": "2007",
+          "t": "LL.M. en droit des affaires, mention très bien",
+          "d": "Université libanaise. Mémoire sur le risque juridique du crédit bancaire."
+        },
+        {
+          "y": "2013-14",
+          "t": "CFBA et CFWA",
+          "d": "Certifications du Family Firm Institute en conseil aux entreprises familiales et au patrimoine familial."
+        },
+        {
+          "y": "2017",
+          "t": "Doctorat en droit (LL.D.)",
+          "d": "Université de Montréal, mention honneur et distinction. La même année : conférencière à la 1re Conférence internationale sur l’entreprise familiale et l’entrepreneuriat, Bali."
+        },
+        {
+          "y": "2017-20",
+          "t": "Commission nationale de la femme libanaise",
+          "d": "Membre du bureau exécutif et trésorière ; travaux du comité juridique sur la nationalité, le mariage des mineurs et le harcèlement sexuel."
+        },
+        {
+          "y": "2020",
+          "t": "Usuluna",
+          "d": "Centre pour la famille, les entreprises familiales et le patrimoine, fondé par la Dre Hammoud en mai 2020 ; directrice exécutive."
+        },
+        {
+          "y": "2021",
+          "t": "Executive MBA de l’AUB",
+          "d": "Commence à enseigner la gouvernance d’entreprise à la Suliman S. Olayan School of Business."
+        },
+        {
+          "y": "2022",
+          "t": "Ardi Ardak S.A.L.",
+          "d": "Membre du conseil exécutif et secrétaire du conseil d’une entreprise sociale agricole."
+        },
+        {
+          "y": "2023",
+          "t": "Médiation et Tasweya",
+          "d": "Certificat en médiation, Université Saint-Joseph ; création de l’initiative de médiation et de conciliation Tasweya."
+        },
+        {
+          "y": "2025",
+          "t": "American University of Sharjah",
+          "d": "Professeure adjointe invitée, School of Business Administration."
+        }
+      ]
+    },
+    {
+      "type": "grid",
+      "h": "Diplômes et certifications",
+      "items": [
+        {
+          "t": "Doctorat en droit (LL.D.)",
+          "d": "Droit civil et common law, Université de Montréal"
+        },
+        {
+          "t": "LL.M. en droit des affaires",
+          "d": "Université libanaise, mention très bien"
+        },
+        {
+          "t": "Licence en droit",
+          "d": "Université libanaise"
+        },
+        {
+          "t": "CFBA et CFWA",
+          "d": "Family Firm Institute"
+        },
+        {
+          "t": "Certificat en médiation",
+          "d": "Université Saint-Joseph"
+        },
+        {
+          "t": "Transfert de technologie et PI",
+          "d": "Berytech et EBN, 2024"
+        },
+        {
+          "t": "Commerce et sécurité",
+          "d": "UNITAR et FAO, 2024"
+        },
+        {
+          "t": "L’arbitrage comme MARC",
+          "d": "Chambre de commerce, d’industrie et d’agriculture de Beyrouth et du Mont-Liban"
+        }
+      ]
+    },
+    {
+      "type": "links",
+      "bg": "dark",
+      "items": [
+        {
+          "k": "ui.cvLink",
+          "to": "cv"
+        },
+        {
+          "k": "ui.boardLink",
+          "to": "board",
+          "ghost": 1
+        },
+        {
+          "k": "ui.nav.services",
+          "to": "services",
+          "ghost": 1
+        }
+      ]
+    }
+  ]
+}

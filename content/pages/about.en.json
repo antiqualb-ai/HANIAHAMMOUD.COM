@@ -1,0 +1,191 @@
+{
+  "crumb": "About",
+  "title": "The person behind the expertise",
+  "lead": "A lawyer’s precision, an educator’s patience and a mediator’s ear, applied to the families and institutions that carry a legacy forward.",
+  "blocks": [
+    {
+      "type": "bio",
+      "h": "A practice shaped by two generations",
+      "p": [
+        "Dr. Hania M. Hammoud grew up inside a family enterprise of a particular kind: Hammoud Law Firm, founded in Beirut in 1972 by her father, Mustafa Y. Hammoud (1940 to 2010). As a second-generation lawyer and today the Managing Partner of Hammoud Law Firm in Beirut, she has seen from the inside what she now studies and teaches: that continuity depends as much on relationships, trust and unwritten understandings as on contracts.",
+        "Her doctoral research at the Université de Montréal, completed with honour and distinction, set out to clarify that problem. Her dissertation, “Clearing Away the Legal Mist of the Family Business”, compares how civil law and common law systems understand the family business, an entity that most legal systems do not formally recognise even though it dominates their economies.",
+        "Certified by the Family Firm Institute in family business advising (CFBA) and family wealth advising (CFWA), and certified as a mediator by Saint Joseph University, she brings those strands together in advisory work with business families and in mediation of the disputes that arise between generations, branches and partners.",
+        "She teaches at the American University of Sharjah, where she is Visiting Assistant Professor at the School of Business Administration, and at the Suliman S. Olayan School of Business of the American University of Beirut, where she is EMBA Senior Lecturer in Corporate Governance.",
+        "Canadian-Lebanese, a native Arabic speaker working professionally in English and French, she has worked across Lebanon, the United Arab Emirates, Saudi Arabia, Qatar, Kuwait, Oman and the wider region, and in North American academic settings."
+      ]
+    },
+    {
+      "type": "vmo",
+      "bg": "dark"
+    },
+    {
+      "type": "q3",
+      "bg": "alt",
+      "items": [
+        {
+          "t": "What she understands",
+          "d": "That in a family enterprise the legal question is rarely only legal. Ownership, family relationships and individual lives shape the answer."
+        },
+        {
+          "t": "The value she brings",
+          "d": "An integrated reading of law, governance and family dynamics, across civil and common law traditions and across cultures."
+        },
+        {
+          "t": "Why engage",
+          "d": "For advice that is legally precise, culturally intelligent and designed to last beyond the current generation."
+        }
+      ]
+    },
+    {
+      "type": "grid",
+      "h": "Philosophy",
+      "items": [
+        {
+          "t": "Clarify complexity",
+          "d": "Make visible the rules a family already lives by, written or not, before redesigning them."
+        },
+        {
+          "t": "Strengthen governance",
+          "d": "Build structures that fit the family’s culture and the applicable law, rather than importing templates."
+        },
+        {
+          "t": "Protect individual agency",
+          "d": "Every family member is also an individual with rights. Durable governance earns their consent."
+        },
+        {
+          "t": "Facilitate dialogue",
+          "d": "Most governance failures are communication failures first. Structured dialogue comes before structure."
+        },
+        {
+          "t": "Nurture legacy",
+          "d": "The aim is continuity across generations: of the enterprise, of family relationships and of shared values."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "bg": "alt",
+      "h": "Selected milestones",
+      "items": [
+        {
+          "y": "1972",
+          "t": "Hammoud Law Firm founded",
+          "d": "The family law practice in which Dr. Hammoud is the second generation."
+        },
+        {
+          "y": "1996",
+          "t": "Managing Partner, Hammoud Law Firm",
+          "d": "Takes the lead of the family law firm in Beirut, where she later heads the Family Business and Wealth Division."
+        },
+        {
+          "y": "1995",
+          "t": "LL.B., Lebanese University",
+          "d": "Begins teaching law in technical and vocational education (1995 to 2006), co-authoring a new law curriculum."
+        },
+        {
+          "y": "2007",
+          "t": "LL.M. in Business Law, high honours",
+          "d": "Lebanese University. Thesis on the legal risk of banking credit."
+        },
+        {
+          "y": "2013–14",
+          "t": "CFBA and CFWA",
+          "d": "Family Firm Institute certifications in family business and family wealth advising."
+        },
+        {
+          "y": "2017",
+          "t": "Doctor of Laws (LL.D.)",
+          "d": "Université de Montréal, with honour and distinction. Same year: speaker at the 1st International Conference on Family Business and Entrepreneurship, Bali."
+        },
+        {
+          "y": "2017–20",
+          "t": "National Commission for Lebanese Women",
+          "d": "Executive Board Member and Treasurer; legal committee work on nationality, child marriage and sexual harassment legislation."
+        },
+        {
+          "y": "2020",
+          "t": "Usuluna",
+          "d": "Center for Family, Family Enterprises and Wealth, founded by Dr. Hammoud in May 2020; Executive Director."
+        },
+        {
+          "y": "2021",
+          "t": "AUB Executive MBA",
+          "d": "Begins lecturing in Corporate Governance at the Suliman S. Olayan School of Business."
+        },
+        {
+          "y": "2022",
+          "t": "Ardi Ardak S.A.L.",
+          "d": "Executive Board Member and Board Secretary of an agricultural social enterprise."
+        },
+        {
+          "y": "2023",
+          "t": "Mediation and Tasweya",
+          "d": "Certificate in Mediation, Saint Joseph University; Tasweya mediation and conciliation initiative established."
+        },
+        {
+          "y": "2025",
+          "t": "American University of Sharjah",
+          "d": "Visiting Assistant Professor, School of Business Administration."
+        }
+      ]
+    },
+    {
+      "type": "grid",
+      "h": "Qualifications and certifications",
+      "items": [
+        {
+          "t": "Doctor of Laws (LL.D.)",
+          "d": "Civil and common law, Université de Montréal"
+        },
+        {
+          "t": "LL.M. in Business Law",
+          "d": "Lebanese University, high honours"
+        },
+        {
+          "t": "LL.B.",
+          "d": "Lebanese University"
+        },
+        {
+          "t": "CFBA and CFWA",
+          "d": "Family Firm Institute"
+        },
+        {
+          "t": "Certificate in Mediation",
+          "d": "Saint Joseph University"
+        },
+        {
+          "t": "Technology Transfer and IP",
+          "d": "Berytech and EBN, 2024"
+        },
+        {
+          "t": "Trade and Security",
+          "d": "UNITAR and FAO, 2024"
+        },
+        {
+          "t": "Arbitration as ADR",
+          "d": "Chamber of Commerce, Industry and Agriculture of Beirut and Mount Lebanon"
+        }
+      ]
+    },
+    {
+      "type": "links",
+      "bg": "dark",
+      "items": [
+        {
+          "k": "ui.cvLink",
+          "to": "cv"
+        },
+        {
+          "k": "ui.boardLink",
+          "to": "board",
+          "ghost": 1
+        },
+        {
+          "k": "ui.nav.services",
+          "to": "services",
+          "ghost": 1
+        }
+      ]
+    }
+  ]
+}

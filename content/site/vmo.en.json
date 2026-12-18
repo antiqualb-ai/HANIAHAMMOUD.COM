@@ -1,0 +1,38 @@
+{
+  "h": "Vision, mission and objectives",
+  "vision": {
+    "h": "Vision",
+    "p": "Family enterprises, institutions and communities across the Arab region and beyond that are governed fairly, transparently and sustainably, so that they hold together across generations and contribute to inclusive development."
+  },
+  "mission": {
+    "h": "Mission",
+    "p": "To bridge law, governance, ethics and family dynamics through rigorous research, practical advice, mediation and education, in Arabic, English and French, helping families, businesses and institutions make durable decisions, prevent and resolve conflict, and bring women and the next generation into leadership."
+  },
+  "objH": "Objectives",
+  "obj": [
+    {
+      "t": "Clarify the law of the family enterprise",
+      "d": "Comparative civil law and common law research turned into clear guidance for families, advisers and policymakers."
+    },
+    {
+      "t": "Strengthen governance",
+      "d": "Help families and boards adopt constitutions, councils, board structures, ownership rules and succession plans."
+    },
+    {
+      "t": "Prevent and resolve disputes",
+      "d": "Use mediation and structured dialogue to settle conflicts between generations, branches and partners before they reach court."
+    },
+    {
+      "t": "Educate responsible leaders",
+      "d": "Teach governance, business law and ethics, including ESG, sustainability and AI governance, through courses, executive education and case studies."
+    },
+    {
+      "t": "Advance gender equality and inclusion",
+      "d": "Promote women’s rights and roles in family business, the economy and decision making."
+    },
+    {
+      "t": "Support sustainable agriculture and social enterprise",
+      "d": "Develop fair land tenure frameworks and sound governance for social enterprises and rural communities."
+    }
+  ]
+}

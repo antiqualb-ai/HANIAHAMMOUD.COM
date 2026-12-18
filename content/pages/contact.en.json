@@ -1,0 +1,63 @@
+{
+  "crumb": "Contact",
+  "title": "Professional engagement",
+  "lead": "Choose the pathway that fits your inquiry. Each reaches the appropriate desk and is handled under its own professional rules.",
+  "paths": {
+    "legal": {
+      "t": "Legal inquiry",
+      "d": "Routed to Hammoud Law Firm",
+      "n": "Legal inquiries are handled by Hammoud Law Firm, which carries out a conflict check before any engagement. Do not include confidential information in this first message. Sending this form does not create a lawyer-client relationship."
+    },
+    "advisory": {
+      "t": "Family business advisory",
+      "d": "Governance, succession, protocols",
+      "n": "Describe your family enterprise and your question in general terms. A first conversation is confidential."
+    },
+    "mediation": {
+      "t": "Mediation request",
+      "d": "Family, shareholder, partnership",
+      "n": "Please describe the situation in general terms only. Identify the parties only once a confidential process has been agreed."
+    },
+    "academic": {
+      "t": "Academic invitation",
+      "d": "Courses, guest lectures, programmes",
+      "n": "Universities and business schools: please include the programme, audience level and dates."
+    },
+    "speaking": {
+      "t": "Speaking engagement",
+      "d": "Keynotes, panels, workshops",
+      "n": "Please include event, date, audience and format."
+    },
+    "research": {
+      "t": "Research collaboration",
+      "d": "Joint research, case writing",
+      "n": "Please describe the research question, partners and timeline."
+    },
+    "partnership": {
+      "t": "Institutional partnership",
+      "d": "Organisations and programmes",
+      "n": "Please describe your organisation and the proposed collaboration."
+    },
+    "media": {
+      "t": "Media inquiry",
+      "d": "Interviews, commentary",
+      "n": "Please include the outlet, topic, language and deadline."
+    },
+    "training": {
+      "t": "Training request",
+      "d": "Workshops, executive and capacity building",
+      "n": "Please describe the audience, number of participants, preferred language, duration and dates."
+    },
+    "courses": {
+      "t": "Course creation and development",
+      "d": "Syllabi, curricula, case studies",
+      "n": "Please describe the institution, programme level, course topic and the timeline for delivery."
+    },
+    "translation": {
+      "t": "Legal translation and documentation",
+      "d": "Arabic, English, French",
+      "n": "Please state the document type, language pair, approximate length and deadline. Do not attach confidential documents to this first message."
+    }
+  },
+  "privacy": "Your information is used only to answer your inquiry, is stored securely, and is not shared with third parties except the relevant desk. You can ask for it to be deleted at any time."
+}

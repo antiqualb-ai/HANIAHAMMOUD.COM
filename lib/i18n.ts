@@ -1,6 +1,6 @@
-import en from '@/content/en.json';
-import fr from '@/content/fr.json';
-import ar from '@/content/ar.json';
+import en from '@/content/.generated/en.json';
+import fr from '@/content/.generated/fr.json';
+import ar from '@/content/.generated/ar.json';
 
 export const LANGS = ['en', 'ar', 'fr'] as const;
 export type Lang = (typeof LANGS)[number];
