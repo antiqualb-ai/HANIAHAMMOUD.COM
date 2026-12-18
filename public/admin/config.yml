@@ -17,6 +17,13 @@
    "deleteMedia": "Website edit: delete \"{{path}}\""
   }
  },
+ "output": {
+  "omit_empty_optional_fields": false,
+  "json": {
+   "indent_style": "space",
+   "indent_size": 2
+  }
+ },
  "media_folder": "public/uploads",
  "public_folder": "/uploads",
  "i18n": {
@@ -62,7 +69,11 @@
      "name": "title",
      "label": "Title",
      "widget": "string",
-     "i18n": true
+     "i18n": true,
+     "required": [
+      "en"
+     ],
+     "hint": "English is required; French and Arabic are optional (English is shown if left empty)."
     },
     {
      "name": "dek",
@@ -78,6 +89,7 @@
      "format": "YYYY-MM-DD",
      "date_format": "YYYY-MM-DD",
      "time_format": false,
+     "default": "{{now}}",
      "i18n": false
     },
     {
@@ -144,6 +156,7 @@
      "label": "Text of the article",
      "widget": "list",
      "i18n": true,
+     "required": false,
      "summary": "{{fields.h}} {{fields.p}}",
      "hint": "One item per paragraph. Add a heading to an item only when a new section starts.",
      "fields": [
@@ -158,7 +171,8 @@
        "name": "p",
        "label": "Paragraph",
        "widget": "text",
-       "i18n": true
+       "i18n": true,
+       "required": false
       }
      ]
     }
@@ -176,7 +190,7 @@
     {
      "name": "home",
      "label": "Home page",
-     "file": "content/site/home.json",
+     "file": "content/site/home.{{locale}}.json",
      "format": "json",
      "i18n": true,
      "fields": [
@@ -492,7 +506,7 @@
     {
      "name": "services",
      "label": "Services (all service pages)",
-     "file": "content/site/services.json",
+     "file": "content/site/services.{{locale}}.json",
      "format": "json",
      "i18n": true,
      "fields": [
@@ -618,7 +632,7 @@
     {
      "name": "vmo",
      "label": "Vision, mission & objectives",
-     "file": "content/site/vmo.json",
+     "file": "content/site/vmo.{{locale}}.json",
      "format": "json",
      "i18n": true,
      "fields": [
@@ -716,7 +730,7 @@
     {
      "name": "interface",
      "label": "Menu, footer, buttons & small texts",
-     "file": "content/site/interface.json",
+     "file": "content/site/interface.{{locale}}.json",
      "format": "json",
      "i18n": true,
      "fields": [
@@ -1834,7 +1848,7 @@
     {
      "name": "eco",
      "label": "Ecosystem tool",
-     "file": "content/site/eco.json",
+     "file": "content/site/eco.{{locale}}.json",
      "format": "json",
      "i18n": true,
      "fields": [
@@ -2184,7 +2198,7 @@
     {
      "name": "diag",
      "label": "Self-assessment tool",
-     "file": "content/site/diag.json",
+     "file": "content/site/diag.{{locale}}.json",
      "format": "json",
      "i18n": true,
      "fields": [
@@ -2326,7 +2340,7 @@
     {
      "name": "about",
      "label": "About",
-     "file": "content/pages/about.json",
+     "file": "content/pages/about.{{locale}}.json",
      "format": "json",
      "i18n": true,
      "preview_path": "en/about",
@@ -2922,7 +2936,7 @@
     {
      "name": "academia",
      "label": "Academia",
-     "file": "content/pages/academia.json",
+     "file": "content/pages/academia.{{locale}}.json",
      "format": "json",
      "i18n": true,
      "preview_path": "en/academia",
@@ -3517,8 +3531,8 @@
     },
     {
      "name": "accessibility",
-     "label": "Legal information",
-     "file": "content/pages/accessibility.json",
+     "label": "Accessibility statement",
+     "file": "content/pages/accessibility.{{locale}}.json",
      "format": "json",
      "i18n": true,
      "preview_path": "en/accessibility",
@@ -4114,7 +4128,7 @@
     {
      "name": "blogs",
      "label": "Writing",
-     "file": "content/pages/blogs.json",
+     "file": "content/pages/blogs.{{locale}}.json",
      "format": "json",
      "i18n": true,
      "preview_path": "en/blogs",
@@ -4229,8 +4243,8 @@
     },
     {
      "name": "board",
-     "label": "About",
-     "file": "content/pages/board.json",
+     "label": "Board & public service",
+     "file": "content/pages/board.{{locale}}.json",
      "format": "json",
      "i18n": true,
      "preview_path": "en/board",
@@ -4263,8 +4277,8 @@
     },
     {
      "name": "booking",
-     "label": "Engage",
-     "file": "content/pages/booking.json",
+     "label": "Book a meeting",
+     "file": "content/pages/booking.{{locale}}.json",
      "format": "json",
      "i18n": true,
      "preview_path": "en/booking",
@@ -4363,7 +4377,7 @@
     {
      "name": "contact",
      "label": "Contact",
-     "file": "content/pages/contact.json",
+     "file": "content/pages/contact.{{locale}}.json",
      "format": "json",
      "i18n": true,
      "preview_path": "en/contact",
@@ -4756,7 +4770,7 @@
     {
      "name": "cv",
      "label": "Curriculum vitae",
-     "file": "content/pages/cv.json",
+     "file": "content/pages/cv.{{locale}}.json",
      "format": "json",
      "i18n": true,
      "preview_path": "en/cv",
@@ -4790,7 +4804,7 @@
     {
      "name": "family",
      "label": "Family enterprise",
-     "file": "content/pages/family.json",
+     "file": "content/pages/family.{{locale}}.json",
      "format": "json",
      "i18n": true,
      "preview_path": "en/family",
@@ -5386,7 +5400,7 @@
     {
      "name": "initiatives",
      "label": "Initiatives",
-     "file": "content/pages/initiatives.json",
+     "file": "content/pages/initiatives.{{locale}}.json",
      "format": "json",
      "i18n": true,
      "preview_path": "en/initiatives",
@@ -5981,8 +5995,8 @@
     },
     {
      "name": "insights",
-     "label": "Insights",
-     "file": "content/pages/insights.json",
+     "label": "Insights (list of articles)",
+     "file": "content/pages/insights.{{locale}}.json",
      "format": "json",
      "i18n": true,
      "preview_path": "en/insights",
@@ -6578,7 +6592,7 @@
     {
      "name": "legal",
      "label": "Legal practice",
-     "file": "content/pages/legal.json",
+     "file": "content/pages/legal.{{locale}}.json",
      "format": "json",
      "i18n": true,
      "preview_path": "en/legal",
@@ -7174,7 +7188,7 @@
     {
      "name": "mediation",
      "label": "Mediation",
-     "file": "content/pages/mediation.json",
+     "file": "content/pages/mediation.{{locale}}.json",
      "format": "json",
      "i18n": true,
      "preview_path": "en/mediation",
@@ -7769,8 +7783,8 @@
     },
     {
      "name": "partnerships",
-     "label": "Engage",
-     "file": "content/pages/partnerships.json",
+     "label": "Strategic partnerships",
+     "file": "content/pages/partnerships.{{locale}}.json",
      "format": "json",
      "i18n": true,
      "preview_path": "en/partnerships",
@@ -8365,8 +8379,8 @@
     },
     {
      "name": "privacy",
-     "label": "Legal information",
-     "file": "content/pages/privacy.json",
+     "label": "Privacy notice",
+     "file": "content/pages/privacy.{{locale}}.json",
      "format": "json",
      "i18n": true,
      "preview_path": "en/privacy",
@@ -8962,7 +8976,7 @@
     {
      "name": "research",
      "label": "Research",
-     "file": "content/pages/research.json",
+     "file": "content/pages/research.{{locale}}.json",
      "format": "json",
      "i18n": true,
      "preview_path": "en/research",
@@ -9558,7 +9572,7 @@
     {
      "name": "speaking",
      "label": "Speaking",
-     "file": "content/pages/speaking.json",
+     "file": "content/pages/speaking.{{locale}}.json",
      "format": "json",
      "i18n": true,
      "preview_path": "en/speaking",

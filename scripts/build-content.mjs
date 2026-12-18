@@ -28,6 +28,14 @@ for (const f of ls('content/articles', 'en')) {
   }
 }
 for (const l of L) out[l].articles = arts[l].sort((a, b) => b.date.localeCompare(a.date));
+// Safety net: anything missing in French or Arabic falls back to the English text.
+const fill = (x, base) => {
+  if (Array.isArray(base) || base == null || typeof base !== 'object') return x == null || x === '' ? base : x;
+  if (x == null || typeof x !== 'object' || Array.isArray(x)) return base;
+  for (const k of Object.keys(base)) x[k] = fill(x[k], base[k]);
+  return x;
+};
+for (const l of ['fr', 'ar']) { const { articles, ...rest } = out[l]; const { articles: _a, ...base } = out.en; out[l] = { ...fill(rest, base), articles }; }
 fs.mkdirSync('content/.generated', { recursive: true });
 for (const l of L) fs.writeFileSync(`content/.generated/${l}.json`, JSON.stringify(out[l]));
 console.log('content: merged', Object.keys(out.en.pages).length, 'pages and', arts.en.length, 'articles per language');

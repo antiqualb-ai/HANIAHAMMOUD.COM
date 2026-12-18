@@ -61,7 +61,8 @@ const pageIds = fs.readdirSync('content/pages').filter((f) => f.endsWith('.en.js
 const allPages = pageIds.flatMap((id) => L.map((l) => read(`content/pages/${id}.${l}.json`)));
 const blocksField = infer('blocks', allPages.map((p) => p.blocks).filter(Boolean));
 const pageFields = (id) => forFile(`content/pages/${id}.json`).map((f) => (f.name === 'blocks' ? blocksField : f));
-const enTitle = (id) => read(`content/pages/${id}.en.json`).crumb || id;
+const PAGE_LABEL = { board: 'Board & public service', insights: 'Insights (list of articles)', privacy: 'Privacy notice', accessibility: 'Accessibility statement', partnerships: 'Strategic partnerships', booking: 'Book a meeting', cv: 'Curriculum vitae' };
+const enTitle = (id) => PAGE_LABEL[id] ?? read(`content/pages/${id}.en.json`).crumb ?? id;
 const themes = read('content/site/interface.en.json').ui.themes;
 
 const SITE = [
@@ -73,6 +74,7 @@ const config = {
   display_url: 'https://haniahammoud.com',
   logo_url: '/favicon.svg',
   backend: { name: 'github', repo: 'antiqualb-ai/HANIAHAMMOUD.COM', branch: 'main', base_url: 'https://haniahammoud.com', auth_endpoint: 'api/cms/auth', commit_messages: { create: 'Website edit: create {{collection}} "{{slug}}"', update: 'Website edit: update {{collection}} "{{slug}}"', delete: 'Website edit: delete {{collection}} "{{slug}}"', uploadMedia: 'Website edit: upload "{{path}}"', deleteMedia: 'Website edit: delete "{{path}}"' } },
+  output: { omit_empty_optional_fields: false, json: { indent_style: 'space', indent_size: 2 } },
   media_folder: 'public/uploads',
   public_folder: '/uploads',
   i18n: { structure: 'multiple_files', locales: L, default_locale: 'en' },
@@ -84,26 +86,26 @@ const config = {
       description: 'Write in English first, then switch to Français / العربية at the top to add translations. Switch "Published" on when ready; the site updates about 2 minutes after you save.',
       fields: [
         { name: 'published', label: 'Published on the website', widget: 'boolean', default: false, required: false, i18n: false, hint: 'Off = draft (not visible). On = visible on the website.' },
-        { name: 'title', label: 'Title', widget: 'string', i18n: true },
+        { name: 'title', label: 'Title', widget: 'string', i18n: true, required: ['en'], hint: 'English is required; French and Arabic are optional (English is shown if left empty).' },
         { name: 'dek', label: 'Summary (one or two sentences)', widget: 'text', i18n: true, required: false },
-        { name: 'date', label: 'Date', widget: 'datetime', format: 'YYYY-MM-DD', date_format: 'YYYY-MM-DD', time_format: false, i18n: false },
+        { name: 'date', label: 'Date', widget: 'datetime', format: 'YYYY-MM-DD', date_format: 'YYYY-MM-DD', time_format: false, default: '{{now}}', i18n: false },
         { name: 'read', label: 'Reading time (minutes)', widget: 'number', value_type: 'int', default: 5, min: 1, i18n: false, required: false },
         { name: 'th', label: 'Theme', widget: 'select', options: Object.entries(themes).map(([value, label]) => ({ value, label })), default: 'gov', i18n: false },
-        { name: 'body', label: 'Text of the article', widget: 'list', i18n: true, summary: '{{fields.h}} {{fields.p}}', hint: 'One item per paragraph. Add a heading to an item only when a new section starts.', fields: [
+        { name: 'body', label: 'Text of the article', widget: 'list', i18n: true, required: false, summary: '{{fields.h}} {{fields.p}}', hint: 'One item per paragraph. Add a heading to an item only when a new section starts.', fields: [
           { name: 'h', label: 'Section heading (optional)', widget: 'string', required: false, i18n: true },
-          { name: 'p', label: 'Paragraph', widget: 'text', i18n: true },
+          { name: 'p', label: 'Paragraph', widget: 'text', i18n: true, required: false },
         ] },
       ],
     },
     {
       name: 'main', label: 'Main texts', i18n: true, editor: { preview: false },
       description: 'Home page, services, menu labels and other shared texts.',
-      files: SITE.map(([k, label]) => ({ name: k, label, file: `content/site/${k}.json`, format: 'json', i18n: true, fields: forFile(`content/site/${k}.json`) })),
+      files: SITE.map(([k, label]) => ({ name: k, label, file: `content/site/${k}.{{locale}}.json`, format: 'json', i18n: true, fields: forFile(`content/site/${k}.json`) })),
     },
     {
       name: 'pages', label: 'Pages', i18n: true, editor: { preview: false },
       description: 'The other pages of the website, one form per page.',
-      files: pageIds.map((id) => ({ name: id, label: enTitle(id), file: `content/pages/${id}.json`, format: 'json', i18n: true, preview_path: `en/${id}`, fields: pageFields(id) })),
+      files: pageIds.map((id) => ({ name: id, label: enTitle(id), file: `content/pages/${id}.{{locale}}.json`, format: 'json', i18n: true, preview_path: `en/${id}`, fields: pageFields(id) })),
     },
     {
       name: 'settings', label: 'Site settings', editor: { preview: false },

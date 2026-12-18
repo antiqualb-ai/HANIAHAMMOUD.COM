@@ -14,7 +14,7 @@ export function corpus(l: Lang): Doc[] {
   (e.over as Dict[]).forEach((o) => add(o.t + ' ' + o.d, 'ecosystem', e.title + ': ' + o.t));
   ['about', 'family', 'legal', 'mediation', 'academia', 'speaking', 'initiatives', 'partnerships'].forEach((k) => {
     const p = t(l, 'pages.' + k);
-    (p.blocks as Dict[]).forEach((b) => {
+    ((p.blocks ?? []) as Dict[]).forEach((b) => {
       (b.items || []).forEach((i: Dict) => add(i.d || i.t || '', k, p.title + ': ' + i.t));
       if (b.p) add(Array.isArray(b.p) ? b.p.join(' ') : b.p, k, p.title);
     });

@@ -98,7 +98,7 @@ export function GenericPage({ lang, id }: { lang: Lang; id: string }) {
   return (
     <>
       <PageHead crumb={p.crumb} title={p.title} lead={p.lead} />
-      {p.blocks.filter((b: Dict) => b.type !== 'vmo' || vmoApproved() || showDrafts()).map((b: Dict, i: number) => <Band key={i} bg={b.bg}><Block lang={lang} b={b} /></Band>)}
+      {(p.blocks ?? []).filter((b: Dict) => b.type !== 'vmo' || vmoApproved() || showDrafts()).map((b: Dict, i: number) => <Band key={i} bg={b.bg}><Block lang={lang} b={b} /></Band>)}
     </>
   );
 }
