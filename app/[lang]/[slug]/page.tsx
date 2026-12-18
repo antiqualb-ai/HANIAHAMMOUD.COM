@@ -118,7 +118,7 @@ export default async function Page({ params }: PageProps<'/[lang]/[slug]'>) {
     }
     case 'blogs': {
       const p = t(lang, 'pages.blogs');
-      const feeds = await Promise.all(BLOGS.map((b) => latestPosts(b)));
+      const feeds = await Promise.all(BLOGS.map((b) => (b.posts === false ? null : latestPosts(b))));
       const fmt = (d: string) => { const x = new Date(d); return isNaN(+x) ? '' : x.toLocaleDateString(lang === 'ar' ? 'ar-AE' : lang, { year: 'numeric', month: 'long', day: 'numeric' }); };
       return (
         <>
@@ -143,7 +143,7 @@ export default async function Page({ params }: PageProps<'/[lang]/[slug]'>) {
                       ))}
                     </div>
                   </>
-                ) : <p className="mut">{p.none}</p>}
+                ) : b.posts === false ? null : <p className="mut">{p.none}</p>}
               </Band>
             );
           })}

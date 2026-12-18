@@ -1,10 +1,10 @@
 /** Dr. Hammoud's external blogs. Latest posts come from each blog's RSS feed, refreshed hourly. */
 export type Post = { title: string; link: string; date: string };
-export type Blog = { id: string; url: string; feed: string };
+export type Blog = { id: string; url: string; feed: string; posts?: boolean };
 
 export const BLOGS: Blog[] = [
   { id: 'familybusiness', url: 'https://familybusiness.wordpress.com/', feed: 'https://familybusiness.wordpress.com/feed/' },
-  { id: 'sparkles', url: 'https://hammoudsparkles.wordpress.com/', feed: 'https://hammoudsparkles.wordpress.com/feed/' },
+  { id: 'sparkles', url: 'https://hammoudsparkles.wordpress.com/', feed: 'https://hammoudsparkles.wordpress.com/feed/', posts: false },
 ];
 
 const decode = (s: string) =>
