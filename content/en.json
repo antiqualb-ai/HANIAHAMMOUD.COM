@@ -15,7 +15,8 @@
    "contact": "Contact",
    "svc-consultancy": "Consultancy",
    "services": "Services",
-   "partnerships": "Partnerships"
+   "partnerships": "Partnerships",
+   "booking": "Book a meeting"
   },
   "sub": "Law · Family enterprise · Governance · Legacy",
   "skip": "Skip to content",
@@ -104,7 +105,7 @@
    "sample": "Example answers for an illustrative family are shown. Change any answer, or start again, to assess your own enterprise."
   },
   "foot": {
-   "about": "Dr. Hania M. Hammoud, LL.D. Attorney at Law (Beirut Bar Association), family business and wealth advisor (CFBA, CFWA), certified mediator and university lecturer.",
+   "about": "Dr. Hania M. Hammoud, LL.D. Attorney at Law (Beirut Bar Association), certified family business and wealth advisor (CFBA, CFWA), certified mediator and university assistant professor.",
    "explore": "Explore",
    "engage": "Engage",
    "legal": "Legal information",
@@ -163,11 +164,11 @@
   "lead": "A family enterprise is more than a company. It is a legal structure, a family system, an ownership ecosystem and a human legacy. Dr. Hammoud works where these meet: as a lawyer, a governance advisor, a mediator and an educator.",
   "creds": [
    "LL.D., Civil and Common Law",
-   "LL.M.",
-   "CFBA",
-   "CFWA",
+   "University Assistant Professor",
+   "Certified Family Business & Wealth Advisor (CFBA, CFWA)",
    "Certified Mediator",
-   "Attorney at Law"
+   "Attorney at Law",
+   "LL.M."
   ],
   "cta1": "Explore the four circles",
   "cta2": "Start a conversation",
@@ -1294,7 +1295,7 @@
      "type": "text",
      "h": "Speaker profile",
      "p": [
-      "Dr. Hania M. Hammoud, LL.D., is a lawyer, family business and wealth advisor (CFBA, CFWA), certified mediator and university lecturer. She teaches at the American University of Sharjah and on the Executive MBA of the American University of Beirut, and is Managing Partner of Hammoud Law Firm. She speaks on family enterprise law and governance, succession, mediation and women in family business."
+      "Dr. Hania M. Hammoud, LL.D., is a lawyer, certified family business and wealth advisor (CFBA, CFWA), certified mediator and university assistant professor. She teaches at the American University of Sharjah and on the Executive MBA of the American University of Beirut, and is Managing Partner of Hammoud Law Firm. She speaks on family enterprise law and governance, succession, mediation and women in family business."
      ]
     },
     {
@@ -1658,6 +1659,30 @@
      "path": "partnership"
     }
    ]
+  },
+  "booking": {
+   "crumb": "Engage",
+   "title": "Book a meeting",
+   "lead": "Choose a time for an introductory conversation with Dr. Hania M. Hammoud, online or in person.",
+   "how": [
+    {
+     "t": "Choose a time",
+     "d": "Times are shown in your own time zone."
+    },
+    {
+     "t": "Tell us the subject",
+     "d": "A short description is enough. Please do not include confidential details."
+    },
+    {
+     "t": "Receive a confirmation",
+     "d": "You receive an email with the details and a link to change or cancel."
+    }
+   ],
+   "load": "Show the booking calendar",
+   "open": "Open the calendar in a new tab",
+   "privacy": "The calendar is provided by YouCanBook.me and loads only when you choose to show it. It uses essential cookies to complete the booking. A first conversation does not create a lawyer-client relationship; legal matters are handled through Hammoud Law Firm.",
+   "alt": "Prefer to write first?",
+   "altBtn": "Send an inquiry"
   }
  },
  "cookie": {

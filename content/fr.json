@@ -15,7 +15,8 @@
    "contact": "Contact",
    "svc-consultancy": "Conseil",
    "services": "Services",
-   "partnerships": "Partenariats"
+   "partnerships": "Partenariats",
+   "booking": "Prendre rendez-vous"
   },
   "sub": "Droit · Entreprise familiale · Gouvernance · Héritage",
   "skip": "Aller au contenu",
@@ -104,7 +105,7 @@
    "sample": "Des réponses d’exemple, pour une famille fictive, sont affichées. Modifiez une réponse ou recommencez pour évaluer votre propre entreprise."
   },
   "foot": {
-   "about": "Dre Hania M. Hammoud, LL.D. Avocate au Barreau de Beyrouth, conseillère en entreprise familiale et en patrimoine familial (CFBA, CFWA), médiatrice certifiée et enseignante universitaire.",
+   "about": "Dre Hania M. Hammoud, LL.D. Avocate au Barreau de Beyrouth, conseillère certifiée en entreprise familiale et en patrimoine familial (CFBA, CFWA), médiatrice certifiée et professeure adjointe d’université.",
    "explore": "Découvrir",
    "engage": "Collaborer",
    "legal": "Informations juridiques",
@@ -169,11 +170,11 @@
   "lead": "Une entreprise familiale est plus qu’une société. C’est une structure juridique, un système familial, un écosystème de propriété et un héritage humain. La Dre Hammoud travaille à leur point de rencontre : comme avocate, conseillère en gouvernance, médiatrice et enseignante.",
   "creds": [
    "LL.D., droit civil et common law",
-   "LL.M.",
-   "CFBA",
-   "CFWA",
+   "Professeure adjointe d’université",
+   "Conseillère certifiée en entreprise familiale et patrimoine familial (CFBA, CFWA)",
    "Médiatrice certifiée",
-   "Avocate"
+   "Avocate",
+   "LL.M."
   ],
   "cta1": "Explorer les quatre cercles",
   "cta2": "Engager la conversation",
@@ -1300,7 +1301,7 @@
      "type": "text",
      "h": "Profil de conférencière",
      "p": [
-      "La Dre Hania M. Hammoud, LL.D., est avocate, conseillère en entreprise familiale et en patrimoine familial (CFBA, CFWA), médiatrice certifiée et enseignante universitaire. Elle enseigne à l’American University of Sharjah et dans l’Executive MBA de l’Université américaine de Beyrouth, et est associée directrice de Hammoud Law Firm. Elle intervient sur le droit et la gouvernance de l’entreprise familiale, la succession, la médiation et la place des femmes dans l’entreprise familiale."
+      "La Dre Hania M. Hammoud, LL.D., est avocate, conseillère certifiée en entreprise familiale et en patrimoine familial (CFBA, CFWA), médiatrice certifiée et professeure adjointe d’université. Elle enseigne à l’American University of Sharjah et dans l’Executive MBA de l’Université américaine de Beyrouth, et est associée directrice de Hammoud Law Firm. Elle intervient sur le droit et la gouvernance de l’entreprise familiale, la succession, la médiation et la place des femmes dans l’entreprise familiale."
      ]
     },
     {
@@ -1664,6 +1665,30 @@
      "path": "partnership"
     }
    ]
+  },
+  "booking": {
+   "crumb": "S’engager",
+   "title": "Prendre rendez-vous",
+   "lead": "Choisissez un créneau pour un premier échange avec la Dre Hania M. Hammoud, en ligne ou en personne.",
+   "how": [
+    {
+     "t": "Choisir un créneau",
+     "d": "Les horaires s’affichent dans votre fuseau horaire."
+    },
+    {
+     "t": "Indiquer le sujet",
+     "d": "Une brève description suffit. Merci de ne pas inclure d’informations confidentielles."
+    },
+    {
+     "t": "Recevoir la confirmation",
+     "d": "Vous recevez un courriel avec les détails et un lien pour modifier ou annuler."
+    }
+   ],
+   "load": "Afficher le calendrier de réservation",
+   "open": "Ouvrir le calendrier dans un nouvel onglet",
+   "privacy": "Le calendrier est fourni par YouCanBook.me et ne se charge que si vous choisissez de l’afficher. Il utilise des cookies essentiels pour finaliser la réservation. Un premier échange ne crée pas de relation avocat-client ; les questions juridiques sont traitées par le cabinet Hammoud Law Firm.",
+   "alt": "Vous préférez écrire d’abord ?",
+   "altBtn": "Envoyer une demande"
   }
  },
  "newsletter": {

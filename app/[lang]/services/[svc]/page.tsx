@@ -28,6 +28,7 @@ export default async function Service({ params }: PageProps<'/[lang]/services/[s
             <p><b>{u.svcFor}:</b> {v.who}</p>
             <div className="btns">
               <Link className="btn" href={href(lang, 'contact', v.path)}>{u.svcAsk}</Link>
+              <Link className="btn ghost" href={href(lang, 'booking')}>{t(lang, 'ui.nav.booking')}</Link>
               {v.link ? <Link className="btn ghost" href={href(lang, v.link)}>{t(lang, 'ui.nav.' + v.link)}</Link> : null}
             </div>
           </div>

@@ -3,7 +3,7 @@ import { dict, t, type Lang } from './i18n';
 export const NAV = ['about', 'svc-consultancy', 'services', 'family', 'research', 'speaking', 'insights', 'contact'];
 export const AREAS = ['family', 'legal', 'mediation', 'academia', 'initiatives', 'partnerships'];
 export const GENERIC = ['about', 'family', 'legal', 'mediation', 'academia', 'speaking', 'initiatives', 'partnerships', 'privacy', 'accessibility'];
-export const SPECIAL = ['ecosystem', 'diagnostic', 'research', 'insights', 'contact', 'cv', 'board', 'services'];
+export const SPECIAL = ['booking', 'ecosystem', 'diagnostic', 'research', 'insights', 'contact', 'cv', 'board', 'services'];
 export const SLUGS = [...GENERIC, ...SPECIAL];
 
 export const serviceIds = () => (dict('en').services.list as { id: string }[]).map((s) => s.id);

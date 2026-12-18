@@ -35,7 +35,7 @@ export default async function Home({ params }: PageProps<'/[lang]'>) {
       <Band bg="dark"><h2>{h.toolsH}</h2><LinkCards lang={lang} items={h.tools} cls="grid two" /></Band>
       {articles(lang).length ? <Band><div className="sec-h"><h2>{h.featH}</h2><Link href={href(lang, 'insights')}>{t(lang, 'ui.nav.insights')} →</Link></div><ArticleCards lang={lang} n={3} /></Band> : null}
       <Band bg="alt"><h2>{h.credH}</h2><Cards items={h.creds2} /></Band>
-      <Band bg="dark"><div className="sec-h"><div><h2>{h.ctaH}</h2><p className="lead" style={{ margin: 0 }}>{h.ctaP}</p></div><Link className="btn" href={href(lang, 'contact')}>{h.ctaB}</Link></div></Band>
+      <Band bg="dark"><div className="sec-h"><div><h2>{h.ctaH}</h2><p className="lead" style={{ margin: 0 }}>{h.ctaP}</p></div><div className="btns" style={{ margin: 0 }}><Link className="btn" href={href(lang, 'contact')}>{h.ctaB}</Link><Link className="btn ghost" href={href(lang, 'booking')}>{t(lang, 'ui.nav.booking')}</Link></div></div></Band>
     </>
   );
 }

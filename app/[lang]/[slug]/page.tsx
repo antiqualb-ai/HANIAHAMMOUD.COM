@@ -7,6 +7,7 @@ import Diagnostic from '@/components/Diagnostic';
 import Explorer from '@/components/Explorer';
 import Library from '@/components/Library';
 import Newsletter from '@/components/Newsletter';
+import Booking from '@/components/Booking';
 import { DIMC } from '@/components/Eco';
 import cv from '@/content/cv.json';
 import data from '@/content/data.json';
@@ -103,6 +104,7 @@ export default async function Page({ params }: PageProps<'/[lang]/[slug]'>) {
           <Band>
             <ContactForm lang={lang} paths={c.paths} />
             <div className="grid" style={{ marginTop: 28 }}>
+              <div className="card"><h3>{t(lang, 'pages.booking.title')}</h3><p>{t(lang, 'pages.booking.lead')}</p><Link className="btn small" href={href(lang, 'booking')}>{t(lang, 'ui.nav.booking')}</Link></div>
               <div className="card"><h3>{t(lang, 'ui.contactDirect')}</h3>
                 <p>{t(lang, 'ui.email')}: <a href="mailto:haniahammoud@aus.edu">haniahammoud@aus.edu</a></p>
                 <p>{t(lang, 'ui.linkedin')}: <a href="https://www.linkedin.com/in/haniahammoud" rel="noopener">linkedin.com/in/haniahammoud</a></p>
@@ -114,6 +116,20 @@ export default async function Page({ params }: PageProps<'/[lang]/[slug]'>) {
             </div>
             <p className="mut" style={{ marginTop: 20, fontSize: 14.5 }}>{c.privacy}</p>
           </Band>
+        </>
+      );
+    }
+    case 'booking': {
+      const p = t(lang, 'pages.booking');
+      return (
+        <>
+          <PageHead crumb={p.crumb} title={p.title} lead={p.lead} />
+          <Band>
+            <div className="steps">{p.how.map((i: Dict) => <div key={i.t}><span><b>{i.t}</b><p>{i.d}</p></span></div>)}</div>
+            <Booking load={p.load} open={p.open} title={p.title} />
+            <p className="mut" style={{ fontSize: 14.5, marginTop: 18 }}>{p.privacy}</p>
+          </Band>
+          <Band bg="dark"><div className="sec-h"><h2>{p.alt}</h2><Link className="btn" href={href(lang, 'contact')}>{p.altBtn}</Link></div></Band>
         </>
       );
     }

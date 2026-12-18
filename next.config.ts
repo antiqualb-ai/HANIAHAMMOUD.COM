@@ -7,7 +7,7 @@ const csp = [
   "img-src 'self' data: https://cdn.sanity.io",
   "font-src 'self'",
   "connect-src 'self' https://plausible.io https://*.sanity.io https://*.api.sanity.io wss://*.api.sanity.io",
-  'frame-src https://challenges.cloudflare.com',
+  'frame-src https://challenges.cloudflare.com https://haniahammoud.youcanbook.me',
   "frame-ancestors 'none'",
   "base-uri 'self'",
   "form-action 'self'",
