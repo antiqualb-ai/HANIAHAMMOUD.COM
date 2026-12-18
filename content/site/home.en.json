@@ -36,39 +36,7 @@
     }
   ],
   "pathH": "How Dr. Hammoud works with you",
-  "pathP": "Each pathway is distinct, with its own professional rules and engagement terms.",
-  "paths": [
-    {
-      "to": "family",
-      "t": "Family enterprise and wealth governance",
-      "d": "Family constitutions, councils, ownership and succession frameworks."
-    },
-    {
-      "to": "legal",
-      "t": "Legal practice",
-      "d": "Through Hammoud Law Firm: structuring, shareholder arrangements, succession and estate matters."
-    },
-    {
-      "to": "mediation",
-      "t": "Mediation and conciliation",
-      "d": "Structured dialogue for intergenerational, shareholder and partnership disputes."
-    },
-    {
-      "to": "academia",
-      "t": "Academia and executive education",
-      "d": "University teaching, executive programs, workshops and academic collaboration."
-    },
-    {
-      "to": "research",
-      "t": "Research and publications",
-      "d": "Doctoral research, studies, policy papers and case studies in a searchable library."
-    },
-    {
-      "to": "speaking",
-      "t": "Speaking and media",
-      "d": "Keynotes, panels and interviews in Arabic, English and French."
-    }
-  ],
+  "pathP": "Seven services, each with its own scope, terms and professional rules.",
   "toolsH": "Tools for business families",
   "tools": [
     {
@@ -112,12 +80,5 @@
   ],
   "ctaH": "Begin with a conversation.",
   "ctaP": "Whether you are a business family preparing a transition, an institution planning a program or an organizer building an agenda, choose the pathway that fits and your inquiry will reach the right desk.",
-  "ctaB": "Choose an inquiry pathway",
-  "trans": {
-    "k": "Arabic · English · French",
-    "h": "Legal translation and documentation",
-    "p": "Legal translation, proofreading and editing of contracts, policies and governance documents, and official record keeping (board minutes, resolutions, registers), across Arabic, English and French.",
-    "b1": "See the service",
-    "b2": "Request a translation"
-  }
+  "ctaB": "Choose an inquiry pathway"
 }

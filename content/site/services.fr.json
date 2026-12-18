@@ -7,23 +7,163 @@
       "id": "svc-consultancy",
       "path": "advisory",
       "t": "Conseil",
-      "d": "Conseil en gouvernance et en structuration pour les familles en affaires, les entreprises et les institutions.",
-      "long": "Les missions de conseil portent sur la gouvernance, la structure et l’organisation institutionnelle des entreprises familiales et des organisations. Elles allient compréhension juridique, conception de la gouvernance et lecture attentive des dynamiques familiales et organisationnelles.",
+      "d": "Conseil juridique, en gouvernance et en structuration pour les familles, les entreprises et les institutions : des contrats et de la création de sociétés au droit de la famille, au droit du travail, à la gouvernance et à la propriété intellectuelle.",
+      "long": "Les missions de conseil couvrent toute la vie d’une famille, d’une entreprise ou d’une institution : sa constitution, ses contrats, sa gouvernance, la protection de ce qu’elle crée, ses relations avec les personnes qui la font vivre et la transmission de ce qu’elle a bâti. Chaque mission allie compréhension juridique, conception de la gouvernance et lecture attentive des dynamiques familiales et organisationnelles.",
       "incl": [
-        "Gouvernance de l’entreprise familiale : protocoles, chartes, conseils et assemblées de famille",
-        "Planification de la succession à la direction et à la propriété",
-        "Gouvernance d’entreprise : conseils, chartes, délégations de pouvoirs, parties liées",
-        "Secrétariat de conseil : ordres du jour, procès-verbaux, résolutions et registres",
-        "Développement institutionnel et restructuration d’entreprises sociales et d’ONG",
-        "Les femmes dans l’entreprise familiale et la génération montante"
+        "Rédaction et revue de contrats",
+        "Création et structuration de sociétés",
+        "Droit de la famille, successions et transmission",
+        "Droit du travail",
+        "Structures de gouvernance pour les familles, les entreprises et les institutions",
+        "Droits de propriété intellectuelle et transfert de technologie",
+        "Droit agroalimentaire et foncier agricole",
+        "Éthique, RSE, ESG et inclusion"
       ],
-      "who": "Familles en affaires, family offices, PME, entreprises sociales, ONG et organismes publics.",
+      "who": "Familles en affaires, family offices, entrepreneurs et startups, PME, entreprises sociales, ONG, organismes publics et organisations internationales.",
       "ex": [
         "A dirigé le pôle Entreprise familiale et patrimoine, Hammoud Law Firm",
         "Secrétaire du conseil, Ardi Ardak S.A.L., depuis 2022",
         "Membre du bureau exécutif et trésorière, Commission nationale de la femme libanaise, 2017-2020"
       ],
-      "note": "Lorsque le conseil requiert des avis ou documents juridiques, ceux-ci sont fournis par Hammoud Law Firm. Le conseil n’inclut ni conseil en investissement ni planification financière."
+      "note": "Les avis juridiques, les documents juridiques et la représentation sont soumis aux règles professionnelles et à celles du barreau de la juridiction concernée. L’inscription au Barreau de Beyrouth n’autorise pas à elle seule l’exercice du droit dans une autre juridiction ; les dossiers transfrontaliers sont traités avec des avocats locaux dûment habilités. Lorsque le conseil requiert des avis ou documents juridiques, ceux-ci sont fournis par Hammoud Law Firm. Le conseil n’inclut ni conseil en investissement ni planification financière.",
+      "areasH": "L’étendue du conseil",
+      "areasP": "Les domaines sont regroupés ci-dessous. La plupart des missions en combinent plusieurs.",
+      "areas": [
+        {
+          "h": "Droit des affaires et contrats",
+          "items": [
+            {
+              "t": "Rédaction et revue de contrats",
+              "d": "Contrats commerciaux, de services, d’agence, de distribution, de partenariat et pactes d’associés, rédigés et revus avec attention au risque et à la relation."
+            },
+            {
+              "t": "Création de sociétés",
+              "d": "Choix de la forme juridique, statuts, immatriculation et mise en place juridique des startups et nouvelles entreprises."
+            },
+            {
+              "t": "Structuration et restructuration",
+              "d": "Holdings, réorganisations, séparation d’activités ou de branches familiales et transformation de l’entreprise."
+            },
+            {
+              "t": "Conception des relations d’affaires",
+              "d": "Partenariats, coentreprises et cadres de collaboration conçus pour durer."
+            }
+          ]
+        },
+        {
+          "h": "Gouvernance",
+          "items": [
+            {
+              "t": "Structures de gouvernance",
+              "d": "Conseils, chartes, comités, délégations de pouvoirs et politiques relatives aux parties liées pour les entreprises et les institutions."
+            },
+            {
+              "t": "Gouvernance de l’entreprise familiale",
+              "d": "Constitutions et protocoles familiaux, conseils et assemblées de famille, politiques d’emploi des membres de la famille."
+            },
+            {
+              "t": "Secrétariat de conseil",
+              "d": "Ordres du jour, procès-verbaux, résolutions et registres de gouvernance."
+            },
+            {
+              "t": "Développement institutionnel",
+              "d": "Gouvernance et restructuration des entreprises sociales, ONG et organismes publics."
+            }
+          ]
+        },
+        {
+          "h": "Droit de la famille, succession et patrimoine familial",
+          "items": [
+            {
+              "t": "Droit de la famille",
+              "d": "Conseil sur les relations conjugales et parentales et les questions de statut personnel, avec attention à la famille dans son ensemble."
+            },
+            {
+              "t": "Succession et continuité",
+              "d": "Planification de la succession à la direction et à la propriété d’une génération à l’autre."
+            },
+            {
+              "t": "Successions et planification patrimoniale",
+              "d": "Les aspects juridiques de l’héritage et de la transmission entre générations, en cohérence avec la gouvernance."
+            },
+            {
+              "t": "Structures du patrimoine et des biens familiaux",
+              "d": "Structures juridiques de détention des actifs et des biens immobiliers familiaux, copropriété et waqf (fondations familiales). Aucun conseil en investissement."
+            }
+          ]
+        },
+        {
+          "h": "Droit du travail et conformité",
+          "items": [
+            {
+              "t": "Droit du travail",
+              "d": "Contrats de travail, règlements intérieurs, droits des salariés et conformité pour les employeurs et les salariés."
+            },
+            {
+              "t": "Conformité en sécurité sociale",
+              "d": "Affiliation, cotisations et obligations de sécurité sociale."
+            },
+            {
+              "t": "Rédaction législative et réforme des politiques",
+              "d": "Rédaction et revue de lois, règlements et politiques pour les organismes publics et les organisations."
+            }
+          ]
+        },
+        {
+          "h": "Propriété intellectuelle et innovation",
+          "items": [
+            {
+              "t": "Droits de propriété intellectuelle",
+              "d": "Protection, enregistrement et défense des marques et des autres actifs de propriété intellectuelle."
+            },
+            {
+              "t": "Transfert de technologie et valorisation",
+              "d": "Stratégies de licence et de commercialisation qui protègent les intérêts de toutes les parties."
+            }
+          ]
+        },
+        {
+          "h": "Agroalimentaire et foncier agricole",
+          "items": [
+            {
+              "t": "Contrats fonciers agricoles",
+              "d": "Baux de longue durée et contrats de métayage, négociation et résolution des conflits."
+            },
+            {
+              "t": "Conformité agroalimentaire",
+              "d": "Structures juridiques, conformité et règles de la chaîne d’approvisionnement pour les entreprises agricoles et agroalimentaires."
+            }
+          ]
+        },
+        {
+          "h": "Éthique, ESG et inclusion",
+          "items": [
+            {
+              "t": "Éthique des affaires, RSE et ESG",
+              "d": "Codes de conduite, politiques d’entreprise responsable et développement durable."
+            },
+            {
+              "t": "Égalité femmes-hommes et inclusion",
+              "d": "Autonomisation économique des femmes, femmes dans les conseils et politiques inclusives."
+            }
+          ]
+        },
+        {
+          "h": "Différends et documentation",
+          "items": [
+            {
+              "t": "Prévention des conflits et médiation",
+              "d": "Dialogue structuré, négociation et médiation certifiée.",
+              "href": "svc-mediation"
+            },
+            {
+              "t": "Traduction juridique et documentation",
+              "d": "Traduction juridique, révision et registres officiels en arabe, en anglais et en français.",
+              "href": "svc-translation"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "svc-research",

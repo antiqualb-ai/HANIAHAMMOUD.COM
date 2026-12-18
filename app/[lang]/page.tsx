@@ -29,10 +29,9 @@ export default async function Home({ params }: PageProps<'/[lang]'>) {
       <Band><div className="split"><div><h2>{h.whoH}</h2></div><div>{h.whoP.map((p: string, i: number) => { const m = /^\*\*(.+?)\*\*\s*/.exec(p); return <p key={i}>{m ? <><strong>{m[1]}</strong> {p.slice(m[0].length)}</> : p}</p>; })}</div></div></Band>
       <Band bg="alt"><div className="q3">{h.q3.map((i: { t: string; d: string }) => <div key={i.t}><b>{i.t}</b><p>{i.d}</p></div>)}</div></Band>
       <Band>
-        <div className="sec-h"><div><h2>{h.pathH}</h2><p className="mut" style={{ margin: 0 }}>{h.pathP}</p></div></div>
-        <LinkCards lang={lang} items={h.paths} />
+        <div className="sec-h"><div><h2>{h.pathH}</h2><p className="mut" style={{ margin: 0 }}>{h.pathP}</p></div><Link href={href(lang, 'services')}>{t(lang, 'ui.nav.services')} →</Link></div>
+        <div className="grid">{(t(lang, 'services.list') as { id: string; t: string; d: string }[]).map((v) => <Link className="card" key={v.id} href={href(lang, v.id)}><h3>{v.t}</h3><p>{v.d}</p></Link>)}</div>
       </Band>
-      <Band bg="alt"><div className="sec-h"><div><div className="kicker">{h.trans.k}</div><h2>{h.trans.h}</h2><p className="lead" style={{ margin: 0, maxWidth: 760 }}>{h.trans.p}</p></div><div className="btns" style={{ margin: 0 }}><Link className="btn" href={href(lang, 'svc-translation')}>{h.trans.b1}</Link><Link className="btn ghost" href={href(lang, 'contact', 'translation')}>{h.trans.b2}</Link></div></div></Band>
       <Band bg="dark"><h2>{h.toolsH}</h2><LinkCards lang={lang} items={h.tools} cls="grid two" /></Band>
       {articles(lang).length ? <Band><div className="sec-h"><h2>{h.featH}</h2><Link href={href(lang, 'insights')}>{t(lang, 'ui.nav.insights')} →</Link></div><ArticleCards lang={lang} n={3} /></Band> : null}
       <Band bg="alt"><h2>{h.credH}</h2><Cards items={h.creds2} /></Band>

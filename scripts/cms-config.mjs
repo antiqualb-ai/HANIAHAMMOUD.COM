@@ -7,7 +7,7 @@ const LABEL = {
   t: 'Title', d: 'Description', h: 'Heading', p: 'Paragraph(s)', n: 'Note', k: 'Small label', crumb: 'Breadcrumb (short name)',
   title: 'Page title', lead: 'Introduction', blocks: 'Sections of the page', bg: 'Background colour', items: 'Items', y: 'Year',
   b1: 'Button 1', b2: 'Button 2', btn: 'Button text', href: 'Link to (page id, do not change unless sure)', id: 'Identifier (do not change)',
-  path: 'Contact pathway (do not change)', list: 'List', incl: 'What it includes', who: 'For whom', ex: 'Examples / experience', long: 'Longer description',
+  path: 'Contact pathway (do not change)', list: 'List', incl: 'What it includes', who: 'For whom', ex: 'Examples / experience', long: 'Longer description', areas: 'Areas (grouped)', areasH: 'Areas heading', areasP: 'Areas introduction',
   h1: 'Main headline', kicker: 'Small line above the headline', creds: 'Credentials (chips)', cta1: 'Button 1', cta2: 'Button 2',
   whoH: 'Who heading', whoP: 'Who paragraphs', pathH: 'Pathways heading', pathP: 'Pathways text', paths: 'Pathways', toolsH: 'Tools heading',
   tools: 'Tools', featH: 'Articles heading', credH: 'Credentials heading', creds2: 'Credentials (cards)', ctaH: 'Closing heading', ctaP: 'Closing text',

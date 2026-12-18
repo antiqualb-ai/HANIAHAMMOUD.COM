@@ -35,7 +35,21 @@ export default async function Service({ params }: PageProps<'/[lang]/services/[s
           <div><h3>{u.svcIncl}</h3><ul>{v.incl.map((i: string) => <li key={i}>{i}</li>)}</ul></div>
         </div>
       </Band>
-      <Band bg="alt">
+      {v.areas?.length ? (
+        <Band bg="alt">
+          <h2>{v.areasH}</h2>
+          {v.areasP ? <p className="mut">{v.areasP}</p> : null}
+          {v.areas.map((g: Dict) => (
+            <div key={g.h} style={{ marginTop: 28 }}>
+              <h3 className="kicker" style={{ marginBottom: 12 }}>{g.h}</h3>
+              <div className="grid">{g.items.map((i: Dict) => i.href
+                ? <Link className="card" key={i.t} href={href(lang, i.href)}><h3>{i.t}</h3><p>{i.d}</p><span className="more">→</span></Link>
+                : <div className="card" key={i.t}><h3>{i.t}</h3><p>{i.d}</p></div>)}</div>
+            </div>
+          ))}
+        </Band>
+      ) : null}
+      <Band bg={v.areas?.length ? undefined : 'alt'}>
         <h2>{u.svcEx}</h2>
         <div className="timeline">{v.ex.map((e: string) => <div key={e}><p style={{ color: 'var(--ink)' }}>{e}</p></div>)}</div>
         {v.note ? <div className="note" style={{ marginTop: 22 }}><p>{v.note}</p></div> : null}

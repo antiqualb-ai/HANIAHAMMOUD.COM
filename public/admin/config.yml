@@ -320,38 +320,6 @@
        "collapsed": false
       },
       {
-       "name": "paths",
-       "label": "Pathways",
-       "required": false,
-       "i18n": true,
-       "widget": "list",
-       "collapsed": false,
-       "summary": "{{fields.t}}",
-       "fields": [
-        {
-         "name": "to",
-         "label": "To",
-         "required": false,
-         "i18n": true,
-         "widget": "string"
-        },
-        {
-         "name": "t",
-         "label": "Title",
-         "required": false,
-         "i18n": true,
-         "widget": "string"
-        },
-        {
-         "name": "d",
-         "label": "Description",
-         "required": false,
-         "i18n": true,
-         "widget": "text"
-        }
-       ]
-      },
-      {
        "name": "toolsH",
        "label": "Tools heading",
        "required": false,
@@ -455,51 +423,6 @@
        "i18n": true,
        "widget": "string",
        "collapsed": false
-      },
-      {
-       "name": "trans",
-       "label": "Translation band",
-       "required": false,
-       "i18n": true,
-       "widget": "object",
-       "collapsed": false,
-       "fields": [
-        {
-         "name": "k",
-         "label": "Small label",
-         "required": false,
-         "i18n": true,
-         "widget": "string"
-        },
-        {
-         "name": "h",
-         "label": "Heading",
-         "required": false,
-         "i18n": true,
-         "widget": "string"
-        },
-        {
-         "name": "p",
-         "label": "Paragraph(s)",
-         "required": false,
-         "i18n": true,
-         "widget": "text"
-        },
-        {
-         "name": "b1",
-         "label": "Button 1",
-         "required": false,
-         "i18n": true,
-         "widget": "string"
-        },
-        {
-         "name": "b2",
-         "label": "Button 2",
-         "required": false,
-         "i18n": true,
-         "widget": "string"
-        }
-       ]
       }
      ]
     },
@@ -617,6 +540,70 @@
          "required": false,
          "i18n": true,
          "widget": "text"
+        },
+        {
+         "name": "areasH",
+         "label": "Areas heading",
+         "required": false,
+         "i18n": true,
+         "widget": "string"
+        },
+        {
+         "name": "areasP",
+         "label": "Areas introduction",
+         "required": false,
+         "i18n": true,
+         "widget": "string"
+        },
+        {
+         "name": "areas",
+         "label": "Areas (grouped)",
+         "required": false,
+         "i18n": true,
+         "widget": "list",
+         "collapsed": true,
+         "summary": "{{fields.h}}",
+         "fields": [
+          {
+           "name": "h",
+           "label": "Heading",
+           "required": false,
+           "i18n": true,
+           "widget": "string"
+          },
+          {
+           "name": "items",
+           "label": "Items",
+           "required": false,
+           "i18n": true,
+           "widget": "list",
+           "collapsed": true,
+           "summary": "{{fields.t}}",
+           "fields": [
+            {
+             "name": "t",
+             "label": "Title",
+             "required": false,
+             "i18n": true,
+             "widget": "string"
+            },
+            {
+             "name": "d",
+             "label": "Description",
+             "required": false,
+             "i18n": true,
+             "widget": "text"
+            },
+            {
+             "name": "href",
+             "label": "Link to (page id, do not change unless sure)",
+             "required": false,
+             "i18n": true,
+             "widget": "string"
+            }
+           ]
+          }
+         ]
         },
         {
          "name": "link",

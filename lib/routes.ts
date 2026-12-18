@@ -1,6 +1,6 @@
 import { dict, t, type Lang } from './i18n';
 
-export const NAV = ['about', 'svc-consultancy', 'svc-translation', 'services', 'family', 'research', 'speaking', 'blogs', 'contact'];
+export const NAV = ['about', 'services', 'family', 'research', 'speaking', 'blogs', 'contact'];
 export const AREAS = ['family', 'legal', 'mediation', 'academia', 'initiatives', 'partnerships'];
 export const GENERIC = ['about', 'family', 'legal', 'mediation', 'academia', 'speaking', 'initiatives', 'partnerships', 'privacy', 'accessibility'];
 export const SPECIAL = ['blogs', 'booking', 'ecosystem', 'diagnostic', 'research', 'insights', 'contact', 'cv', 'board', 'services'];
@@ -11,7 +11,6 @@ export const articleIds = () => (dict('en').articles as { id: string }[]).map((a
 
 /** Which main-menu item is highlighted for a given page id. */
 export function currentNav(id: string) {
-  if (id === 'svc-consultancy' || id === 'svc-translation') return id;
   if (['ecosystem', 'diagnostic'].includes(id)) return 'family';
   if (['cv', 'board'].includes(id)) return 'about';
   if (['legal', 'mediation', 'academia', 'initiatives', 'partnerships', 'services'].includes(id) || id.startsWith('svc-')) return 'services';

@@ -7,23 +7,163 @@
       "id": "svc-consultancy",
       "path": "advisory",
       "t": "Consultancy",
-      "d": "Governance and structuring advice for business families, enterprises and institutions.",
-      "long": "Consultancy engagements address the governance, structure and institutional design of family enterprises and organizations. They combine legal understanding with governance design and a close reading of family and organisational dynamics.",
+      "d": "Legal, governance and structuring advice for families, enterprises and institutions, from contracts and company formation to family law, labor law, governance and intellectual property.",
+      "long": "Consultancy engagements cover the full life of a family, an enterprise or an institution: how it is set up, how it contracts, how it is governed, how it protects what it creates, how it treats its people and how it passes on what it has built. Each engagement combines legal understanding with governance design and a close reading of family and organizational dynamics.",
       "incl": [
-        "Family business governance: protocols, constitutions, family councils and assemblies",
-        "Succession and continuity planning across leadership and ownership",
-        "Corporate governance: board structures, charters, delegation of authority, related-party policies",
-        "Board secretarial practice: agendas, minutes, resolutions and governance records",
-        "Institutional development and restructuring for social enterprises and NGOs",
-        "Women in family enterprises and next-generation development"
+        "Contract drafting and review",
+        "Establishing and structuring companies",
+        "Family law, inheritance and succession",
+        "Labor and employment law",
+        "Governance structures for families, companies and institutions",
+        "Intellectual property rights and technology transfer",
+        "Agri-food law and land tenure",
+        "Ethics, CSR, ESG and inclusion"
       ],
-      "who": "Business families, family offices, SMEs, social enterprises, NGOs and public bodies.",
+      "who": "Business families, family offices, entrepreneurs and startups, SMEs, social enterprises, NGOs, public bodies and international organizations.",
       "ex": [
         "Headed the Family Business and Wealth Division, Hammoud Law Firm",
         "Board Secretary, Ardi Ardak S.A.L. since 2022",
         "Executive Board Member and Treasurer, National Commission for Lebanese Women, 2017 to 2020"
       ],
-      "note": "Where advice requires legal opinions or documents, these are provided through Hammoud Law Firm. Consultancy does not include investment or financial planning advice."
+      "note": "Legal opinions, legal documents and representation are subject to the professional and bar rules of the jurisdiction concerned. Admission to the Beirut Bar Association does not by itself authorize legal practice in another jurisdiction; cross-border matters are handled with appropriately licensed local counsel. Where advice requires legal opinions or documents, these are provided through Hammoud Law Firm. Consultancy does not include investment or financial planning advice.",
+      "areasH": "The full scope of consultancy",
+      "areasP": "Areas are grouped below. Most engagements combine several of them.",
+      "areas": [
+        {
+          "h": "Business law and contracts",
+          "items": [
+            {
+              "t": "Contract drafting and review",
+              "d": "Commercial, service, agency, distribution, partnership and shareholder agreements, drafted and reviewed with care for risk and for the relationship."
+            },
+            {
+              "t": "Establishing companies",
+              "d": "Choosing the right legal form, articles of association, registration and the legal set-up of startups and new ventures."
+            },
+            {
+              "t": "Structuring and restructuring",
+              "d": "Holding structures, reorganizations, separation of activities or family branches, and business transformation."
+            },
+            {
+              "t": "Business relationship design",
+              "d": "Partnerships, joint ventures and collaboration frameworks built to last."
+            }
+          ]
+        },
+        {
+          "h": "Governance",
+          "items": [
+            {
+              "t": "Governance structures",
+              "d": "Boards, charters, committees, delegation of authority and related-party policies for companies and institutions."
+            },
+            {
+              "t": "Family business governance",
+              "d": "Family constitutions and protocols, family councils and assemblies, and family employment policies."
+            },
+            {
+              "t": "Board secretarial practice",
+              "d": "Agendas, minutes, resolutions and governance records."
+            },
+            {
+              "t": "Institutional development",
+              "d": "Governance and restructuring for social enterprises, NGOs and public bodies."
+            }
+          ]
+        },
+        {
+          "h": "Family law, succession and family wealth",
+          "items": [
+            {
+              "t": "Family law",
+              "d": "Advice on marital and parental relations and personal status matters, with attention to the family as a whole."
+            },
+            {
+              "t": "Succession and continuity",
+              "d": "Leadership and ownership succession planning across generations."
+            },
+            {
+              "t": "Inheritance and estate planning",
+              "d": "The legal side of inheritance and intergenerational transfer, coordinated with governance."
+            },
+            {
+              "t": "Family wealth and property structures",
+              "d": "Legal structures for holding family assets and real estate, co-ownership and waqf (family endowments). No investment advice."
+            }
+          ]
+        },
+        {
+          "h": "Labor and regulatory compliance",
+          "items": [
+            {
+              "t": "Labor and employment law",
+              "d": "Employment contracts, internal regulations, employee rights and compliance for employers and employees."
+            },
+            {
+              "t": "Social security compliance",
+              "d": "Registration, contributions and social security obligations."
+            },
+            {
+              "t": "Legislative drafting and policy reform",
+              "d": "Drafting and review of laws, regulations and policies for public bodies and organizations."
+            }
+          ]
+        },
+        {
+          "h": "Intellectual property and innovation",
+          "items": [
+            {
+              "t": "Intellectual property rights",
+              "d": "Protection, registration and enforcement of trademarks and other intellectual property assets."
+            },
+            {
+              "t": "Technology transfer and commercialization",
+              "d": "Licensing and commercialization strategies that protect the interests of all stakeholders."
+            }
+          ]
+        },
+        {
+          "h": "Agri-food and land tenure",
+          "items": [
+            {
+              "t": "Land tenure agreements",
+              "d": "Long-term leasing and sharecropping agreements, negotiation and conflict resolution."
+            },
+            {
+              "t": "Agri-food compliance",
+              "d": "Legal structures, compliance and supply chain rules for agricultural and agri-food enterprises."
+            }
+          ]
+        },
+        {
+          "h": "Ethics, ESG and inclusion",
+          "items": [
+            {
+              "t": "Business ethics, CSR and ESG",
+              "d": "Codes of conduct, responsible business policies and sustainable development."
+            },
+            {
+              "t": "Gender equality and inclusion",
+              "d": "Women’s economic empowerment, women on boards and inclusive policies."
+            }
+          ]
+        },
+        {
+          "h": "Disputes and documentation",
+          "items": [
+            {
+              "t": "Conflict prevention and mediation",
+              "d": "Structured dialogue, negotiation and certified mediation.",
+              "href": "svc-mediation"
+            },
+            {
+              "t": "Legal translation and documentation",
+              "d": "Legal translation, editing and official records in Arabic, English and French.",
+              "href": "svc-translation"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "svc-research",

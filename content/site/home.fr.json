@@ -33,39 +33,7 @@
     }
   ],
   "pathH": "Comment travailler avec la Dre Hammoud",
-  "pathP": "Chaque voie est distincte, avec ses propres règles professionnelles et conditions d’intervention.",
-  "paths": [
-    {
-      "to": "family",
-      "t": "Gouvernance de l’entreprise et du patrimoine familiaux",
-      "d": "Chartes familiales, conseils de famille, propriété et cadres de succession."
-    },
-    {
-      "to": "legal",
-      "t": "Pratique juridique",
-      "d": "Par l’intermédiaire de Hammoud Law Firm : structuration, pactes d’associés, successions."
-    },
-    {
-      "to": "mediation",
-      "t": "Médiation et conciliation",
-      "d": "Un dialogue structuré pour les différends intergénérationnels, entre associés ou partenaires."
-    },
-    {
-      "to": "academia",
-      "t": "Enseignement et formation des dirigeants",
-      "d": "Enseignement universitaire, programmes exécutifs, ateliers et collaborations académiques."
-    },
-    {
-      "to": "research",
-      "t": "Recherche et publications",
-      "d": "Recherche doctorale, études, documents de politique et études de cas, dans une bibliothèque consultable."
-    },
-    {
-      "to": "speaking",
-      "t": "Conférences et médias",
-      "d": "Conférences, tables rondes et entretiens en arabe, en anglais et en français."
-    }
-  ],
+  "pathP": "Sept services, chacun avec son périmètre, ses conditions et ses règles professionnelles.",
   "toolsH": "Des outils pour les familles en affaires",
   "tools": [
     {
@@ -109,12 +77,5 @@
   ],
   "ctaH": "Tout commence par une conversation.",
   "ctaP": "Famille en affaires préparant une transition, institution concevant un programme ou organisateur d’événement : choisissez la voie qui vous correspond et votre demande parviendra au bon interlocuteur.",
-  "ctaB": "Choisir une voie de contact",
-  "trans": {
-    "k": "Arabe · Anglais · Français",
-    "h": "Traduction juridique et documentation",
-    "p": "Traduction juridique, relecture et révision de contrats, de politiques et de documents de gouvernance, et tenue des registres officiels (procès-verbaux, résolutions, registres), en arabe, en anglais et en français.",
-    "b1": "Voir le service",
-    "b2": "Demander une traduction"
-  }
+  "ctaB": "Choisir une voie de contact"
 }
