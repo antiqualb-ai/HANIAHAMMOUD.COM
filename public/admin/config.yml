@@ -3307,6 +3307,30 @@
            "widget": "text"
           }
          ]
+        },
+        {
+         "name": "partnerships",
+         "label": "Partnerships",
+         "required": false,
+         "i18n": true,
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "t",
+           "label": "Title",
+           "required": false,
+           "i18n": true,
+           "widget": "string"
+          },
+          {
+           "name": "d",
+           "label": "Description",
+           "required": false,
+           "i18n": true,
+           "widget": "text"
+          }
+         ]
         }
        ]
       }
