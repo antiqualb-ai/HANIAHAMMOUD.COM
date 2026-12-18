@@ -251,3 +251,33 @@ footer.foot .legal{grid-column:1/-1;border-top:1px solid #ffffff1c;padding-top:1
 #cookie{position:fixed;inset-inline:16px;bottom:16px;z-index:60;max-width:560px;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:18px 20px;box-shadow:0 12px 40px #0005}
 #cookie p{font-size:15px;margin:6px 0 12px}
 .band.dark .tag{background:#c6a66426;color:#e2c98d;border-color:#c6a66466}
+/* Circle survey */
+.sv-open{margin-top:8px;background:var(--navy);border-color:var(--navy);color:var(--ivory)}
+.sv-open .dot{width:12px;height:12px;border-radius:50%;display:inline-block;animation:svpulse 1.6s ease-in-out infinite}
+.sv-back{position:fixed;inset:0;z-index:100;background:rgba(10,18,36,.62);display:grid;place-items:center;padding:16px;animation:svfade .25s ease}
+.sv{position:relative;width:min(640px,100%);max-height:calc(100vh - 32px);overflow:auto;background:var(--card);color:var(--char);border-radius:16px;padding:28px 28px 24px;box-shadow:0 24px 70px rgba(0,0,0,.35);border-top:6px solid var(--sv);animation:svup .3s ease}
+.sv-x{position:absolute;top:10px;inset-inline-end:12px;background:none;border:0;font-size:30px;line-height:1;cursor:pointer;color:inherit;padding:4px 10px}
+.sv-top{display:flex;align-items:center;gap:14px;margin-bottom:8px;padding-inline-end:30px}
+.sv-k{font-weight:600;color:var(--sv)}
+.sv-pulse{transform-origin:40px 40px;animation:svbeat 2.4s ease-in-out infinite;opacity:.9}
+.sv h2{font-size:26px;margin:.4em 0 .6em;outline:none}
+.sv-body{animation:svin .35s ease}
+.sv-opts{display:grid;gap:10px;margin:6px 0 18px}
+.sv-opts button{display:flex;align-items:center;gap:12px;text-align:start;min-height:52px;padding:12px 16px;border-radius:10px;border:1.5px solid color-mix(in srgb,var(--sv) 35%,transparent);background:color-mix(in srgb,var(--sv) 6%,var(--card));color:inherit;font:inherit;cursor:pointer;transition:transform .15s,background .2s,border-color .2s}
+.sv-opts button:hover{transform:translateY(-1px);border-color:var(--sv)}
+.sv-opts button.on{background:var(--sv);border-color:var(--sv);color:#fff}
+.sv-opts.scale{grid-template-columns:repeat(5,1fr)}
+.sv-opts.scale button{flex-direction:column;justify-content:center;text-align:center;font-size:13px;gap:4px;padding:10px 6px}
+.sv-opts.scale b{font-size:22px}
+.sv-prof{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:18px}
+.sv label{display:grid;gap:6px;font-size:15px}
+.sv select,.sv input:not([type=checkbox]),.sv textarea{font:inherit;padding:10px 12px;border-radius:8px;border:1px solid #c9c1b0;background:var(--card);color:inherit}
+.sv-full{margin-bottom:14px}
+.sv-check{display:flex!important;gap:10px;align-items:flex-start;margin-bottom:14px}
+.sv-hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.sv-err{color:#b3261e}
+.sv-done{text-align:center}.sv-done .btns{justify-content:center}
+@media(max-width:600px){.sv{padding:22px 18px}.sv-prof{grid-template-columns:1fr}.sv-opts.scale{grid-template-columns:1fr}.sv-opts.scale button{flex-direction:row;justify-content:flex-start}}
+@keyframes svfade{from{opacity:0}}@keyframes svup{from{transform:translateY(24px);opacity:0}}@keyframes svin{from{opacity:0;transform:translateX(16px)}}
+@keyframes svbeat{0%,100%{transform:scale(.92)}50%{transform:scale(1)}}@keyframes svpulse{0%,100%{box-shadow:0 0 0 0 rgba(198,166,100,.6)}50%{box-shadow:0 0 0 6px rgba(198,166,100,0)}}
+@media(prefers-reduced-motion:reduce){.sv,.sv-back,.sv-body,.sv-pulse,.sv-open .dot{animation:none}}

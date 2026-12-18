@@ -51,7 +51,7 @@ const nextConfig: NextConfig = {
     ];
   },
   async rewrites() {
-    return [{ source: '/admin', destination: '/admin/index.html' }];
+    return [{ source: '/admin', destination: '/admin/index.html' }, { source: '/admin/survey', destination: '/admin/survey/index.html' }];
   },
 };
 export default nextConfig;

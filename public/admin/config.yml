@@ -2325,6 +2325,391 @@
        "collapsed": false
       }
      ]
+    },
+    {
+     "name": "survey",
+     "label": "Circle survey",
+     "file": "content/site/survey.{{locale}}.json",
+     "format": "json",
+     "i18n": true,
+     "fields": [
+      {
+       "name": "button",
+       "label": "Button",
+       "required": false,
+       "i18n": true,
+       "widget": "string",
+       "collapsed": false
+      },
+      {
+       "name": "title",
+       "label": "Page title",
+       "required": false,
+       "i18n": true,
+       "widget": "string",
+       "collapsed": false
+      },
+      {
+       "name": "consent",
+       "label": "Consent",
+       "required": false,
+       "i18n": true,
+       "widget": "text",
+       "collapsed": false
+      },
+      {
+       "name": "start",
+       "label": "Start",
+       "required": false,
+       "i18n": true,
+       "widget": "string",
+       "collapsed": false
+      },
+      {
+       "name": "next",
+       "label": "Next",
+       "required": false,
+       "i18n": true,
+       "widget": "string",
+       "collapsed": false
+      },
+      {
+       "name": "back",
+       "label": "Back",
+       "required": false,
+       "i18n": true,
+       "widget": "string",
+       "collapsed": false
+      },
+      {
+       "name": "skip",
+       "label": "Skip",
+       "required": false,
+       "i18n": true,
+       "widget": "string",
+       "collapsed": false
+      },
+      {
+       "name": "close",
+       "label": "Close",
+       "required": false,
+       "i18n": true,
+       "widget": "string",
+       "collapsed": false
+      },
+      {
+       "name": "send",
+       "label": "Send",
+       "required": false,
+       "i18n": true,
+       "widget": "string",
+       "collapsed": false
+      },
+      {
+       "name": "sending",
+       "label": "Sending",
+       "required": false,
+       "i18n": true,
+       "widget": "string",
+       "collapsed": false
+      },
+      {
+       "name": "error",
+       "label": "Error",
+       "required": false,
+       "i18n": true,
+       "widget": "string",
+       "collapsed": false
+      },
+      {
+       "name": "step",
+       "label": "Step",
+       "required": false,
+       "i18n": true,
+       "widget": "string",
+       "collapsed": false
+      },
+      {
+       "name": "profileH",
+       "label": "Profile H",
+       "required": false,
+       "i18n": true,
+       "widget": "string",
+       "collapsed": false
+      },
+      {
+       "name": "profile",
+       "label": "Profile",
+       "required": false,
+       "i18n": true,
+       "widget": "list",
+       "collapsed": false,
+       "summary": "{{fields.q}}",
+       "fields": [
+        {
+         "name": "id",
+         "label": "Identifier (do not change)",
+         "required": false,
+         "i18n": true,
+         "widget": "string"
+        },
+        {
+         "name": "q",
+         "label": "Question",
+         "required": false,
+         "i18n": true,
+         "widget": "string"
+        },
+        {
+         "name": "options",
+         "label": "Options",
+         "required": false,
+         "i18n": true,
+         "widget": "list",
+         "field": {
+          "name": "item",
+          "label": "Item",
+          "widget": "string",
+          "i18n": true
+         }
+        }
+       ]
+      },
+      {
+       "name": "countryQ",
+       "label": "Country Q",
+       "required": false,
+       "i18n": true,
+       "widget": "string",
+       "collapsed": false
+      },
+      {
+       "name": "scale",
+       "label": "Scale",
+       "required": false,
+       "i18n": true,
+       "widget": "list",
+       "field": {
+        "name": "item",
+        "label": "Item",
+        "widget": "string",
+        "i18n": true
+       },
+       "collapsed": false
+      },
+      {
+       "name": "circles",
+       "label": "Circles",
+       "required": false,
+       "i18n": true,
+       "widget": "object",
+       "collapsed": false,
+       "fields": [
+        {
+         "name": "family",
+         "label": "Family",
+         "required": false,
+         "i18n": true,
+         "widget": "list",
+         "collapsed": true,
+         "summary": "{{fields.q}}",
+         "fields": [
+          {
+           "name": "id",
+           "label": "Identifier (do not change)",
+           "required": false,
+           "i18n": true,
+           "widget": "string"
+          },
+          {
+           "name": "q",
+           "label": "Question",
+           "required": false,
+           "i18n": true,
+           "widget": "string"
+          },
+          {
+           "name": "options",
+           "label": "Options",
+           "required": false,
+           "i18n": true,
+           "widget": "list",
+           "field": {
+            "name": "item",
+            "label": "Item",
+            "widget": "string",
+            "i18n": true
+           }
+          }
+         ]
+        },
+        {
+         "name": "business",
+         "label": "Business",
+         "required": false,
+         "i18n": true,
+         "widget": "list",
+         "collapsed": true,
+         "summary": "{{fields.q}}",
+         "fields": [
+          {
+           "name": "id",
+           "label": "Identifier (do not change)",
+           "required": false,
+           "i18n": true,
+           "widget": "string"
+          },
+          {
+           "name": "q",
+           "label": "Question",
+           "required": false,
+           "i18n": true,
+           "widget": "string"
+          },
+          {
+           "name": "options",
+           "label": "Options",
+           "required": false,
+           "i18n": true,
+           "widget": "list",
+           "field": {
+            "name": "item",
+            "label": "Item",
+            "widget": "string",
+            "i18n": true
+           }
+          }
+         ]
+        },
+        {
+         "name": "owner",
+         "label": "Owner",
+         "required": false,
+         "i18n": true,
+         "widget": "list",
+         "collapsed": true,
+         "summary": "{{fields.q}}",
+         "fields": [
+          {
+           "name": "id",
+           "label": "Identifier (do not change)",
+           "required": false,
+           "i18n": true,
+           "widget": "string"
+          },
+          {
+           "name": "q",
+           "label": "Question",
+           "required": false,
+           "i18n": true,
+           "widget": "string"
+          },
+          {
+           "name": "options",
+           "label": "Options",
+           "required": false,
+           "i18n": true,
+           "widget": "list",
+           "field": {
+            "name": "item",
+            "label": "Item",
+            "widget": "string",
+            "i18n": true
+           }
+          }
+         ]
+        },
+        {
+         "name": "indiv",
+         "label": "Indiv",
+         "required": false,
+         "i18n": true,
+         "widget": "list",
+         "collapsed": true,
+         "summary": "{{fields.q}}",
+         "fields": [
+          {
+           "name": "id",
+           "label": "Identifier (do not change)",
+           "required": false,
+           "i18n": true,
+           "widget": "string"
+          },
+          {
+           "name": "scale",
+           "label": "Scale",
+           "required": false,
+           "i18n": true,
+           "widget": "boolean"
+          },
+          {
+           "name": "q",
+           "label": "Question",
+           "required": false,
+           "i18n": true,
+           "widget": "string"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "name": "openQ",
+       "label": "Open Q",
+       "required": false,
+       "i18n": true,
+       "widget": "string",
+       "collapsed": false
+      },
+      {
+       "name": "emailQ",
+       "label": "Email Q",
+       "required": false,
+       "i18n": true,
+       "widget": "string",
+       "collapsed": false
+      },
+      {
+       "name": "contactOk",
+       "label": "Contact Ok",
+       "required": false,
+       "i18n": true,
+       "widget": "string",
+       "collapsed": false
+      },
+      {
+       "name": "doneH",
+       "label": "Done H",
+       "required": false,
+       "i18n": true,
+       "widget": "string",
+       "collapsed": false
+      },
+      {
+       "name": "doneP",
+       "label": "Done P",
+       "required": false,
+       "i18n": true,
+       "widget": "text",
+       "collapsed": false
+      },
+      {
+       "name": "book",
+       "label": "Book",
+       "required": false,
+       "i18n": true,
+       "widget": "string",
+       "collapsed": false
+      },
+      {
+       "name": "contact",
+       "label": "Contact",
+       "required": false,
+       "i18n": true,
+       "widget": "string",
+       "collapsed": false
+      }
+     ]
     }
    ]
   },
@@ -2575,6 +2960,18 @@
            "widget": "string"
           },
           {
+           "name": "bg",
+           "label": "Background colour",
+           "required": false,
+           "i18n": true,
+           "widget": "select",
+           "options": [
+            "alt",
+            "dark",
+            "light"
+           ]
+          },
+          {
            "name": "items",
            "label": "Items",
            "required": false,
@@ -2604,18 +3001,6 @@
              "i18n": true,
              "widget": "string"
             }
-           ]
-          },
-          {
-           "name": "bg",
-           "label": "Background colour",
-           "required": false,
-           "i18n": true,
-           "widget": "select",
-           "options": [
-            "alt",
-            "dark",
-            "light"
            ]
           },
           {
@@ -2858,6 +3243,13 @@
          "widget": "object",
          "fields": [
           {
+           "name": "h",
+           "label": "Heading",
+           "required": false,
+           "i18n": true,
+           "widget": "string"
+          },
+          {
            "name": "bg",
            "label": "Background colour",
            "required": false,
@@ -2870,13 +3262,6 @@
            ]
           },
           {
-           "name": "h",
-           "label": "Heading",
-           "required": false,
-           "i18n": true,
-           "widget": "string"
-          },
-          {
            "name": "items",
            "label": "Items",
            "required": false,
@@ -2885,13 +3270,6 @@
            "collapsed": true,
            "summary": "{{fields.t}}",
            "fields": [
-            {
-             "name": "y",
-             "label": "Year",
-             "required": false,
-             "i18n": true,
-             "widget": "string"
-            },
             {
              "name": "t",
              "label": "Title",
@@ -2905,6 +3283,13 @@
              "required": false,
              "i18n": true,
              "widget": "text"
+            },
+            {
+             "name": "y",
+             "label": "Year",
+             "required": false,
+             "i18n": true,
+             "widget": "string"
             }
            ]
           }
@@ -3171,6 +3556,18 @@
            "widget": "string"
           },
           {
+           "name": "bg",
+           "label": "Background colour",
+           "required": false,
+           "i18n": true,
+           "widget": "select",
+           "options": [
+            "alt",
+            "dark",
+            "light"
+           ]
+          },
+          {
            "name": "items",
            "label": "Items",
            "required": false,
@@ -3200,18 +3597,6 @@
              "i18n": true,
              "widget": "string"
             }
-           ]
-          },
-          {
-           "name": "bg",
-           "label": "Background colour",
-           "required": false,
-           "i18n": true,
-           "widget": "select",
-           "options": [
-            "alt",
-            "dark",
-            "light"
            ]
           },
           {
@@ -3454,6 +3839,13 @@
          "widget": "object",
          "fields": [
           {
+           "name": "h",
+           "label": "Heading",
+           "required": false,
+           "i18n": true,
+           "widget": "string"
+          },
+          {
            "name": "bg",
            "label": "Background colour",
            "required": false,
@@ -3466,13 +3858,6 @@
            ]
           },
           {
-           "name": "h",
-           "label": "Heading",
-           "required": false,
-           "i18n": true,
-           "widget": "string"
-          },
-          {
            "name": "items",
            "label": "Items",
            "required": false,
@@ -3481,13 +3866,6 @@
            "collapsed": true,
            "summary": "{{fields.t}}",
            "fields": [
-            {
-             "name": "y",
-             "label": "Year",
-             "required": false,
-             "i18n": true,
-             "widget": "string"
-            },
             {
              "name": "t",
              "label": "Title",
@@ -3501,6 +3879,13 @@
              "required": false,
              "i18n": true,
              "widget": "text"
+            },
+            {
+             "name": "y",
+             "label": "Year",
+             "required": false,
+             "i18n": true,
+             "widget": "string"
             }
            ]
           }
@@ -3767,6 +4152,18 @@
            "widget": "string"
           },
           {
+           "name": "bg",
+           "label": "Background colour",
+           "required": false,
+           "i18n": true,
+           "widget": "select",
+           "options": [
+            "alt",
+            "dark",
+            "light"
+           ]
+          },
+          {
            "name": "items",
            "label": "Items",
            "required": false,
@@ -3796,18 +4193,6 @@
              "i18n": true,
              "widget": "string"
             }
-           ]
-          },
-          {
-           "name": "bg",
-           "label": "Background colour",
-           "required": false,
-           "i18n": true,
-           "widget": "select",
-           "options": [
-            "alt",
-            "dark",
-            "light"
            ]
           },
           {
@@ -4050,6 +4435,13 @@
          "widget": "object",
          "fields": [
           {
+           "name": "h",
+           "label": "Heading",
+           "required": false,
+           "i18n": true,
+           "widget": "string"
+          },
+          {
            "name": "bg",
            "label": "Background colour",
            "required": false,
@@ -4062,13 +4454,6 @@
            ]
           },
           {
-           "name": "h",
-           "label": "Heading",
-           "required": false,
-           "i18n": true,
-           "widget": "string"
-          },
-          {
            "name": "items",
            "label": "Items",
            "required": false,
@@ -4077,13 +4462,6 @@
            "collapsed": true,
            "summary": "{{fields.t}}",
            "fields": [
-            {
-             "name": "y",
-             "label": "Year",
-             "required": false,
-             "i18n": true,
-             "widget": "string"
-            },
             {
              "name": "t",
              "label": "Title",
@@ -4097,6 +4475,13 @@
              "required": false,
              "i18n": true,
              "widget": "text"
+            },
+            {
+             "name": "y",
+             "label": "Year",
+             "required": false,
+             "i18n": true,
+             "widget": "string"
             }
            ]
           }
@@ -5039,6 +5424,18 @@
            "widget": "string"
           },
           {
+           "name": "bg",
+           "label": "Background colour",
+           "required": false,
+           "i18n": true,
+           "widget": "select",
+           "options": [
+            "alt",
+            "dark",
+            "light"
+           ]
+          },
+          {
            "name": "items",
            "label": "Items",
            "required": false,
@@ -5068,18 +5465,6 @@
              "i18n": true,
              "widget": "string"
             }
-           ]
-          },
-          {
-           "name": "bg",
-           "label": "Background colour",
-           "required": false,
-           "i18n": true,
-           "widget": "select",
-           "options": [
-            "alt",
-            "dark",
-            "light"
            ]
           },
           {
@@ -5322,6 +5707,13 @@
          "widget": "object",
          "fields": [
           {
+           "name": "h",
+           "label": "Heading",
+           "required": false,
+           "i18n": true,
+           "widget": "string"
+          },
+          {
            "name": "bg",
            "label": "Background colour",
            "required": false,
@@ -5334,13 +5726,6 @@
            ]
           },
           {
-           "name": "h",
-           "label": "Heading",
-           "required": false,
-           "i18n": true,
-           "widget": "string"
-          },
-          {
            "name": "items",
            "label": "Items",
            "required": false,
@@ -5349,13 +5734,6 @@
            "collapsed": true,
            "summary": "{{fields.t}}",
            "fields": [
-            {
-             "name": "y",
-             "label": "Year",
-             "required": false,
-             "i18n": true,
-             "widget": "string"
-            },
             {
              "name": "t",
              "label": "Title",
@@ -5369,6 +5747,13 @@
              "required": false,
              "i18n": true,
              "widget": "text"
+            },
+            {
+             "name": "y",
+             "label": "Year",
+             "required": false,
+             "i18n": true,
+             "widget": "string"
             }
            ]
           }
@@ -5635,6 +6020,18 @@
            "widget": "string"
           },
           {
+           "name": "bg",
+           "label": "Background colour",
+           "required": false,
+           "i18n": true,
+           "widget": "select",
+           "options": [
+            "alt",
+            "dark",
+            "light"
+           ]
+          },
+          {
            "name": "items",
            "label": "Items",
            "required": false,
@@ -5664,18 +6061,6 @@
              "i18n": true,
              "widget": "string"
             }
-           ]
-          },
-          {
-           "name": "bg",
-           "label": "Background colour",
-           "required": false,
-           "i18n": true,
-           "widget": "select",
-           "options": [
-            "alt",
-            "dark",
-            "light"
            ]
           },
           {
@@ -5918,6 +6303,13 @@
          "widget": "object",
          "fields": [
           {
+           "name": "h",
+           "label": "Heading",
+           "required": false,
+           "i18n": true,
+           "widget": "string"
+          },
+          {
            "name": "bg",
            "label": "Background colour",
            "required": false,
@@ -5930,13 +6322,6 @@
            ]
           },
           {
-           "name": "h",
-           "label": "Heading",
-           "required": false,
-           "i18n": true,
-           "widget": "string"
-          },
-          {
            "name": "items",
            "label": "Items",
            "required": false,
@@ -5945,13 +6330,6 @@
            "collapsed": true,
            "summary": "{{fields.t}}",
            "fields": [
-            {
-             "name": "y",
-             "label": "Year",
-             "required": false,
-             "i18n": true,
-             "widget": "string"
-            },
             {
              "name": "t",
              "label": "Title",
@@ -5965,6 +6343,13 @@
              "required": false,
              "i18n": true,
              "widget": "text"
+            },
+            {
+             "name": "y",
+             "label": "Year",
+             "required": false,
+             "i18n": true,
+             "widget": "string"
             }
            ]
           }
@@ -6231,6 +6616,18 @@
            "widget": "string"
           },
           {
+           "name": "bg",
+           "label": "Background colour",
+           "required": false,
+           "i18n": true,
+           "widget": "select",
+           "options": [
+            "alt",
+            "dark",
+            "light"
+           ]
+          },
+          {
            "name": "items",
            "label": "Items",
            "required": false,
@@ -6260,18 +6657,6 @@
              "i18n": true,
              "widget": "string"
             }
-           ]
-          },
-          {
-           "name": "bg",
-           "label": "Background colour",
-           "required": false,
-           "i18n": true,
-           "widget": "select",
-           "options": [
-            "alt",
-            "dark",
-            "light"
            ]
           },
           {
@@ -6514,6 +6899,13 @@
          "widget": "object",
          "fields": [
           {
+           "name": "h",
+           "label": "Heading",
+           "required": false,
+           "i18n": true,
+           "widget": "string"
+          },
+          {
            "name": "bg",
            "label": "Background colour",
            "required": false,
@@ -6526,13 +6918,6 @@
            ]
           },
           {
-           "name": "h",
-           "label": "Heading",
-           "required": false,
-           "i18n": true,
-           "widget": "string"
-          },
-          {
            "name": "items",
            "label": "Items",
            "required": false,
@@ -6541,13 +6926,6 @@
            "collapsed": true,
            "summary": "{{fields.t}}",
            "fields": [
-            {
-             "name": "y",
-             "label": "Year",
-             "required": false,
-             "i18n": true,
-             "widget": "string"
-            },
             {
              "name": "t",
              "label": "Title",
@@ -6561,6 +6939,13 @@
              "required": false,
              "i18n": true,
              "widget": "text"
+            },
+            {
+             "name": "y",
+             "label": "Year",
+             "required": false,
+             "i18n": true,
+             "widget": "string"
             }
            ]
           }
@@ -6827,6 +7212,18 @@
            "widget": "string"
           },
           {
+           "name": "bg",
+           "label": "Background colour",
+           "required": false,
+           "i18n": true,
+           "widget": "select",
+           "options": [
+            "alt",
+            "dark",
+            "light"
+           ]
+          },
+          {
            "name": "items",
            "label": "Items",
            "required": false,
@@ -6856,18 +7253,6 @@
              "i18n": true,
              "widget": "string"
             }
-           ]
-          },
-          {
-           "name": "bg",
-           "label": "Background colour",
-           "required": false,
-           "i18n": true,
-           "widget": "select",
-           "options": [
-            "alt",
-            "dark",
-            "light"
            ]
           },
           {
@@ -7110,6 +7495,13 @@
          "widget": "object",
          "fields": [
           {
+           "name": "h",
+           "label": "Heading",
+           "required": false,
+           "i18n": true,
+           "widget": "string"
+          },
+          {
            "name": "bg",
            "label": "Background colour",
            "required": false,
@@ -7122,13 +7514,6 @@
            ]
           },
           {
-           "name": "h",
-           "label": "Heading",
-           "required": false,
-           "i18n": true,
-           "widget": "string"
-          },
-          {
            "name": "items",
            "label": "Items",
            "required": false,
@@ -7137,13 +7522,6 @@
            "collapsed": true,
            "summary": "{{fields.t}}",
            "fields": [
-            {
-             "name": "y",
-             "label": "Year",
-             "required": false,
-             "i18n": true,
-             "widget": "string"
-            },
             {
              "name": "t",
              "label": "Title",
@@ -7157,6 +7535,13 @@
              "required": false,
              "i18n": true,
              "widget": "text"
+            },
+            {
+             "name": "y",
+             "label": "Year",
+             "required": false,
+             "i18n": true,
+             "widget": "string"
             }
            ]
           }
@@ -7423,6 +7808,18 @@
            "widget": "string"
           },
           {
+           "name": "bg",
+           "label": "Background colour",
+           "required": false,
+           "i18n": true,
+           "widget": "select",
+           "options": [
+            "alt",
+            "dark",
+            "light"
+           ]
+          },
+          {
            "name": "items",
            "label": "Items",
            "required": false,
@@ -7452,18 +7849,6 @@
              "i18n": true,
              "widget": "string"
             }
-           ]
-          },
-          {
-           "name": "bg",
-           "label": "Background colour",
-           "required": false,
-           "i18n": true,
-           "widget": "select",
-           "options": [
-            "alt",
-            "dark",
-            "light"
            ]
           },
           {
@@ -7706,6 +8091,13 @@
          "widget": "object",
          "fields": [
           {
+           "name": "h",
+           "label": "Heading",
+           "required": false,
+           "i18n": true,
+           "widget": "string"
+          },
+          {
            "name": "bg",
            "label": "Background colour",
            "required": false,
@@ -7718,13 +8110,6 @@
            ]
           },
           {
-           "name": "h",
-           "label": "Heading",
-           "required": false,
-           "i18n": true,
-           "widget": "string"
-          },
-          {
            "name": "items",
            "label": "Items",
            "required": false,
@@ -7733,13 +8118,6 @@
            "collapsed": true,
            "summary": "{{fields.t}}",
            "fields": [
-            {
-             "name": "y",
-             "label": "Year",
-             "required": false,
-             "i18n": true,
-             "widget": "string"
-            },
             {
              "name": "t",
              "label": "Title",
@@ -7753,6 +8131,13 @@
              "required": false,
              "i18n": true,
              "widget": "text"
+            },
+            {
+             "name": "y",
+             "label": "Year",
+             "required": false,
+             "i18n": true,
+             "widget": "string"
             }
            ]
           }
@@ -8019,6 +8404,18 @@
            "widget": "string"
           },
           {
+           "name": "bg",
+           "label": "Background colour",
+           "required": false,
+           "i18n": true,
+           "widget": "select",
+           "options": [
+            "alt",
+            "dark",
+            "light"
+           ]
+          },
+          {
            "name": "items",
            "label": "Items",
            "required": false,
@@ -8048,18 +8445,6 @@
              "i18n": true,
              "widget": "string"
             }
-           ]
-          },
-          {
-           "name": "bg",
-           "label": "Background colour",
-           "required": false,
-           "i18n": true,
-           "widget": "select",
-           "options": [
-            "alt",
-            "dark",
-            "light"
            ]
           },
           {
@@ -8302,6 +8687,13 @@
          "widget": "object",
          "fields": [
           {
+           "name": "h",
+           "label": "Heading",
+           "required": false,
+           "i18n": true,
+           "widget": "string"
+          },
+          {
            "name": "bg",
            "label": "Background colour",
            "required": false,
@@ -8314,13 +8706,6 @@
            ]
           },
           {
-           "name": "h",
-           "label": "Heading",
-           "required": false,
-           "i18n": true,
-           "widget": "string"
-          },
-          {
            "name": "items",
            "label": "Items",
            "required": false,
@@ -8329,13 +8714,6 @@
            "collapsed": true,
            "summary": "{{fields.t}}",
            "fields": [
-            {
-             "name": "y",
-             "label": "Year",
-             "required": false,
-             "i18n": true,
-             "widget": "string"
-            },
             {
              "name": "t",
              "label": "Title",
@@ -8349,6 +8727,13 @@
              "required": false,
              "i18n": true,
              "widget": "text"
+            },
+            {
+             "name": "y",
+             "label": "Year",
+             "required": false,
+             "i18n": true,
+             "widget": "string"
             }
            ]
           }
@@ -8615,6 +9000,18 @@
            "widget": "string"
           },
           {
+           "name": "bg",
+           "label": "Background colour",
+           "required": false,
+           "i18n": true,
+           "widget": "select",
+           "options": [
+            "alt",
+            "dark",
+            "light"
+           ]
+          },
+          {
            "name": "items",
            "label": "Items",
            "required": false,
@@ -8644,18 +9041,6 @@
              "i18n": true,
              "widget": "string"
             }
-           ]
-          },
-          {
-           "name": "bg",
-           "label": "Background colour",
-           "required": false,
-           "i18n": true,
-           "widget": "select",
-           "options": [
-            "alt",
-            "dark",
-            "light"
            ]
           },
           {
@@ -8898,6 +9283,13 @@
          "widget": "object",
          "fields": [
           {
+           "name": "h",
+           "label": "Heading",
+           "required": false,
+           "i18n": true,
+           "widget": "string"
+          },
+          {
            "name": "bg",
            "label": "Background colour",
            "required": false,
@@ -8910,13 +9302,6 @@
            ]
           },
           {
-           "name": "h",
-           "label": "Heading",
-           "required": false,
-           "i18n": true,
-           "widget": "string"
-          },
-          {
            "name": "items",
            "label": "Items",
            "required": false,
@@ -8925,13 +9310,6 @@
            "collapsed": true,
            "summary": "{{fields.t}}",
            "fields": [
-            {
-             "name": "y",
-             "label": "Year",
-             "required": false,
-             "i18n": true,
-             "widget": "string"
-            },
             {
              "name": "t",
              "label": "Title",
@@ -8945,6 +9323,13 @@
              "required": false,
              "i18n": true,
              "widget": "text"
+            },
+            {
+             "name": "y",
+             "label": "Year",
+             "required": false,
+             "i18n": true,
+             "widget": "string"
             }
            ]
           }
@@ -9211,6 +9596,18 @@
            "widget": "string"
           },
           {
+           "name": "bg",
+           "label": "Background colour",
+           "required": false,
+           "i18n": true,
+           "widget": "select",
+           "options": [
+            "alt",
+            "dark",
+            "light"
+           ]
+          },
+          {
            "name": "items",
            "label": "Items",
            "required": false,
@@ -9240,18 +9637,6 @@
              "i18n": true,
              "widget": "string"
             }
-           ]
-          },
-          {
-           "name": "bg",
-           "label": "Background colour",
-           "required": false,
-           "i18n": true,
-           "widget": "select",
-           "options": [
-            "alt",
-            "dark",
-            "light"
            ]
           },
           {
@@ -9494,6 +9879,13 @@
          "widget": "object",
          "fields": [
           {
+           "name": "h",
+           "label": "Heading",
+           "required": false,
+           "i18n": true,
+           "widget": "string"
+          },
+          {
            "name": "bg",
            "label": "Background colour",
            "required": false,
@@ -9506,13 +9898,6 @@
            ]
           },
           {
-           "name": "h",
-           "label": "Heading",
-           "required": false,
-           "i18n": true,
-           "widget": "string"
-          },
-          {
            "name": "items",
            "label": "Items",
            "required": false,
@@ -9521,13 +9906,6 @@
            "collapsed": true,
            "summary": "{{fields.t}}",
            "fields": [
-            {
-             "name": "y",
-             "label": "Year",
-             "required": false,
-             "i18n": true,
-             "widget": "string"
-            },
             {
              "name": "t",
              "label": "Title",
@@ -9541,6 +9919,13 @@
              "required": false,
              "i18n": true,
              "widget": "text"
+            },
+            {
+             "name": "y",
+             "label": "Year",
+             "required": false,
+             "i18n": true,
+             "widget": "string"
             }
            ]
           }
@@ -9807,6 +10192,18 @@
            "widget": "string"
           },
           {
+           "name": "bg",
+           "label": "Background colour",
+           "required": false,
+           "i18n": true,
+           "widget": "select",
+           "options": [
+            "alt",
+            "dark",
+            "light"
+           ]
+          },
+          {
            "name": "items",
            "label": "Items",
            "required": false,
@@ -9836,18 +10233,6 @@
              "i18n": true,
              "widget": "string"
             }
-           ]
-          },
-          {
-           "name": "bg",
-           "label": "Background colour",
-           "required": false,
-           "i18n": true,
-           "widget": "select",
-           "options": [
-            "alt",
-            "dark",
-            "light"
            ]
           },
           {
@@ -10090,6 +10475,13 @@
          "widget": "object",
          "fields": [
           {
+           "name": "h",
+           "label": "Heading",
+           "required": false,
+           "i18n": true,
+           "widget": "string"
+          },
+          {
            "name": "bg",
            "label": "Background colour",
            "required": false,
@@ -10102,13 +10494,6 @@
            ]
           },
           {
-           "name": "h",
-           "label": "Heading",
-           "required": false,
-           "i18n": true,
-           "widget": "string"
-          },
-          {
            "name": "items",
            "label": "Items",
            "required": false,
@@ -10117,13 +10502,6 @@
            "collapsed": true,
            "summary": "{{fields.t}}",
            "fields": [
-            {
-             "name": "y",
-             "label": "Year",
-             "required": false,
-             "i18n": true,
-             "widget": "string"
-            },
             {
              "name": "t",
              "label": "Title",
@@ -10137,6 +10515,13 @@
              "required": false,
              "i18n": true,
              "widget": "text"
+            },
+            {
+             "name": "y",
+             "label": "Year",
+             "required": false,
+             "i18n": true,
+             "widget": "string"
             }
            ]
           }
@@ -10193,6 +10578,13 @@
        "widget": "boolean",
        "default": true,
        "hint": "Off = the FR button disappears and French pages open in English."
+      },
+      {
+       "name": "survey",
+       "label": "Show the circle survey on the ecosystem page",
+       "widget": "boolean",
+       "default": false,
+       "hint": "Visitors click a circle, then answer 4 short questions. Results: haniahammoud.com/admin/survey"
       },
       {
        "name": "showArabic",

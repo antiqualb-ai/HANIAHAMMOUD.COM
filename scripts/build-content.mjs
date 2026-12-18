@@ -8,7 +8,7 @@ const en = {};
 const out = {};
 for (const l of L) {
   const c = { ...r(`content/site/interface.${l}.json`) };
-  for (const k of ['home', 'services', 'eco', 'diag', 'vmo']) c[k] = r(`content/site/${k}.${l}.json`);
+  for (const k of ['home', 'services', 'eco', 'diag', 'vmo', 'survey']) { const f = `content/site/${k}.${l}.json`; c[k] = fs.existsSync(f) ? r(f) : r(`content/site/${k}.en.json`); }
   if (c.ui?.langs && c.ui.langs[''] == null) c.ui.langs[''] = '—';
   c.pages = {};
   for (const f of ls('content/pages', l)) c.pages[f.slice(0, -(l.length + 6))] = r(`content/pages/${f}`);

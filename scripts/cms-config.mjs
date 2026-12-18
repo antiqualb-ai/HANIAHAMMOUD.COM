@@ -54,7 +54,7 @@ function objFields(objs, skip = []) {
   for (const o of objs) for (const k of Object.keys(o)) if (k && !order.includes(k) && !skip.includes(k)) order.push(k);
   return order.map((k) => infer(k, objs.map((o) => o[k]), { collapsed: true }));
 }
-const forFile = (p) => objFields(L.map((l) => read(p.replace('.json', `.${l}.json`))).filter(Boolean), [])
+const forFile = (p) => objFields(L.map((l) => { const f = p.replace('.json', `.${l}.json`); return fs.existsSync(f) ? read(f) : null; }).filter(Boolean), [])
   .map((f) => ({ ...f, collapsed: false }));
 // Pages: one form per page, but blocks share one layout across all pages.
 const pageIds = fs.readdirSync('content/pages').filter((f) => f.endsWith('.en.json')).map((f) => f.slice(0, -8));
@@ -67,7 +67,7 @@ const themes = read('content/site/interface.en.json').ui.themes;
 
 const SITE = [
   ['home', 'Home page'], ['services', 'Services (all service pages)'], ['vmo', 'Vision, mission & objectives'],
-  ['interface', 'Menu, footer, buttons & small texts'], ['eco', 'Ecosystem tool'], ['diag', 'Self-assessment tool'],
+  ['interface', 'Menu, footer, buttons & small texts'], ['eco', 'Ecosystem tool'], ['diag', 'Self-assessment tool'], ['survey', 'Circle survey'],
 ];
 const config = {
   site_url: 'https://haniahammoud.com',
@@ -112,6 +112,7 @@ const config = {
       files: [{ name: 'settings', label: 'Approvals and languages', file: 'content/settings.json', format: 'json', fields: [
         { name: 'vmo', label: 'Show Vision, Mission & Objectives on the About page', widget: 'boolean', default: false, hint: 'Switch on once you have approved the text (Main texts > Vision, mission & objectives).' },
         { name: 'showFrench', label: 'Show the French version of the website', widget: 'boolean', default: true, hint: 'Off = the FR button disappears and French pages open in English.' },
+        { name: 'survey', label: 'Show the circle survey on the ecosystem page', widget: 'boolean', default: false, hint: 'Visitors click a circle, then answer 4 short questions. Results: haniahammoud.com/admin/survey' },
         { name: 'showArabic', label: 'Show the Arabic version of the website', widget: 'boolean', default: true, hint: 'Off = the ع button disappears and Arabic pages open in English.' },
       ] }],
     },

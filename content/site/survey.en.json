@@ -1,0 +1,56 @@
+{
+  "button": "Take the 2-minute survey on this circle",
+  "title": "The {circle} circle: a 2-minute survey",
+  "consent": "This anonymous survey supports Dr. Hammoud’s research and education on family enterprises. Results are analyzed and published only in aggregate. Please do not include confidential or identifying information. Participation is voluntary, for adults 18+, and you may stop at any time.",
+  "start": "Start the survey",
+  "next": "Next",
+  "back": "Back",
+  "skip": "Skip",
+  "close": "Close",
+  "send": "Submit my answers",
+  "sending": "Sending…",
+  "error": "Your answers could not be sent. Please try again in a moment.",
+  "step": "Question {n} of {total}",
+  "profileH": "About you (optional)",
+  "profile": [
+    { "id": "role", "q": "Your role", "options": ["Founder", "Family member working in the business", "Family member not working in the business", "In-law", "Non-family executive", "Advisor", "Other"] },
+    { "id": "generation", "q": "Generation running the business", "options": ["1st", "2nd", "3rd or later"] },
+    { "id": "sector", "q": "Sector", "options": ["Agriculture and food", "Manufacturing", "Trade and distribution", "Real estate and construction", "Services", "Finance", "Technology", "Health and education", "Other"] },
+    { "id": "size", "q": "Number of employees", "options": ["1–9", "10–49", "50–249", "250 or more"] }
+  ],
+  "countryQ": "Country",
+  "scale": ["Strongly disagree", "Disagree", "Neutral", "Agree", "Strongly agree"],
+  "circles": {
+    "family": [
+      { "id": "charter", "q": "Does your family have a written family charter or constitution?", "options": ["Yes", "In progress", "No", "Don’t know"] },
+      { "id": "meetings", "q": "How often does the family meet formally about the business?", "options": ["At least every quarter", "Once or twice a year", "Only when a problem arises", "Never"] },
+      { "id": "employment", "q": "Is there a clear policy on family members working in the business?", "options": ["Yes, in writing", "An informal understanding", "No", "Don’t know"] },
+      { "id": "challenge", "q": "What is the biggest family challenge?", "options": ["Communication", "Trust", "Fairness", "Roles", "Conflict between branches", "Other"] }
+    ],
+    "business": [
+      { "id": "board", "q": "Does the board include independent or non-family members?", "options": ["Yes", "The board is family only", "There is no formal board", "Don’t know"] },
+      { "id": "roles", "q": "Are family members’ management roles defined in writing?", "options": ["Yes", "Partly", "No", "Don’t know"] },
+      { "id": "succession", "q": "Is there a succession plan for top leadership?", "options": ["Yes, a written plan", "Discussed but not written", "No", "Don’t know"] },
+      { "id": "challenge", "q": "What is the main business challenge?", "options": ["Professionalization", "Growth", "Financing", "Succession", "Digital transformation", "Other"] }
+    ],
+    "owner": [
+      { "id": "agreement", "q": "Is there a shareholders’ agreement?", "options": ["Yes", "Being prepared", "No", "Don’t know"] },
+      { "id": "transfer", "q": "Are there rules for selling or transferring shares?", "options": ["Yes", "Being prepared", "No", "Don’t know"] },
+      { "id": "dividends", "q": "Is there a dividend policy?", "options": ["Yes, a written policy", "Decided case by case", "No dividends are paid", "Don’t know"] },
+      { "id": "inheritance", "q": "Have the current owners done inheritance planning?", "options": ["Yes, all of them", "Some of them", "No", "Don’t know"] }
+    ],
+    "indiv": [
+      { "id": "voice", "scale": true, "q": "Family members have a voice in decisions that affect them." },
+      { "id": "choice", "scale": true, "q": "The next generation feels free to choose whether to join the business." },
+      { "id": "support", "scale": true, "q": "The next generation is supported through education and mentoring." },
+      { "id": "women", "scale": true, "q": "Women in the family have equal access to ownership and leadership." }
+    ]
+  },
+  "openQ": "What question would you most like an expert to address? (optional)",
+  "emailQ": "Your email (optional)",
+  "contactOk": "I would like Dr. Hammoud to contact me about my situation.",
+  "doneH": "Thank you.",
+  "doneP": "Your answers point to areas that deserve a closer look. Every family enterprise is different, and the questions you have just answered rarely have simple answers. A confidential conversation with Dr. Hammoud can help you see where your family and your business stand, and what to address first.",
+  "book": "Book a consultation",
+  "contact": "Contact Dr. Hammoud"
+}

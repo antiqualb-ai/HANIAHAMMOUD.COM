@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Survey results · Dr. Hania M. Hammoud</title><link rel="icon" href="/favicon.ico">
+<style>
+body{margin:0;font-family:Inter,system-ui,Arial,sans-serif;background:#f8f4ec;color:#1b2333}
+header{background:#0f1b33;color:#f8f4ec;padding:16px 24px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+header b{font-family:Georgia,serif;font-size:20px} main{max-width:1000px;margin:0 auto;padding:24px}
+button,a.b{font:inherit;font-weight:600;padding:10px 18px;border-radius:8px;border:1px solid #c6a664;background:#c6a664;color:#0f1b33;cursor:pointer;text-decoration:none}
+.card{background:#fffdf8;border-radius:12px;padding:20px 22px;margin:0 0 18px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+h2{font-family:Georgia,serif;margin:0 0 4px} .mut{color:#666} .q{margin:14px 0 6px;font-weight:600}
+.bar{display:grid;grid-template-columns:220px 1fr 60px;gap:10px;align-items:center;font-size:14px;margin:4px 0}
+.bar i{display:block;height:14px;border-radius:7px;background:#c6a664;min-width:2px}
+table{width:100%;border-collapse:collapse;font-size:14px} td,th{border-bottom:1px solid #e6dfcf;padding:8px;text-align:left;vertical-align:top}
+.fam{border-top:5px solid #b7794a}.bus{border-top:5px solid #2f5d8a}.own{border-top:5px solid #a8893f}.ind{border-top:5px solid #6d5b8f}
+@media(max-width:640px){.bar{grid-template-columns:1fr 50px}.bar span:first-child{grid-column:1/-1}}
+</style></head>
+<body><header><b>Circle survey · results</b><div id="act"></div></header>
+<main id="m"><div class="card"><p>Sign in with the GitHub account that manages the website to see the survey answers.</p><button id="si">Sign In with GitHub</button></div></main>
+<script>
+(function(){
+var NAMES={family:'Family',business:'Business',owner:'Ownership',indiv:'Individuals'},CLS={family:'fam',business:'bus',owner:'own',indiv:'ind'};
+var m=document.getElementById('m'),act=document.getElementById('act');
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function signIn(){var w=window.open('/api/cms/auth?provider=github','auth','width=600,height=800');if(!w)return alert('Please allow pop-ups for this site.');
+ function on(e){if(e.origin!==location.origin||e.source!==w||typeof e.data!=='string')return;
+  if(e.data==='authorizing:github'){w.postMessage(e.data,e.origin);return}
+  var mm=e.data.match(/^authorization:github:(success|error):(.+)$/);if(!mm)return;window.removeEventListener('message',on);w.close();
+  var d=JSON.parse(mm[2]);if(d.token){sessionStorage.setItem('svtok',d.token);load()}else m.innerHTML='<div class="card">'+esc(d.error||'Sign-in failed')+'</div>'}
+ window.addEventListener('message',on)}
+function load(){var tok=sessionStorage.getItem('svtok');if(!tok)return;m.innerHTML='<div class="card">Loading…</div>';
+ fetch('/api/survey/export',{headers:{Authorization:'Bearer '+tok}}).then(function(r){if(r.status===403){sessionStorage.removeItem('svtok');throw new Error('This GitHub account cannot see the results.')}if(!r.ok)throw new Error('Could not load the results ('+r.status+').');return r.json()}).then(render).catch(function(e){m.innerHTML='<div class="card">'+esc(e.message)+' <button onclick="location.reload()">Try again</button></div>'})}
+function render(d){
+ act.innerHTML='<button id="csv">Download all answers (CSV for Excel)</button>';
+ document.getElementById('csv').onclick=function(){fetch('/api/survey/export?format=csv',{headers:{Authorization:'Bearer '+sessionStorage.getItem('svtok')}}).then(function(r){return r.blob()}).then(function(b){var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='survey-responses.csv';a.click()})};
+ var h='<div class="card"><h2>'+d.total+' response'+(d.total==1?'':'s')+' in total</h2><p class="mut">Each visitor answers the survey of one circle. Answers are anonymous unless the visitor chose to leave an email.</p></div>';
+ d.summary.forEach(function(c){h+='<div class="card '+CLS[c.circle]+'"><h2>'+NAMES[c.circle]+'</h2><p class="mut">'+c.n+' response'+(c.n==1?'':'s')+'</p>';
+  c.questions.forEach(function(q){var mx=Math.max.apply(null,q.counts.concat([1]));h+='<div class="q">'+esc(q.q)+'</div>';
+   q.labels.forEach(function(l,i){h+='<div class="bar"><span>'+esc(l)+'</span><span><i style="width:'+(100*q.counts[i]/mx)+'%"></i></span><span>'+q.counts[i]+'</span></div>'})});h+='</div>'});
+ h+='<div class="card"><h2>Questions for an expert and contact requests</h2>'+(d.notes.length?'<table><tr><th>Date</th><th>Circle</th><th>Question</th><th>Email (asked to be contacted)</th></tr>'+d.notes.map(function(n){return '<tr><td>'+esc(n.at.slice(0,10))+'</td><td>'+NAMES[n.circle]+'</td><td>'+esc(n.open)+'</td><td>'+esc(n.email)+'</td></tr>'}).join('')+'</table>':'<p class="mut">None yet.</p>')+'</div>';
+ m.innerHTML=h}
+document.getElementById('si').onclick=signIn;if(sessionStorage.getItem('svtok'))load();
+})();
+</script></body></html>

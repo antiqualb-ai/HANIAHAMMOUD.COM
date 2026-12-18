@@ -1,5 +1,6 @@
 {
   "vmo": false,
   "showFrench": false,
-  "showArabic": false
+  "showArabic": false,
+  "survey": true
 }
