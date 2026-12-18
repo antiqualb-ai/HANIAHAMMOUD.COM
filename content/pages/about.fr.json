@@ -39,133 +39,150 @@
     {
       "type": "grid",
       "h": "Philosophie",
+      "bg": "",
       "items": [
         {
           "t": "Clarifier la complexité",
-          "d": "Rendre visibles les règles qu’une famille applique déjà, écrites ou non, avant de les repenser."
+          "d": "Rendre visibles les règles qu’une famille applique déjà, écrites ou non, avant de les repenser.",
+          "href": ""
         },
         {
           "t": "Renforcer la gouvernance",
-          "d": "Bâtir des structures adaptées à la culture de la famille et au droit applicable, plutôt que d’importer des modèles."
+          "d": "Bâtir des structures adaptées à la culture de la famille et au droit applicable, plutôt que d’importer des modèles.",
+          "href": ""
         },
         {
           "t": "Protéger l’autonomie individuelle",
-          "d": "Chaque membre de la famille est aussi un individu doté de droits. Une gouvernance durable obtient son adhésion."
+          "d": "Chaque membre de la famille est aussi un individu doté de droits. Une gouvernance durable obtient son adhésion.",
+          "href": ""
         },
         {
           "t": "Faciliter le dialogue",
-          "d": "La plupart des échecs de gouvernance sont d’abord des échecs de communication. Le dialogue structuré précède la structure."
+          "d": "La plupart des échecs de gouvernance sont d’abord des échecs de communication. Le dialogue structuré précède la structure.",
+          "href": ""
         },
         {
           "t": "Faire vivre l’héritage",
-          "d": "L’objectif est la continuité entre générations : celle de l’entreprise, des relations familiales et des valeurs partagées."
+          "d": "L’objectif est la continuité entre générations : celle de l’entreprise, des relations familiales et des valeurs partagées.",
+          "href": ""
         }
-      ]
+      ],
+      "intro": ""
     },
     {
       "type": "timeline",
-      "bg": "alt",
       "h": "Jalons choisis",
+      "bg": "alt",
       "items": [
         {
-          "y": "1972",
           "t": "Fondation de Hammoud Law Firm",
-          "d": "Le cabinet familial dont la Dre Hammoud représente la deuxième génération."
+          "d": "Le cabinet familial dont la Dre Hammoud représente la deuxième génération.",
+          "y": "1972"
         },
         {
-          "y": "1996",
           "t": "Associée directrice, Hammoud Law Firm",
-          "d": "Prend la direction du cabinet familial à Beyrouth, où elle dirige ensuite le pôle Entreprise familiale et patrimoine."
+          "d": "Prend la direction du cabinet familial à Beyrouth, où elle dirige ensuite le pôle Entreprise familiale et patrimoine.",
+          "y": "1996"
         },
         {
-          "y": "1995",
           "t": "Licence en droit, Université libanaise",
-          "d": "Enseigne le droit dans l’enseignement technique et professionnel (1995-2006) et co-rédige un nouveau programme de droit."
+          "d": "Enseigne le droit dans l’enseignement technique et professionnel (1995-2006) et co-rédige un nouveau programme de droit.",
+          "y": "1995"
         },
         {
-          "y": "2007",
           "t": "LL.M. en droit des affaires, mention très bien",
-          "d": "Université libanaise. Mémoire sur le risque juridique du crédit bancaire."
+          "d": "Université libanaise. Mémoire sur le risque juridique du crédit bancaire.",
+          "y": "2007"
         },
         {
-          "y": "2013-14",
           "t": "CFBA et CFWA",
-          "d": "Certifications du Family Firm Institute en conseil aux entreprises familiales et au patrimoine familial."
+          "d": "Certifications du Family Firm Institute en conseil aux entreprises familiales et au patrimoine familial.",
+          "y": "2013-14"
         },
         {
-          "y": "2017",
           "t": "Doctorat en droit (LL.D.)",
-          "d": "Université de Montréal, mention honneur et distinction. La même année : conférencière à la 1re Conférence internationale sur l’entreprise familiale et l’entrepreneuriat, Bali."
+          "d": "Université de Montréal, mention honneur et distinction. La même année : conférencière à la 1re Conférence internationale sur l’entreprise familiale et l’entrepreneuriat, Bali.",
+          "y": "2017"
         },
         {
-          "y": "2017-20",
           "t": "Commission nationale de la femme libanaise",
-          "d": "Membre du bureau exécutif et trésorière ; travaux du comité juridique sur la nationalité, le mariage des mineurs et le harcèlement sexuel."
+          "d": "Membre du bureau exécutif et trésorière ; travaux du comité juridique sur la nationalité, le mariage des mineurs et le harcèlement sexuel.",
+          "y": "2017-20"
         },
         {
-          "y": "2020",
           "t": "Usuluna",
-          "d": "Centre pour la famille, les entreprises familiales et le patrimoine, fondé par la Dre Hammoud en mai 2020 ; directrice exécutive."
+          "d": "Centre pour la famille, les entreprises familiales et le patrimoine, fondé par la Dre Hammoud en mai 2020 ; directrice exécutive.",
+          "y": "2020"
         },
         {
-          "y": "2021",
           "t": "Executive MBA de l’AUB",
-          "d": "Commence à enseigner la gouvernance d’entreprise à la Suliman S. Olayan School of Business."
+          "d": "Commence à enseigner la gouvernance d’entreprise à la Suliman S. Olayan School of Business.",
+          "y": "2021"
         },
         {
-          "y": "2022",
           "t": "Ardi Ardak S.A.L.",
-          "d": "Membre du conseil exécutif et secrétaire du conseil d’une entreprise sociale agricole."
+          "d": "Membre du conseil exécutif et secrétaire du conseil d’une entreprise sociale agricole.",
+          "y": "2022"
         },
         {
-          "y": "2023",
           "t": "Médiation et Tasweya",
-          "d": "Certificat en médiation, Université Saint-Joseph ; création de l’initiative de médiation et de conciliation Tasweya."
+          "d": "Certificat en médiation, Université Saint-Joseph ; création de l’initiative de médiation et de conciliation Tasweya.",
+          "y": "2023"
         },
         {
-          "y": "2025",
           "t": "American University of Sharjah",
-          "d": "Professeure adjointe invitée, School of Business Administration."
+          "d": "Professeure adjointe invitée, School of Business Administration.",
+          "y": "2025"
         }
       ]
     },
     {
       "type": "grid",
       "h": "Diplômes et certifications",
+      "bg": "",
       "items": [
         {
           "t": "Doctorat en droit (LL.D.)",
-          "d": "Droit civil et common law, Université de Montréal"
+          "d": "Droit civil et common law, Université de Montréal",
+          "href": ""
         },
         {
           "t": "LL.M. en droit des affaires",
-          "d": "Université libanaise, mention très bien"
+          "d": "Université libanaise, mention très bien",
+          "href": ""
         },
         {
           "t": "Licence en droit",
-          "d": "Université libanaise"
+          "d": "Université libanaise",
+          "href": ""
         },
         {
           "t": "CFBA et CFWA",
-          "d": "Family Firm Institute"
+          "d": "Family Firm Institute",
+          "href": ""
         },
         {
           "t": "Certificat en médiation",
-          "d": "Université Saint-Joseph"
+          "d": "Université Saint-Joseph",
+          "href": ""
         },
         {
           "t": "Transfert de technologie et PI",
-          "d": "Berytech et EBN, 2024"
+          "d": "Berytech et EBN, 2024",
+          "href": ""
         },
         {
           "t": "Commerce et sécurité",
-          "d": "UNITAR et FAO, 2024"
+          "d": "UNITAR et FAO, 2024",
+          "href": ""
         },
         {
           "t": "L’arbitrage comme MARC",
-          "d": "Chambre de commerce, d’industrie et d’agriculture de Beyrouth et du Mont-Liban"
+          "d": "Chambre de commerce, d’industrie et d’agriculture de Beyrouth et du Mont-Liban",
+          "href": ""
         }
-      ]
+      ],
+      "intro": ""
     },
     {
       "type": "links",
@@ -173,7 +190,8 @@
       "items": [
         {
           "k": "ui.cvLink",
-          "to": "cv"
+          "to": "cv",
+          "ghost": null
         },
         {
           "k": "ui.boardLink",

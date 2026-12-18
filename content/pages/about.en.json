@@ -1,7 +1,7 @@
 {
   "crumb": "About",
-  "title": "The person behind the expertise",
-  "lead": "A lawyer’s precision, an educator’s patience and a mediator’s ear, applied to the families and institutions that carry a legacy forward.",
+  "title": "",
+  "lead": "Legal precision, academic insight, and the art of mediation are integrated to guide families and institutions through complexity, strengthen governance, and preserve their legacy across generations.",
   "blocks": [
     {
       "type": "bio",
@@ -39,133 +39,150 @@
     {
       "type": "grid",
       "h": "Philosophy",
+      "bg": "",
       "items": [
         {
           "t": "Clarify complexity",
-          "d": "Make visible the rules a family already lives by, written or not, before redesigning them."
+          "d": "Make visible the rules a family already lives by, written or not, before redesigning them.",
+          "href": ""
         },
         {
           "t": "Strengthen governance",
-          "d": "Build structures that fit the family’s culture and the applicable law, rather than importing templates."
+          "d": "Build structures that fit the family’s culture and the applicable law, rather than importing templates.",
+          "href": ""
         },
         {
           "t": "Protect individual agency",
-          "d": "Every family member is also an individual with rights. Durable governance earns their consent."
+          "d": "Every family member is also an individual with rights. Durable governance earns their consent.",
+          "href": ""
         },
         {
           "t": "Facilitate dialogue",
-          "d": "Most governance failures are communication failures first. Structured dialogue comes before structure."
+          "d": "Most governance failures are communication failures first. Structured dialogue comes before structure.",
+          "href": ""
         },
         {
           "t": "Nurture legacy",
-          "d": "The aim is continuity across generations: of the enterprise, of family relationships and of shared values."
+          "d": "The aim is continuity across generations: of the enterprise, of family relationships and of shared values.",
+          "href": ""
         }
-      ]
+      ],
+      "intro": ""
     },
     {
       "type": "timeline",
-      "bg": "alt",
       "h": "Selected milestones",
+      "bg": "alt",
       "items": [
         {
-          "y": "1972",
           "t": "Hammoud Law Firm founded",
-          "d": "The family law practice in which Dr. Hammoud is the second generation."
+          "d": "The family law practice in which Dr. Hammoud is the second generation.",
+          "y": "1972"
         },
         {
-          "y": "1996",
           "t": "Managing Partner, Hammoud Law Firm",
-          "d": "Takes the lead of the family law firm in Beirut, where she later heads the Family Business and Wealth Division."
+          "d": "Takes the lead of the family law firm in Beirut, where she later heads the Family Business and Wealth Division.",
+          "y": "1996"
         },
         {
-          "y": "1995",
           "t": "LL.B., Lebanese University",
-          "d": "Begins teaching law in technical and vocational education (1995 to 2006), co-authoring a new law curriculum."
+          "d": "Begins teaching law in technical and vocational education (1995 to 2006), co-authoring a new law curriculum.",
+          "y": "1995"
         },
         {
-          "y": "2007",
           "t": "LL.M. in Business Law, high honours",
-          "d": "Lebanese University. Thesis on the legal risk of banking credit."
+          "d": "Lebanese University. Thesis on the legal risk of banking credit.",
+          "y": "2007"
         },
         {
-          "y": "2013–14",
           "t": "CFBA and CFWA",
-          "d": "Family Firm Institute certifications in family business and family wealth advising."
+          "d": "Family Firm Institute certifications in family business and family wealth advising.",
+          "y": "2013–14"
         },
         {
-          "y": "2017",
           "t": "Doctor of Laws (LL.D.)",
-          "d": "Université de Montréal, with honour and distinction. Same year: speaker at the 1st International Conference on Family Business and Entrepreneurship, Bali."
+          "d": "Université de Montréal, with honour and distinction. Same year: speaker at the 1st International Conference on Family Business and Entrepreneurship, Bali.",
+          "y": "2017"
         },
         {
-          "y": "2017–20",
           "t": "National Commission for Lebanese Women",
-          "d": "Executive Board Member and Treasurer; legal committee work on nationality, child marriage and sexual harassment legislation."
+          "d": "Executive Board Member and Treasurer; legal committee work on nationality, child marriage and sexual harassment legislation.",
+          "y": "2017–20"
         },
         {
-          "y": "2020",
           "t": "Usuluna",
-          "d": "Center for Family, Family Enterprises and Wealth, founded by Dr. Hammoud in May 2020; Executive Director."
+          "d": "Center for Family, Family Enterprises and Wealth, founded by Dr. Hammoud in May 2020; Executive Director.",
+          "y": "2020"
         },
         {
-          "y": "2021",
           "t": "AUB Executive MBA",
-          "d": "Begins lecturing in Corporate Governance at the Suliman S. Olayan School of Business."
+          "d": "Begins lecturing in Corporate Governance at the Suliman S. Olayan School of Business.",
+          "y": "2021"
         },
         {
-          "y": "2022",
           "t": "Ardi Ardak S.A.L.",
-          "d": "Executive Board Member and Board Secretary of an agricultural social enterprise."
+          "d": "Executive Board Member and Board Secretary of an agricultural social enterprise.",
+          "y": "2022"
         },
         {
-          "y": "2023",
           "t": "Mediation and Tasweya",
-          "d": "Certificate in Mediation, Saint Joseph University; Tasweya mediation and conciliation initiative established."
+          "d": "Certificate in Mediation, Saint Joseph University; Tasweya mediation and conciliation initiative established.",
+          "y": "2023"
         },
         {
-          "y": "2025",
           "t": "American University of Sharjah",
-          "d": "Visiting Assistant Professor, School of Business Administration."
+          "d": "Visiting Assistant Professor, School of Business Administration.",
+          "y": "2025"
         }
       ]
     },
     {
       "type": "grid",
       "h": "Qualifications and certifications",
+      "bg": "",
       "items": [
         {
           "t": "Doctor of Laws (LL.D.)",
-          "d": "Civil and common law, Université de Montréal"
+          "d": "Civil and common law, Université de Montréal",
+          "href": ""
         },
         {
           "t": "LL.M. in Business Law",
-          "d": "Lebanese University, high honours"
+          "d": "Lebanese University, high honours",
+          "href": ""
         },
         {
           "t": "LL.B.",
-          "d": "Lebanese University"
+          "d": "Lebanese University",
+          "href": ""
         },
         {
           "t": "CFBA and CFWA",
-          "d": "Family Firm Institute"
+          "d": "Family Firm Institute",
+          "href": ""
         },
         {
           "t": "Certificate in Mediation",
-          "d": "Saint Joseph University"
+          "d": "Saint Joseph University",
+          "href": ""
         },
         {
           "t": "Technology Transfer and IP",
-          "d": "Berytech and EBN, 2024"
+          "d": "Berytech and EBN, 2024",
+          "href": ""
         },
         {
           "t": "Trade and Security",
-          "d": "UNITAR and FAO, 2024"
+          "d": "UNITAR and FAO, 2024",
+          "href": ""
         },
         {
           "t": "Arbitration as ADR",
-          "d": "Chamber of Commerce, Industry and Agriculture of Beirut and Mount Lebanon"
+          "d": "Chamber of Commerce, Industry and Agriculture of Beirut and Mount Lebanon",
+          "href": ""
         }
-      ]
+      ],
+      "intro": ""
     },
     {
       "type": "links",
@@ -173,7 +190,8 @@
       "items": [
         {
           "k": "ui.cvLink",
-          "to": "cv"
+          "to": "cv",
+          "ghost": null
         },
         {
           "k": "ui.boardLink",
