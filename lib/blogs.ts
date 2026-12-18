@@ -4,7 +4,7 @@ export type Blog = { id: string; url: string; feed: string; posts?: boolean; aut
 
 export const BLOGS: Blog[] = [
   { id: 'familybusiness', url: 'https://familybusiness.wordpress.com/', feed: 'https://familybusiness.wordpress.com/feed/' },
-  { id: 'sparkles', url: 'https://hammoudsparkles.wordpress.com/', feed: 'https://hammoudsparkles.wordpress.com/feed/', author: /Hania/i, skipTitle: /رامز|وزير الخارجية/ },
+  { id: 'sparkles', url: 'https://hammoudsparkles.wordpress.com/', feed: 'https://hammoudsparkles.wordpress.com/feed/', author: /Hania/i, skipTitle: /رامز|وزير الخارجية|هل نصبو/ },
 ];
 
 const decode = (s: string) =>
