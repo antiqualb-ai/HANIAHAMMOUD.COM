@@ -114,6 +114,8 @@ const config = {
         { name: 'vmo', label: 'Show Vision, Mission & Objectives on the About page', widget: 'boolean', default: false, hint: 'Switch on once you have approved the text (Main texts > Vision, mission & objectives).' },
         { name: 'showFrench', label: 'Show the French version of the website', widget: 'boolean', default: true, hint: 'Off = the FR button disappears and French pages open in English.' },
         { name: 'survey', label: 'Show the circle survey on the ecosystem page', widget: 'boolean', default: false, hint: 'Visitors click a circle, then answer 4 short questions. Results: haniahammoud.com/admin/survey' },
+        { name: 'googleVerification', label: 'Google Search Console verification code', widget: 'string', required: false, hint: 'Only the code inside content="..." of the HTML tag Google gives you.' },
+        { name: 'bingVerification', label: 'Bing Webmaster verification code', widget: 'string', required: false },
         { name: 'showArabic', label: 'Show the Arabic version of the website', widget: 'boolean', default: true, hint: 'Off = the ع button disappears and Arabic pages open in English.' },
       ] }],
     },

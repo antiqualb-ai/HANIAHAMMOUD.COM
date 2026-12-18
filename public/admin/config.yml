@@ -11212,6 +11212,19 @@
        "hint": "Visitors click a circle, then answer 4 short questions. Results: haniahammoud.com/admin/survey"
       },
       {
+       "name": "googleVerification",
+       "label": "Google Search Console verification code",
+       "widget": "string",
+       "required": false,
+       "hint": "Only the code inside content=\"...\" of the HTML tag Google gives you."
+      },
+      {
+       "name": "bingVerification",
+       "label": "Bing Webmaster verification code",
+       "widget": "string",
+       "required": false
+      },
+      {
        "name": "showArabic",
        "label": "Show the Arabic version of the website",
        "widget": "boolean",

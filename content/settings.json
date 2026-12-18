@@ -2,5 +2,7 @@
   "vmo": false,
   "showFrench": false,
   "showArabic": false,
-  "survey": true
+  "survey": true,
+  "googleVerification": "",
+  "bingVerification": ""
 }
