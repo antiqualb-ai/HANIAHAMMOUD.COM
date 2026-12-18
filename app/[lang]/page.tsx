@@ -26,7 +26,7 @@ export default async function Home({ params }: PageProps<'/[lang]'>) {
         </div>
         <div><EcoSvg lang={lang} /><p className="mut" style={{ textAlign: 'center', fontSize: 14.5, color: '#b9b3a6' }}>{h.ecoCaption}</p></div>
       </div></section>
-      <Band><div className="split"><div><h2>{h.whoH}</h2></div><div>{h.whoP.map((p: string, i: number) => <p key={i}>{p}</p>)}</div></div></Band>
+      <Band><div className="split"><div><h2>{h.whoH}</h2></div><div>{h.whoP.map((p: string, i: number) => { const m = /^\*\*(.+?)\*\*\s*/.exec(p); return <p key={i}>{m ? <><strong>{m[1]}</strong> {p.slice(m[0].length)}</> : p}</p>; })}</div></div></Band>
       <Band bg="alt"><div className="q3">{h.q3.map((i: { t: string; d: string }) => <div key={i.t}><b>{i.t}</b><p>{i.d}</p></div>)}</div></Band>
       <Band>
         <div className="sec-h"><div><h2>{h.pathH}</h2><p className="mut" style={{ margin: 0 }}>{h.pathP}</p></div></div>
