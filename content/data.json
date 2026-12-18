@@ -1,0 +1,317 @@
+{
+ "themes": [
+  "fbl",
+  "gov",
+  "succ",
+  "wealth",
+  "women",
+  "med",
+  "inf",
+  "ai",
+  "esg",
+  "orange"
+ ],
+ "library": [
+  {
+   "y": 2017,
+   "type": "doctoral",
+   "th": [
+    "fbl",
+    "gov"
+   ],
+   "lang": "",
+   "t": {
+    "en": "Clearing Away the Legal Mist of the Family Business",
+    "fr": "Clearing Away the Legal Mist of the Family Business (dissipation du flou juridique entourant l’entreprise familiale)",
+    "ar": "إزالة الضباب القانوني عن المؤسسة العائلية"
+   },
+   "v": {
+    "en": "Doctoral dissertation (LL.D.), Université de Montréal, awarded with honour and distinction. A transnational comparative study of civil law and common law systems.",
+    "fr": "Thèse de doctorat (LL.D.), Université de Montréal, mention honneur et distinction. Étude comparative transnationale entre systèmes de droit civil et de common law.",
+    "ar": "أطروحة دكتوراه في القانون (LL.D.)، جامعة مونتريال، بدرجة الشرف والتميّز. دراسة مقارنة عابرة للحدود بين نظامَي القانون المدني والقانون العام (Common Law)."
+   }
+  },
+  {
+   "y": 2007,
+   "type": "thesis",
+   "th": [
+    "fbl"
+   ],
+   "lang": "",
+   "t": {
+    "en": "The Earlier Limitation of the Banking Credit Legal Risk: Counterparty Risk",
+    "fr": "La limitation anticipée du risque juridique du crédit bancaire : le risque de contrepartie",
+    "ar": "الحدّ المبكر من المخاطر القانونية للائتمان المصرفي: مخاطر الطرف المقابل"
+   },
+   "v": {
+    "en": "LL.M. thesis in Business Law, Lebanese University, awarded with high honours.",
+    "fr": "Mémoire de LL.M. en droit des affaires, Université libanaise, mention très bien.",
+    "ar": "رسالة ماجستير في قانون الأعمال، الجامعة اللبنانية، بتقدير ممتاز."
+   }
+  },
+  {
+   "y": 2019,
+   "type": "study",
+   "th": [
+    "women",
+    "fbl"
+   ],
+   "lang": "ar",
+   "t": {
+    "en": "Women in Family Business: Navigating Legal Rights and Family Dynamics",
+    "fr": "Les femmes dans l’entreprise familiale : droits juridiques et dynamiques familiales",
+    "ar": "المرأة في المؤسسات العائلية: بين الحقوق القانونية والديناميات العائلية"
+   },
+   "v": {
+    "en": "Study and presentation, Arab Women Organization. Legal and governance responses to the challenges women face in family enterprises.",
+    "fr": "Étude et présentation, Organisation de la femme arabe. Réponses juridiques et de gouvernance aux défis des femmes dans l’entreprise familiale.",
+    "ar": "دراسة وعرض، منظمة المرأة العربية. حلول قانونية وحوكمية للتحديات التي تواجهها المرأة في المؤسسات العائلية."
+   }
+  },
+  {
+   "y": 2019,
+   "type": "paper",
+   "th": [
+    "inf"
+   ],
+   "lang": "ar",
+   "t": {
+    "en": "Stateless People: Policy Paper (localisation)",
+    "fr": "Les personnes apatrides : document de politique (localisation)",
+    "ar": "عديمو الجنسية: ورقة سياسات (توطين)"
+   },
+   "v": {
+    "en": "Justice Without Frontiers. Translating human rights concepts into actionable local policy.",
+    "fr": "Justice sans frontières. Traduction de concepts de droits humains en politiques locales opérationnelles.",
+    "ar": "جمعية عدل بلا حدود. تحويل مفاهيم حقوق الإنسان إلى سياسات محلية قابلة للتطبيق."
+   }
+  },
+  {
+   "y": 2018,
+   "type": "paper",
+   "th": [
+    "inf"
+   ],
+   "lang": "ar",
+   "t": {
+    "en": "Aligning the National Strategy and the Dar El Fatwa Strategy Against Violent Extremism",
+    "fr": "Alignement de la stratégie nationale et de la stratégie de Dar El Fatwa contre l’extrémisme violent",
+    "ar": "مواءمة الاستراتيجية الوطنية واستراتيجية دار الفتوى لمكافحة التطرف العنيف"
+   },
+   "v": {
+    "en": "Berghof Foundation. Research identifying synergies between two institutional strategies.",
+    "fr": "Fondation Berghof. Recherche sur les synergies entre deux stratégies institutionnelles.",
+    "ar": "مؤسسة بيرغهوف. بحث في أوجه التكامل بين استراتيجيتين مؤسسيتين."
+   }
+  },
+  {
+   "y": 2017,
+   "type": "brief",
+   "th": [
+    "inf"
+   ],
+   "lang": "ar",
+   "t": {
+    "en": "Religious Institutions: The Alignment Between Cultural Heritage and Motion Reality",
+    "fr": "Institutions religieuses : l’alignement entre héritage culturel et réalité en mouvement",
+    "ar": "المؤسسات الدينية: المواءمة بين الموروث الثقافي والواقع المتحرك"
+   },
+   "v": {
+    "en": "UN ESCWA brief, E/ESCWA/ECW/2017/Brief.10-8.",
+    "fr": "Note de la CESAO (ONU), E/ESCWA/ECW/2017/Brief.10-8.",
+    "ar": "موجز صادر عن الإسكوا (الأمم المتحدة)، E/ESCWA/ECW/2017/Brief.10-8."
+   }
+  },
+  {
+   "y": 2023,
+   "type": "project",
+   "th": [
+    "inf",
+    "esg"
+   ],
+   "lang": "",
+   "t": {
+    "en": "Standard Templates for Long-Term Agricultural Land Tenure (Leasing and Sharecropping)",
+    "fr": "Modèles standardisés de tenure foncière agricole à long terme (bail et métayage)",
+    "ar": "نماذج موحّدة لعقود الحيازة الزراعية طويلة الأجل (الإيجار والمزارعة)"
+   },
+   "v": {
+    "en": "CARE International, BASATINE project (2022 to 2023). Methodology and two templates developed after public and private consultations.",
+    "fr": "CARE International, projet BASATINE (2022-2023). Méthodologie et deux modèles élaborés après consultations publiques et privées.",
+    "ar": "منظمة كير الدولية، مشروع بساتين (2022-2023). منهجية ونموذجان أُعدّا بعد مشاورات مع القطاعين العام والخاص."
+   }
+  },
+  {
+   "y": 2025,
+   "type": "case",
+   "th": [
+    "succ",
+    "gov"
+   ],
+   "lang": "",
+   "t": {
+    "en": "Family Business Evolution and Ecosystem: Case Studies",
+    "fr": "Évolution et écosystème de l’entreprise familiale : études de cas",
+    "ar": "تطوّر المؤسسة العائلية ومنظومتها: دراسات حالة"
+   },
+   "v": {
+    "en": "Catalyst of Growth programme, Suliman S. Olayan School of Business, AUB. Case studies built from interviews with founders, successors and governance officers.",
+    "fr": "Programme Catalyst of Growth, Suliman S. Olayan School of Business, AUB. Cas fondés sur des entretiens avec fondateurs, successeurs et responsables de gouvernance.",
+    "ar": "برنامج Catalyst of Growth، كلية سليمان العليان لإدارة الأعمال، الجامعة الأميركية في بيروت. دراسات مبنية على مقابلات مع مؤسسين وخلفاء ومسؤولي حوكمة."
+   }
+  },
+  {
+   "y": 2017,
+   "type": "talk",
+   "th": [
+    "fbl"
+   ],
+   "lang": "en",
+   "t": {
+    "en": "The Legal Taxonomy of the Family Business",
+    "fr": "La taxonomie juridique de l’entreprise familiale",
+    "ar": "التصنيف القانوني للمؤسسة العائلية"
+   },
+   "v": {
+    "en": "1st International Conference on Family Business and Entrepreneurship (ICFBE), Bali, Indonesia.",
+    "fr": "1re Conférence internationale sur l’entreprise familiale et l’entrepreneuriat (ICFBE), Bali, Indonésie.",
+    "ar": "المؤتمر الدولي الأول للمؤسسات العائلية وريادة الأعمال (ICFBE)، بالي، إندونيسيا."
+   }
+  },
+  {
+   "y": 2016,
+   "type": "project",
+   "th": [
+    "med"
+   ],
+   "lang": "",
+   "t": {
+    "en": "Religious Mediation: Theory into Practice",
+    "fr": "La médiation religieuse : de la théorie à la pratique",
+    "ar": "الوساطة الدينية: من النظرية إلى التطبيق"
+   },
+   "v": {
+    "en": "Research assistant, Faculty of Law, Université de Montréal. Comparative research on religious and sectarian mediation frameworks.",
+    "fr": "Assistante de recherche, Faculté de droit, Université de Montréal. Recherche comparative sur les cadres de médiation religieuse et confessionnelle.",
+    "ar": "مساعدة باحث، كلية الحقوق، جامعة مونتريال. بحث مقارن في أطر الوساطة الدينية والطائفية."
+   }
+  },
+  {
+   "y": 2022,
+   "type": "talk",
+   "th": [
+    "women"
+   ],
+   "lang": "",
+   "t": {
+    "en": "The Role of Women in Family Business",
+    "fr": "Le rôle des femmes dans l’entreprise familiale",
+    "ar": "دور المرأة في المؤسسات العائلية"
+   },
+   "v": {
+    "en": "National Center for Family Enterprises, Saudi Arabia.",
+    "fr": "Centre national des entreprises familiales, Arabie saoudite.",
+    "ar": "المركز الوطني للمنشآت العائلية، المملكة العربية السعودية."
+   }
+  },
+  {
+   "y": 2025,
+   "type": "talk",
+   "th": [
+    "esg",
+    "inf"
+   ],
+   "lang": "",
+   "t": {
+    "en": "Shaping Lebanon’s Agricultural Future: Legal Reforms, Land Tenure and Sustainable Investment",
+    "fr": "Façonner l’avenir agricole du Liban : réformes juridiques, tenure foncière et investissement durable",
+    "ar": "رسم مستقبل الزراعة في لبنان: الإصلاحات القانونية والحيازة العقارية والاستثمار المستدام"
+   },
+   "v": {
+    "en": "ESDU, Faculty of Agricultural and Food Sciences, AUB, with Ardi Ardak S.A.L., Beirut.",
+    "fr": "ESDU, Faculté des sciences agricoles et alimentaires, AUB, avec Ardi Ardak S.A.L., Beyrouth.",
+    "ar": "وحدة البيئة والتنمية المستدامة، كلية العلوم الزراعية والغذائية، الجامعة الأميركية في بيروت، بالشراكة مع أرضي أرضك ش.م.ل.، بيروت."
+   }
+  }
+ ],
+ "talks": [
+  {
+   "y": "2026",
+   "k": "media",
+   "t": "“Be Ready” Ramadan interview series",
+   "o": "Sharjah TV, UAE"
+  },
+  {
+   "y": "2025",
+   "k": "talk",
+   "t": "Shaping Lebanon’s Agricultural Future: Legal Reforms, Land Tenure and Sustainable Investment",
+   "o": "ESDU, FAFS, AUB and Ardi Ardak, Beirut"
+  },
+  {
+   "y": "2023",
+   "k": "talk",
+   "t": "Roundtable on the Resilience of Lebanese Family Businesses during Crises (organising committee)",
+   "o": "OSB, AUB and FBN Levant, Beirut"
+  },
+  {
+   "y": "2022",
+   "k": "talk",
+   "t": "The Role of Women in Family Business",
+   "o": "National Center for Family Enterprises, Saudi Arabia"
+  },
+  {
+   "y": "2019",
+   "k": "talk",
+   "t": "UNFPA Gender Justice and the Law regional report launch (panellist)",
+   "o": "Amman, Jordan"
+  },
+  {
+   "y": "2019",
+   "k": "talk",
+   "t": "High-Level Conference on Progress Achieved in Beijing +25 (rapporteur and facilitator)",
+   "o": "ESCWA and Arab Women Organization, Amman"
+  },
+  {
+   "y": "2019",
+   "k": "talk",
+   "t": "3rd Arab Regional Conference on the Protection and Promotion of Human Rights (facilitator)",
+   "o": "OHCHR MENA and League of Arab States, Cairo"
+  },
+  {
+   "y": "2019",
+   "k": "media",
+   "t": "The Challenges of Family Businesses: Source of Conflicts",
+   "o": "Bala Toul Sire, Future TV, Beirut"
+  },
+  {
+   "y": "2018",
+   "k": "talk",
+   "t": "Women in Family Business between Legal Right and Family Duties",
+   "o": "Arab Women Organization, Muscat, Oman"
+  },
+  {
+   "y": "2018",
+   "k": "talk",
+   "t": "Economic Empowerment for Rural Women in the MENA Region (CSW62 side event)",
+   "o": "Italy and UNIDO, New York"
+  },
+  {
+   "y": "2018",
+   "k": "talk",
+   "t": "The Economic and Social Impact of Family Businesses: The Role of Women",
+   "o": "Regional Conference on Strategic Planning, Beirut"
+  },
+  {
+   "y": "2017",
+   "k": "talk",
+   "t": "The Legal Taxonomy of the Family Business",
+   "o": "ICFBE, Bali, Indonesia"
+  },
+  {
+   "y": "2017",
+   "k": "talk",
+   "t": "Resilient Women: The Role of Women in Family Business",
+   "o": "UNIDO, Beirut"
+  }
+ ]
+}
