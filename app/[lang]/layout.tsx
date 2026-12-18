@@ -9,6 +9,7 @@ import Cookie from '@/components/Cookie';
 import Analytics from '@/components/Analytics';
 import { BRAND, LANGS, SITE, dict, dir, isLang, t } from '@/lib/i18n';
 import { NAV } from '@/lib/routes';
+import settings from '@/content/settings.json';
 
 const cormorant = Cormorant_Garamond({ subsets: ['latin'], weight: ['500', '600', '700'], variable: '--f-cormorant', display: 'swap' });
 const inter = Inter({ subsets: ['latin'], variable: '--f-inter', display: 'swap' });
@@ -22,6 +23,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE),
   icons: { icon: [{ url: '/favicon.ico', sizes: 'any' }, { url: '/favicon.svg', type: 'image/svg+xml' }], apple: '/apple-touch-icon.png' },
   manifest: '/manifest.webmanifest',
+  verification: { google: (settings as { googleVerification?: string }).googleVerification || undefined, other: (settings as { bingVerification?: string }).bingVerification ? { 'msvalidate.01': (settings as { bingVerification?: string }).bingVerification as string } : undefined },
 };
 export const viewport: Viewport = { themeColor: '#0f1b33', width: 'device-width', initialScale: 1 };
 
