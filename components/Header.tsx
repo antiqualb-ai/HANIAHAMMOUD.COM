@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useEffect, useState } from 'react';
 import Mark from './Mark';
-import { BRAND, idFromPath, type Lang } from '@/lib/i18n';
+import { BRAND, LIVE_LANGS, idFromPath, type Lang } from '@/lib/i18n';
 import { NAV, currentNav } from '@/lib/routes';
 
 type Props = { lang: Lang; labels: Record<string, string>; skip: string; menu: string; home: string; langLabel: string };
@@ -33,12 +33,12 @@ export default function Header({ lang, labels, skip, menu, home, langLabel }: Pr
               <Link key={k} href={hrefFor(k)} aria-current={k === cur ? 'page' : undefined}>{labels[k]}</Link>
             ))}
           </nav>
-          <div className="langs" role="group" aria-label={langLabel}>
-            {([['en', 'EN'], ['ar', 'ع'], ['fr', 'FR']] as const).map(([l, txt]) => (
+          {LIVE_LANGS.length > 1 ? <div className="langs" role="group" aria-label={langLabel}>
+            {([['en', 'EN'], ['ar', 'ع'], ['fr', 'FR']] as const).filter(([l]) => LIVE_LANGS.includes(l)).map(([l, txt]) => (
               <Link key={l} href={`/${l}${rest}`} lang={l} hrefLang={l} aria-current={l === lang ? 'true' : undefined}
                 onClick={() => { document.cookie = `hmh-lang=${l};path=/;max-age=31536000;samesite=lax`; }}>{txt}</Link>
             ))}
-          </div>
+          </div> : null}
         </div>
       </header>
     </>

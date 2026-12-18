@@ -1,3 +1,5 @@
 {
-  "vmo": false
+  "vmo": false,
+  "showFrench": false,
+  "showArabic": false
 }

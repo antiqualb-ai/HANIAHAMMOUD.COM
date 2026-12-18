@@ -1,10 +1,10 @@
 import type { Metadata } from 'next';
-import { BRAND, LANGS, SITE, type Lang } from './i18n';
+import { BRAND, LIVE_LANGS, SITE, type Lang } from './i18n';
 
 /** Canonical + hreflang alternates for a path (without the language prefix). */
 export function meta(l: Lang, rest: string, title: string, description: string, ogType: 'website' | 'article' = 'website'): Metadata {
   const languages: Record<string, string> = {};
-  LANGS.forEach((x) => (languages[x] = `${SITE}/${x}${rest}`));
+  LIVE_LANGS.forEach((x) => (languages[x] = `${SITE}/${x}${rest}`));
   languages['x-default'] = `${SITE}/en${rest}`;
   const full = title ? `${title} · ${BRAND.name(l)}` : BRAND.name(l);
   return {

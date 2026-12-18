@@ -1,5 +1,5 @@
 import type { MetadataRoute } from 'next';
-import { LANGS, SITE } from '@/lib/i18n';
+import { LIVE_LANGS, SITE } from '@/lib/i18n';
 import { SLUGS, serviceIds } from '@/lib/routes';
 import { articles } from '@/lib/articles';
 
@@ -8,6 +8,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return paths.map((p) => ({
     url: `${SITE}/en${p}`,
     lastModified: new Date(),
-    alternates: { languages: Object.fromEntries(LANGS.map((l) => [l, `${SITE}/${l}${p}`])) },
+    alternates: { languages: Object.fromEntries(LIVE_LANGS.map((l) => [l, `${SITE}/${l}${p}`])) },
   }));
 }

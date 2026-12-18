@@ -109,8 +109,10 @@ const config = {
     },
     {
       name: 'settings', label: 'Site settings', editor: { preview: false },
-      files: [{ name: 'settings', label: 'Approvals', file: 'content/settings.json', format: 'json', fields: [
+      files: [{ name: 'settings', label: 'Approvals and languages', file: 'content/settings.json', format: 'json', fields: [
         { name: 'vmo', label: 'Show Vision, Mission & Objectives on the About page', widget: 'boolean', default: false, hint: 'Switch on once you have approved the text (Main texts > Vision, mission & objectives).' },
+        { name: 'showFrench', label: 'Show the French version of the website', widget: 'boolean', default: true, hint: 'Off = the FR button disappears and French pages open in English.' },
+        { name: 'showArabic', label: 'Show the Arabic version of the website', widget: 'boolean', default: true, hint: 'Off = the ع button disappears and Arabic pages open in English.' },
       ] }],
     },
   ],

@@ -1,9 +1,14 @@
 import en from '@/content/.generated/en.json';
 import fr from '@/content/.generated/fr.json';
 import ar from '@/content/.generated/ar.json';
+import settings from '@/content/settings.json';
 
 export const LANGS = ['en', 'ar', 'fr'] as const;
 export type Lang = (typeof LANGS)[number];
+/** Languages switched on in the editing panel (Site settings). English is always on. */
+export const LIVE_LANGS: Lang[] = (['en', 'ar', 'fr'] as const).filter(
+  (l) => l === 'en' || (l === 'fr' ? (settings as { showFrench?: boolean }).showFrench !== false : (settings as { showArabic?: boolean }).showArabic !== false),
+);
 export const isLang = (x: string): x is Lang => (LANGS as readonly string[]).includes(x);
 export const dir = (l: Lang) => (l === 'ar' ? 'rtl' : 'ltr');
 export const SITE = 'https://haniahammoud.com';
