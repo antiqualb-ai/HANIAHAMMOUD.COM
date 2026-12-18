@@ -146,6 +146,14 @@
       {
        "value": "orange",
        "label": "Orange economy and creative entrepreneurship"
+      },
+      {
+       "value": "policy",
+       "label": "Public policy and human rights"
+      },
+      {
+       "value": "agri",
+       "label": "Agriculture and land tenure"
       }
      ],
      "default": "gov",
@@ -991,6 +999,20 @@
            "required": false,
            "i18n": true,
            "widget": "string"
+          },
+          {
+           "name": "policy",
+           "label": "Policy",
+           "required": false,
+           "i18n": true,
+           "widget": "string"
+          },
+          {
+           "name": "agri",
+           "label": "Agri",
+           "required": false,
+           "i18n": true,
+           "widget": "string"
           }
          ]
         },
@@ -1061,6 +1083,13 @@
           {
            "name": "article",
            "label": "Article",
+           "required": false,
+           "i18n": true,
+           "widget": "string"
+          },
+          {
+           "name": "consult",
+           "label": "Consult",
            "required": false,
            "i18n": true,
            "widget": "string"

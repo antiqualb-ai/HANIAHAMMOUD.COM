@@ -7,6 +7,8 @@
     "women",
     "med",
     "inf",
+    "policy",
+    "agri",
     "ai",
     "esg",
     "orange"
@@ -72,7 +74,7 @@
       "y": 2019,
       "type": "paper",
       "th": [
-        "inf"
+        "policy"
       ],
       "lang": "ar",
       "t": {
@@ -90,7 +92,7 @@
       "y": 2018,
       "type": "paper",
       "th": [
-        "inf"
+        "policy"
       ],
       "lang": "ar",
       "t": {
@@ -108,7 +110,7 @@
       "y": 2017,
       "type": "brief",
       "th": [
-        "inf"
+        "policy"
       ],
       "lang": "ar",
       "t": {
@@ -124,21 +126,21 @@
     },
     {
       "y": 2023,
-      "type": "project",
+      "type": "consult",
       "th": [
-        "inf",
+        "agri",
         "esg"
       ],
       "lang": "",
       "t": {
-        "en": "Standard Templates for Long-Term Agricultural Land Tenure (Leasing and Sharecropping)",
-        "fr": "Modèles standardisés de tenure foncière agricole à long terme (bail et métayage)",
-        "ar": "نماذج موحّدة لعقود الحيازة الزراعية طويلة الأجل (الإيجار والمزارعة)"
+        "en": "Agricultural land tenure templates for CARE International (BASATINE project)",
+        "fr": "Modèles de contrats fonciers agricoles pour CARE International (projet BASATINE)",
+        "ar": "نماذج عقود الحيازة الزراعية لمنظمة كير الدولية (مشروع بساتين)"
       },
       "v": {
-        "en": "CARE International, BASATINE project (2022 to 2023). Methodology and two templates developed after public and private consultations.",
-        "fr": "CARE International, projet BASATINE (2022-2023). Méthodologie et deux modèles élaborés après consultations publiques et privées.",
-        "ar": "منظمة كير الدولية، مشروع بساتين (2022-2023). منهجية ونموذجان أُعدّا بعد مشاورات مع القطاعين العام والخاص."
+        "en": "Agricultural land tenure consultancy, November 2022 to June 2023. Methodology and two standardized templates for long-term agricultural land agreements (leasing and sharecropping), developed after public and private consultations.",
+        "fr": "Mission de conseil en tenure foncière agricole, novembre 2022 à juin 2023. Méthodologie et deux modèles standardisés de contrats fonciers agricoles à long terme (bail et métayage), élaborés après des consultations publiques et privées.",
+        "ar": "استشارة في الحيازة الزراعية، من تشرين الثاني 2022 إلى حزيران 2023. منهجية ونموذجان موحّدان لعقود الأراضي الزراعية الطويلة الأمد (الإيجار والمزارعة)، أُعدّا بعد مشاورات مع القطاعين العام والخاص."
       }
     },
     {
@@ -218,8 +220,8 @@
       "y": 2025,
       "type": "talk",
       "th": [
-        "esg",
-        "inf"
+        "agri",
+        "esg"
       ],
       "lang": "",
       "t": {

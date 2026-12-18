@@ -37,7 +37,9 @@
       "inf": "Informal economies and institutional development",
       "ai": "AI, technology and legal transformation",
       "esg": "ESG, sustainability and the SDGs",
-      "orange": "Orange economy and creative entrepreneurship"
+      "orange": "Orange economy and creative entrepreneurship",
+      "policy": "Public policy and human rights",
+      "agri": "Agriculture and land tenure"
     },
     "types": {
       "doctoral": "Doctoral research",
@@ -48,7 +50,8 @@
       "project": "Research project",
       "case": "Case studies",
       "talk": "Conference presentation",
-      "article": "Article"
+      "article": "Article",
+      "consult": "Consultancy study"
     },
     "langs": {
       "en": "English",

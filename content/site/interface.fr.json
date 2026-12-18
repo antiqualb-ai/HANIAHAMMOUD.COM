@@ -37,7 +37,9 @@
       "inf": "Économies informelles et développement institutionnel",
       "ai": "IA, technologie et transformation du droit",
       "esg": "ESG, durabilité et ODD",
-      "orange": "Économie orange et entrepreneuriat créatif"
+      "orange": "Économie orange et entrepreneuriat créatif",
+      "policy": "Politiques publiques et droits humains",
+      "agri": "Agriculture et foncier agricole"
     },
     "types": {
       "doctoral": "Recherche doctorale",
@@ -48,7 +50,8 @@
       "project": "Projet de recherche",
       "case": "Études de cas",
       "talk": "Communication",
-      "article": "Article"
+      "article": "Article",
+      "consult": "Étude de conseil"
     },
     "langs": {
       "en": "anglais",
