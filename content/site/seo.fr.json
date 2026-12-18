@@ -1,0 +1,69 @@
+{
+  "intro": "Comment chaque page apparaît dans Google et les autres moteurs de recherche. Titre : environ 60 caractères, mots les plus importants en premier. Description : environ 150 caractères. Laissez vide pour utiliser le titre et l'introduction de la page.",
+  "keywords": [
+    "Avocate libanaise",
+    "Avocate à Beyrouth, Liban",
+    "Conseil en entreprise familiale",
+    "Gouvernance des entreprises familiales",
+    "Culture de l'entreprise familiale",
+    "Constitution familiale et conseil de famille",
+    "Planification de la succession",
+    "Gouvernance du patrimoine familial",
+    "Gouvernance d'entreprise",
+    "Secrétariat du conseil d'administration",
+    "Médiation et conciliation",
+    "Médiation familiale et entre associés",
+    "Propriété intellectuelle",
+    "Transfert de technologie",
+    "Droit agroalimentaire et agro-industrie",
+    "Régime foncier agricole",
+    "Droit des affaires",
+    "Éthique des affaires",
+    "ESG et responsabilité sociale des entreprises",
+    "Traduction juridique",
+    "Localisation (arabe, anglais, français)",
+    "Droit civil et common law"
+  ],
+  "pages": {
+    "home": {
+      "t": "Dr Hania Hammoud | Avocate libanaise, conseil en entreprise familiale",
+      "d": "Avocate libanaise (LL.D.), conseillère certifiée en entreprise familiale et patrimoine familial (CFBA, CFWA), médiatrice. Gouvernance, PI, agro-industrie, traduction."
+    },
+    "about": {
+      "t": "À propos de Dr Hania Hammoud | Avocate, médiatrice, universitaire",
+      "d": "Avocate libanaise, LL.D. en droit civil et common law, conseillère certifiée en entreprise familiale et patrimoine (CFBA, CFWA), médiatrice certifiée et professeure adjointe."
+    },
+    "family": {
+      "t": "Conseil en entreprise familiale et patrimoine familial | Dr Hammoud",
+      "d": "Gouvernance des entreprises familiales, constitutions familiales, culture de l'entreprise familiale, succession et gouvernance du patrimoine (CFBA, CFWA)."
+    },
+    "legal": {
+      "t": "Avocate libanaise | Droit des affaires, PI et agro-industrie",
+      "d": "Avocate au Barreau de Beyrouth : droit des affaires et des sociétés, entreprise familiale et succession, propriété intellectuelle, agro-industrie et foncier."
+    },
+    "mediation": {
+      "t": "Médiatrice certifiée | Entreprise familiale et litiges entre associés",
+      "d": "Médiation et conciliation confidentielles pour les conflits d'entreprise familiale, entre associés et entre générations, en arabe, anglais et français."
+    },
+    "services": {
+      "t": "Services | Conseil juridique, gouvernance, médiation, traduction",
+      "d": "Conseil juridique et en gouvernance d'entreprise, entreprise familiale, médiation, recherche, formation, enseignement, traduction juridique et localisation."
+    },
+    "svc-consultancy": {
+      "t": "Conseil juridique et gouvernance d'entreprise | Dr Hania Hammoud",
+      "d": "Contrats, création de sociétés, gouvernance d'entreprise et familiale, propriété intellectuelle, droit agroalimentaire, droit du travail, éthique et ESG."
+    },
+    "svc-mediation": {
+      "t": "Médiation | Conflits d'entreprise familiale et entre associés",
+      "d": "Médiation et conciliation confidentielles pour les conflits d'entreprise familiale, entre associés et partenaires, par une médiatrice certifiée et avocate."
+    },
+    "svc-translation": {
+      "t": "Traduction juridique et localisation | arabe, anglais, français",
+      "d": "Traduction juridique et localisation entre l'arabe, l'anglais et le français : contrats, politiques, documents de gouvernance, procès-verbaux, terminologie."
+    },
+    "contact": {
+      "t": "Contacter Dr Hania Hammoud | Avocate, conseillère, médiatrice",
+      "d": "Contactez Dr Hania M. Hammoud pour le conseil juridique, l'entreprise familiale et la gouvernance, la médiation, la formation ou la traduction juridique."
+    }
+  }
+}

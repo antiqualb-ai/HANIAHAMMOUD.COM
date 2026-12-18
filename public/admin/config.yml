@@ -831,7 +831,7 @@
           },
           {
            "name": "svc-consultancy",
-           "label": "Svc-consultancy",
+           "label": "Service: Consultancy",
            "required": false,
            "i18n": true,
            "widget": "string"
@@ -866,7 +866,7 @@
           },
           {
            "name": "svc-translation",
-           "label": "Svc-translation",
+           "label": "Service: Legal translation",
            "required": false,
            "i18n": true,
            "widget": "string"
@@ -2814,6 +2814,503 @@
        "collapsed": false
       }
      ]
+    },
+    {
+     "name": "seo",
+     "label": "Search engines (Google titles & descriptions)",
+     "file": "content/site/seo.{{locale}}.json",
+     "format": "json",
+     "i18n": true,
+     "fields": [
+      {
+       "name": "intro",
+       "label": "How to use this form",
+       "required": false,
+       "i18n": true,
+       "widget": "text",
+       "collapsed": false
+      },
+      {
+       "name": "keywords",
+       "label": "Topics you want to be found for",
+       "required": false,
+       "i18n": true,
+       "widget": "list",
+       "field": {
+        "name": "item",
+        "label": "Item",
+        "widget": "string",
+        "i18n": true
+       },
+       "collapsed": false
+      },
+      {
+       "name": "pages",
+       "label": "Pages",
+       "required": false,
+       "i18n": true,
+       "widget": "object",
+       "collapsed": false,
+       "fields": [
+        {
+         "name": "home",
+         "label": "Home",
+         "required": false,
+         "i18n": true,
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "t",
+           "label": "Title",
+           "required": false,
+           "i18n": true,
+           "widget": "string"
+          },
+          {
+           "name": "d",
+           "label": "Description",
+           "required": false,
+           "i18n": true,
+           "widget": "text"
+          }
+         ]
+        },
+        {
+         "name": "about",
+         "label": "About",
+         "required": false,
+         "i18n": true,
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "t",
+           "label": "Title",
+           "required": false,
+           "i18n": true,
+           "widget": "string"
+          },
+          {
+           "name": "d",
+           "label": "Description",
+           "required": false,
+           "i18n": true,
+           "widget": "text"
+          }
+         ]
+        },
+        {
+         "name": "family",
+         "label": "Family",
+         "required": false,
+         "i18n": true,
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "t",
+           "label": "Title",
+           "required": false,
+           "i18n": true,
+           "widget": "string"
+          },
+          {
+           "name": "d",
+           "label": "Description",
+           "required": false,
+           "i18n": true,
+           "widget": "text"
+          }
+         ]
+        },
+        {
+         "name": "legal",
+         "label": "Legal",
+         "required": false,
+         "i18n": true,
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "t",
+           "label": "Title",
+           "required": false,
+           "i18n": true,
+           "widget": "string"
+          },
+          {
+           "name": "d",
+           "label": "Description",
+           "required": false,
+           "i18n": true,
+           "widget": "text"
+          }
+         ]
+        },
+        {
+         "name": "mediation",
+         "label": "Mediation",
+         "required": false,
+         "i18n": true,
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "t",
+           "label": "Title",
+           "required": false,
+           "i18n": true,
+           "widget": "string"
+          },
+          {
+           "name": "d",
+           "label": "Description",
+           "required": false,
+           "i18n": true,
+           "widget": "text"
+          }
+         ]
+        },
+        {
+         "name": "academia",
+         "label": "Academia",
+         "required": false,
+         "i18n": true,
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "t",
+           "label": "Title",
+           "required": false,
+           "i18n": true,
+           "widget": "string"
+          },
+          {
+           "name": "d",
+           "label": "Description",
+           "required": false,
+           "i18n": true,
+           "widget": "text"
+          }
+         ]
+        },
+        {
+         "name": "services",
+         "label": "Services",
+         "required": false,
+         "i18n": true,
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "t",
+           "label": "Title",
+           "required": false,
+           "i18n": true,
+           "widget": "string"
+          },
+          {
+           "name": "d",
+           "label": "Description",
+           "required": false,
+           "i18n": true,
+           "widget": "text"
+          }
+         ]
+        },
+        {
+         "name": "svc-consultancy",
+         "label": "Service: Consultancy",
+         "required": false,
+         "i18n": true,
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "t",
+           "label": "Title",
+           "required": false,
+           "i18n": true,
+           "widget": "string"
+          },
+          {
+           "name": "d",
+           "label": "Description",
+           "required": false,
+           "i18n": true,
+           "widget": "text"
+          }
+         ]
+        },
+        {
+         "name": "svc-mediation",
+         "label": "Service: Mediation",
+         "required": false,
+         "i18n": true,
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "t",
+           "label": "Title",
+           "required": false,
+           "i18n": true,
+           "widget": "string"
+          },
+          {
+           "name": "d",
+           "label": "Description",
+           "required": false,
+           "i18n": true,
+           "widget": "text"
+          }
+         ]
+        },
+        {
+         "name": "svc-translation",
+         "label": "Service: Legal translation",
+         "required": false,
+         "i18n": true,
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "t",
+           "label": "Title",
+           "required": false,
+           "i18n": true,
+           "widget": "string"
+          },
+          {
+           "name": "d",
+           "label": "Description",
+           "required": false,
+           "i18n": true,
+           "widget": "text"
+          }
+         ]
+        },
+        {
+         "name": "svc-research",
+         "label": "Service: Research",
+         "required": false,
+         "i18n": true,
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "t",
+           "label": "Title",
+           "required": false,
+           "i18n": true,
+           "widget": "string"
+          },
+          {
+           "name": "d",
+           "label": "Description",
+           "required": false,
+           "i18n": true,
+           "widget": "text"
+          }
+         ]
+        },
+        {
+         "name": "svc-training",
+         "label": "Service: Training",
+         "required": false,
+         "i18n": true,
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "t",
+           "label": "Title",
+           "required": false,
+           "i18n": true,
+           "widget": "string"
+          },
+          {
+           "name": "d",
+           "label": "Description",
+           "required": false,
+           "i18n": true,
+           "widget": "text"
+          }
+         ]
+        },
+        {
+         "name": "svc-lecturing",
+         "label": "Service: Lecturing",
+         "required": false,
+         "i18n": true,
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "t",
+           "label": "Title",
+           "required": false,
+           "i18n": true,
+           "widget": "string"
+          },
+          {
+           "name": "d",
+           "label": "Description",
+           "required": false,
+           "i18n": true,
+           "widget": "text"
+          }
+         ]
+        },
+        {
+         "name": "svc-courses",
+         "label": "Service: Course creation",
+         "required": false,
+         "i18n": true,
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "t",
+           "label": "Title",
+           "required": false,
+           "i18n": true,
+           "widget": "string"
+          },
+          {
+           "name": "d",
+           "label": "Description",
+           "required": false,
+           "i18n": true,
+           "widget": "text"
+          }
+         ]
+        },
+        {
+         "name": "ecosystem",
+         "label": "Ecosystem",
+         "required": false,
+         "i18n": true,
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "t",
+           "label": "Title",
+           "required": false,
+           "i18n": true,
+           "widget": "string"
+          },
+          {
+           "name": "d",
+           "label": "Description",
+           "required": false,
+           "i18n": true,
+           "widget": "text"
+          }
+         ]
+        },
+        {
+         "name": "diagnostic",
+         "label": "Diagnostic",
+         "required": false,
+         "i18n": true,
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "t",
+           "label": "Title",
+           "required": false,
+           "i18n": true,
+           "widget": "string"
+          },
+          {
+           "name": "d",
+           "label": "Description",
+           "required": false,
+           "i18n": true,
+           "widget": "text"
+          }
+         ]
+        },
+        {
+         "name": "speaking",
+         "label": "Speaking",
+         "required": false,
+         "i18n": true,
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "t",
+           "label": "Title",
+           "required": false,
+           "i18n": true,
+           "widget": "string"
+          },
+          {
+           "name": "d",
+           "label": "Description",
+           "required": false,
+           "i18n": true,
+           "widget": "text"
+          }
+         ]
+        },
+        {
+         "name": "research",
+         "label": "Research",
+         "required": false,
+         "i18n": true,
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "t",
+           "label": "Title",
+           "required": false,
+           "i18n": true,
+           "widget": "string"
+          },
+          {
+           "name": "d",
+           "label": "Description",
+           "required": false,
+           "i18n": true,
+           "widget": "text"
+          }
+         ]
+        },
+        {
+         "name": "contact",
+         "label": "Contact",
+         "required": false,
+         "i18n": true,
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "t",
+           "label": "Title",
+           "required": false,
+           "i18n": true,
+           "widget": "string"
+          },
+          {
+           "name": "d",
+           "label": "Description",
+           "required": false,
+           "i18n": true,
+           "widget": "text"
+          }
+         ]
+        }
+       ]
+      }
+     ]
     }
    ]
   },
@@ -3109,7 +3606,7 @@
           },
           {
            "name": "intro",
-           "label": "Intro",
+           "label": "How to use this form",
            "required": false,
            "i18n": true,
            "widget": "text"
@@ -3705,7 +4202,7 @@
           },
           {
            "name": "intro",
-           "label": "Intro",
+           "label": "How to use this form",
            "required": false,
            "i18n": true,
            "widget": "text"
@@ -4301,7 +4798,7 @@
           },
           {
            "name": "intro",
-           "label": "Intro",
+           "label": "How to use this form",
            "required": false,
            "i18n": true,
            "widget": "text"
@@ -5573,7 +6070,7 @@
           },
           {
            "name": "intro",
-           "label": "Intro",
+           "label": "How to use this form",
            "required": false,
            "i18n": true,
            "widget": "text"
@@ -6169,7 +6666,7 @@
           },
           {
            "name": "intro",
-           "label": "Intro",
+           "label": "How to use this form",
            "required": false,
            "i18n": true,
            "widget": "text"
@@ -6765,7 +7262,7 @@
           },
           {
            "name": "intro",
-           "label": "Intro",
+           "label": "How to use this form",
            "required": false,
            "i18n": true,
            "widget": "text"
@@ -7361,7 +7858,7 @@
           },
           {
            "name": "intro",
-           "label": "Intro",
+           "label": "How to use this form",
            "required": false,
            "i18n": true,
            "widget": "text"
@@ -7957,7 +8454,7 @@
           },
           {
            "name": "intro",
-           "label": "Intro",
+           "label": "How to use this form",
            "required": false,
            "i18n": true,
            "widget": "text"
@@ -8553,7 +9050,7 @@
           },
           {
            "name": "intro",
-           "label": "Intro",
+           "label": "How to use this form",
            "required": false,
            "i18n": true,
            "widget": "text"
@@ -9149,7 +9646,7 @@
           },
           {
            "name": "intro",
-           "label": "Intro",
+           "label": "How to use this form",
            "required": false,
            "i18n": true,
            "widget": "text"
@@ -9745,7 +10242,7 @@
           },
           {
            "name": "intro",
-           "label": "Intro",
+           "label": "How to use this form",
            "required": false,
            "i18n": true,
            "widget": "text"
@@ -10341,7 +10838,7 @@
           },
           {
            "name": "intro",
-           "label": "Intro",
+           "label": "How to use this form",
            "required": false,
            "i18n": true,
            "widget": "text"

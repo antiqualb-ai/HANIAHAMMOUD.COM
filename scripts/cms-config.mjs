@@ -13,6 +13,7 @@ const LABEL = {
   tools: 'Tools', featH: 'Articles heading', credH: 'Credentials heading', creds2: 'Credentials (cards)', ctaH: 'Closing heading', ctaP: 'Closing text',
   ctaB: 'Closing button', trans: 'Translation band', nav: 'Menu labels', themes: 'Article themes', vision: 'Vision', mission: 'Mission',
   obj: 'Objectives', objH: 'Objectives heading', q: 'Question', qs: 'Questions', note: 'Note', src: 'Source', name: 'Name', email: 'Email',
+  keywords: 'Topics you want to be found for', pages: 'Pages', intro: 'How to use this form', 'svc-consultancy': 'Service: Consultancy', 'svc-research': 'Service: Research', 'svc-mediation': 'Service: Mediation', 'svc-lecturing': 'Service: Lecturing', 'svc-training': 'Service: Training', 'svc-courses': 'Service: Course creation', 'svc-translation': 'Service: Legal translation',
 };
 const human = (k) => LABEL[k] ?? k.replace(/([A-Z])/g, ' $1').replace(/^./, (c) => c.toUpperCase());
 const LONG = new Set(['p', 'd', 'lead', 'long', 'n', 'note', 'whoP', 'pathP', 'ctaP', 'dek', 'msg', 'intro']);
@@ -67,7 +68,7 @@ const themes = read('content/site/interface.en.json').ui.themes;
 
 const SITE = [
   ['home', 'Home page'], ['services', 'Services (all service pages)'], ['vmo', 'Vision, mission & objectives'],
-  ['interface', 'Menu, footer, buttons & small texts'], ['eco', 'Ecosystem tool'], ['diag', 'Self-assessment tool'], ['survey', 'Circle survey'],
+  ['interface', 'Menu, footer, buttons & small texts'], ['eco', 'Ecosystem tool'], ['diag', 'Self-assessment tool'], ['survey', 'Circle survey'], ['seo', 'Search engines (Google titles & descriptions)'],
 ];
 const config = {
   site_url: 'https://haniahammoud.com',
