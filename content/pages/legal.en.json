@@ -1,11 +1,11 @@
 {
   "crumb": "Legal practice",
   "title": "Legal practice",
-  "lead": "Legal counsel for families, enterprises and institutions, provided through Hammoud Law Firm.",
+  "lead": "Legal counsel for families, enterprises and institutions.",
   "blocks": [
     {
       "type": "note",
-      "p": "This is Dr. Hammoud’s personal professional website. Legal services are provided through Hammoud Law Firm, a separate law practice with its own institutional identity, engagement terms and professional obligations. Dr. Hammoud is admitted to the Beirut Bar Association. Legal representation and legal opinions are subject to the professional regulations of the jurisdiction concerned. Admission in one jurisdiction does not authorize practice in another; cross-border matters are handled with appropriately licensed local counsel."
+      "p": "This is Dr. Hammoud’s personal professional website. Dr. Hammoud is a lawyer admitted to the Beirut Bar Association. Legal representation and legal opinions are subject to the professional and bar rules of the jurisdiction concerned. Admission in one jurisdiction does not authorize practice in another; cross-border matters are handled with appropriately licensed local counsel."
     },
     {
       "type": "grid",
@@ -13,7 +13,7 @@
       "items": [
         {
           "t": "Hammoud Law Firm, Beirut",
-          "d": "Advocacy and consultancy since 1972. Litigation, advisory and corporate, mediation and ADR, family business and wealth, immigration to Canada, and translation. 8th Floor, Sawaya Center, Mar Elias Street, Beirut. info@hammoudlawfirm.com",
+          "d": "The family law practice founded in Beirut in 1972 by Mustafa Y. Hammoud. Dr. Hammoud served as its Managing Partner from 1996 and headed its Family Business and Wealth Division.",
           "href": "https://hammoudlawfirm.com"
         }
       ]
@@ -94,7 +94,7 @@
       "type": "cta",
       "bg": "dark",
       "h": "Legal inquiries",
-      "p": "Legal inquiries are routed to Hammoud Law Firm, which carries out a conflict check before any engagement. Please do not send confidential details in a first message.",
+      "p": "Legal inquiries come directly to Dr. Hammoud, who carries out a conflict check before any engagement. Please do not send confidential details in a first message.",
       "btn": "Send a legal inquiry",
       "to": "contact"
     }

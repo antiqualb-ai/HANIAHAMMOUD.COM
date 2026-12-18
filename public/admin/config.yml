@@ -1745,13 +1745,6 @@
          "widget": "string"
         },
         {
-         "name": "firmContact",
-         "label": "Firm Contact",
-         "required": false,
-         "i18n": true,
-         "widget": "string"
-        },
-        {
          "name": "vmoDraft",
          "label": "Vmo Draft",
          "required": false,

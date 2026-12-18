@@ -111,7 +111,7 @@
       "explore": "Découvrir",
       "engage": "Collaborer",
       "legal": "Informations juridiques",
-      "disc": "Le contenu de ce site constitue une information générale et pédagogique. Il ne s’agit pas d’un avis juridique et il ne crée aucune relation avocat-client. Les services juridiques sont fournis exclusivement par le cabinet Hammoud Law Firm et sont soumis aux règles professionnelles des juridictions où ses avocats sont inscrits. L’inscription dans une juridiction n’autorise pas l’exercice dans une autre. Les services de conseil et de médiation sont distincts de la représentation juridique ainsi que du conseil financier, en investissement ou fiscal.",
+      "disc": "Le contenu de ce site constitue une information générale et pédagogique. Il ne s’agit pas d’un avis juridique et il ne crée aucune relation avocat-client. Les services juridiques sont soumis aux règles professionnelles et à celles du barreau de la juridiction concernée. L’inscription dans une juridiction n’autorise pas l’exercice dans une autre. Les services de conseil et de médiation sont distincts de la représentation juridique ainsi que du conseil financier, en investissement ou fiscal.",
       "privacy": "Politique de confidentialité",
       "cookies": "Préférences de cookies",
       "access": "Déclaration d’accessibilité",
@@ -157,7 +157,6 @@
     "contactDirect": "Contact direct",
     "email": "Courriel",
     "linkedin": "LinkedIn",
-    "firmContact": "Hammoud Law Firm",
     "vmoDraft": "Projet soumis à la Dre Hammoud : cette vision, cette mission et ces objectifs ont été rédigés à partir de son parcours, de son expertise et de ses initiatives, et seront publiés après son approbation."
   },
   "cookie": {

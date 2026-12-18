@@ -5,8 +5,8 @@
   "paths": {
     "legal": {
       "t": "Demande juridique",
-      "d": "Transmise à Hammoud Law Firm",
-      "n": "Les demandes juridiques sont traitées par Hammoud Law Firm, qui vérifie l’absence de conflit d’intérêts avant toute intervention. N’incluez aucune information confidentielle dans ce premier message. L’envoi de ce formulaire ne crée pas de relation avocat-client."
+      "d": "Demandes juridiques adressées à la Dre Hammoud",
+      "n": "Les demandes juridiques sont examinées par la Dre Hammoud, qui vérifie l’absence de conflit d’intérêts avant toute intervention. N’incluez aucune information confidentielle dans ce premier message. L’envoi de ce formulaire ne crée pas de relation avocat-client."
     },
     "advisory": {
       "t": "Conseil en entreprise familiale",

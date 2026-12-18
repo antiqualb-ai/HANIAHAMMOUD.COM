@@ -8,7 +8,7 @@ const clip = (s: unknown, n = 300) => String(s ?? '').replace(/[\r\n]+/g, ' ').t
 
 /*
  * Inquiry routing. Each pathway can go to its own desk; every desk falls back to CONTACT_TO.
- * Legal-practice inquiries are routed to the law firm only if LEGAL_TO is set.
+ * Legal inquiries go to CONTACT_TO (Dr. Hammoud) unless LEGAL_TO is set.
  */
 function recipients(path: string) {
   const map: Record<string, string | undefined> = { legal: process.env.LEGAL_TO, media: process.env.MEDIA_TO, speaking: process.env.SPEAKING_TO };

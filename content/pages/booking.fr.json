@@ -18,7 +18,7 @@
   ],
   "load": "Afficher le calendrier de réservation",
   "open": "Ouvrir le calendrier dans un nouvel onglet",
-  "privacy": "Le calendrier est fourni par YouCanBook.me et ne se charge que si vous choisissez de l’afficher. Il utilise des cookies essentiels pour finaliser la réservation. Un premier échange ne crée pas de relation avocat-client ; les questions juridiques sont traitées par le cabinet Hammoud Law Firm.",
+  "privacy": "Le calendrier est fourni par YouCanBook.me et ne se charge que si vous choisissez de l’afficher. Il utilise des cookies essentiels pour finaliser la réservation. Un premier échange ne crée pas de relation avocat-client.",
   "alt": "Vous préférez écrire d’abord ?",
   "altBtn": "Envoyer une demande"
 }

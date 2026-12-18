@@ -110,10 +110,6 @@ export default async function Page({ params }: PageProps<'/[lang]/[slug]'>) {
                 <p>{t(lang, 'ui.email')}: <a href="mailto:hh@haniahammoud.com">hh@haniahammoud.com</a></p>
                 <p>{t(lang, 'ui.linkedin')}: <a href="https://www.linkedin.com/in/haniahammoud" rel="noopener">linkedin.com/in/haniahammoud</a></p>
               </div>
-              <div className="card"><h3>{t(lang, 'ui.firmContact')}</h3>
-                <p dir="ltr" style={{ textAlign: 'start' }}>8th Floor, Sawaya Center, Mar Elias Street, Beirut</p>
-                <p><a href="mailto:info@hammoudlawfirm.com">info@hammoudlawfirm.com</a> · <a href="https://hammoudlawfirm.com" rel="noopener">hammoudlawfirm.com</a></p>
-              </div>
             </div>
             <p className="mut" style={{ marginTop: 20, fontSize: 14.5 }}>{c.privacy}</p>
           </Band>

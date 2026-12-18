@@ -5,8 +5,8 @@
   "paths": {
     "legal": {
       "t": "Legal inquiry",
-      "d": "Routed to Hammoud Law Firm",
-      "n": "Legal inquiries are handled by Hammoud Law Firm, which carries out a conflict check before any engagement. Do not include confidential information in this first message. Sending this form does not create a lawyer-client relationship."
+      "d": "Legal inquiries to Dr. Hammoud",
+      "n": "Legal inquiries are reviewed by Dr. Hammoud, who carries out a conflict check before any engagement. Do not include confidential information in this first message. Sending this form does not create a lawyer-client relationship."
     },
     "advisory": {
       "t": "Family business advisory",

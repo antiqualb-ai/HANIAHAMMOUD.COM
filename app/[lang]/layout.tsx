@@ -37,7 +37,6 @@ export default async function RootLayout({ children, params }: LayoutProps<'/[la
     jobTitle: lang === 'en' ? 'Lawyer, governance advisor, mediator and academic' : undefined,
     knowsLanguage: ['ar', 'en', 'fr'],
     alumniOf: [{ '@type': 'CollegeOrUniversity', name: 'Université de Montréal' }, { '@type': 'CollegeOrUniversity', name: 'Lebanese University' }],
-    worksFor: [{ '@type': 'LegalService', name: 'Hammoud Law Firm', url: 'https://hammoudlawfirm.com' }],
   };
   return (
     <html lang={lang} dir={dir(lang)} className={`${cormorant.variable} ${inter.variable} ${amiri.variable} ${plex.variable}`}>

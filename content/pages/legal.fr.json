@@ -1,11 +1,11 @@
 {
   "crumb": "Pratique juridique",
   "title": "Pratique juridique",
-  "lead": "Conseil juridique aux familles, entreprises et institutions, fourni par l’intermédiaire de Hammoud Law Firm.",
+  "lead": "Conseil juridique aux familles, entreprises et institutions.",
   "blocks": [
     {
       "type": "note",
-      "p": "Ce site est le site professionnel personnel de la Dre Hammoud. Les services juridiques sont fournis par Hammoud Law Firm, cabinet distinct doté de sa propre identité institutionnelle, de ses conditions d’intervention et de ses obligations professionnelles. La Dre Hammoud est inscrite au Barreau de Beyrouth. La représentation et les avis juridiques sont soumis à la réglementation professionnelle de la juridiction concernée. L’inscription dans une juridiction n’autorise pas l’exercice dans une autre ; les dossiers transfrontaliers sont traités avec des avocats locaux dûment habilités."
+      "p": "Ce site est le site professionnel personnel de la Dre Hammoud. La Dre Hammoud est avocate inscrite au Barreau de Beyrouth. La représentation et les avis juridiques sont soumis aux règles professionnelles et à celles du barreau de la juridiction concernée. L’inscription dans une juridiction n’autorise pas l’exercice dans une autre ; les dossiers transfrontaliers sont traités avec des avocats locaux dûment habilités."
     },
     {
       "type": "grid",
@@ -13,7 +13,7 @@
       "items": [
         {
           "t": "Hammoud Law Firm, Beyrouth",
-          "d": "Plaidoirie et conseil depuis 1972. Contentieux, conseil et droit des sociétés, médiation et MARC, entreprise familiale et patrimoine, immigration au Canada et traduction. 8e étage, Sawaya Center, rue Mar Elias, Beyrouth. info@hammoudlawfirm.com",
+          "d": "Le cabinet familial fondé à Beyrouth en 1972 par Mustafa Y. Hammoud. La Dre Hammoud en a été l’associée directrice à partir de 1996 et a dirigé son pôle Entreprise familiale et patrimoine.",
           "href": "https://hammoudlawfirm.com"
         }
       ]
@@ -94,7 +94,7 @@
       "type": "cta",
       "bg": "dark",
       "h": "Demandes juridiques",
-      "p": "Les demandes juridiques sont transmises à Hammoud Law Firm, qui vérifie l’absence de conflit d’intérêts avant toute intervention. Ne transmettez pas d’informations confidentielles dans un premier message.",
+      "p": "Les demandes juridiques sont adressées directement à la Dre Hammoud, qui vérifie l’absence de conflit d’intérêts avant toute intervention. Ne transmettez pas d’informations confidentielles dans un premier message.",
       "btn": "Envoyer une demande juridique",
       "to": "contact"
     }
