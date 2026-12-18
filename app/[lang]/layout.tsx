@@ -32,7 +32,7 @@ export default async function RootLayout({ children, params }: LayoutProps<'/[la
   const person = {
     '@context': 'https://schema.org', '@type': 'Person', '@id': `${SITE}/#person`,
     name: 'Hania M. Hammoud', alternateName: 'هانية حمود', honorificPrefix: 'Dr.', honorificSuffix: 'LL.D.',
-    url: `${SITE}/${lang}`, email: 'mailto:haniahammoud@aus.edu',
+    url: `${SITE}/${lang}`, email: 'mailto:hh@haniahammoud.com',
     sameAs: ['https://www.linkedin.com/in/haniahammoud'],
     jobTitle: lang === 'en' ? 'Lawyer, governance advisor, mediator and academic' : undefined,
     knowsLanguage: ['ar', 'en', 'fr'],

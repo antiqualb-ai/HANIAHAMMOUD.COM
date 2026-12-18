@@ -32,7 +32,7 @@ export default function ContactForm({ lang, fixedPath, paths, initialPath }: { l
       setSt({ kind: 'ok' }); form.reset();
     } catch { setSt({ kind: 'err' }); }
   }
-  const errText = { en: 'Sorry, the message could not be sent. Please try again or write to haniahammoud@aus.edu.', fr: 'Désolé, le message n’a pas pu être envoyé. Veuillez réessayer ou écrire à haniahammoud@aus.edu.', ar: 'عذرًا، تعذّر إرسال الرسالة. يُرجى المحاولة مجددًا أو الكتابة إلى haniahammoud@aus.edu.' }[lang];
+  const errText = { en: 'Sorry, the message could not be sent. Please try again or write to hh@haniahammoud.com.', fr: 'Désolé, le message n’a pas pu être envoyé. Veuillez réessayer ou écrire à hh@haniahammoud.com.', ar: 'عذرًا، تعذّر إرسال الرسالة. يُرجى المحاولة مجددًا أو الكتابة إلى hh@haniahammoud.com.' }[lang];
   const okText = { en: 'Thank you. Your inquiry has been received and you will receive a reply by email.', fr: 'Merci. Votre demande a bien été reçue ; vous recevrez une réponse par courriel.', ar: 'شكرًا لك. تم استلام طلبك وستتلقى ردًا عبر البريد الإلكتروني.' }[lang];
 
   return (

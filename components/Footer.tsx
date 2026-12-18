@@ -12,7 +12,7 @@ export default function Footer({ lang }: { lang: Lang }) {
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img className="footlogo" src={`/brand/logo-${lang === 'ar' ? 'ar' : 'en'}-ondark.svg`} alt={BRAND.name(lang)} width={260} height={70} />
           <p>{f.about}</p>
-          <a href="mailto:haniahammoud@aus.edu">haniahammoud@aus.edu</a>
+          <a href="mailto:hh@haniahammoud.com">hh@haniahammoud.com</a>
           <a href="https://www.linkedin.com/in/haniahammoud" rel="noopener">LinkedIn</a>
         </div>
         <div>

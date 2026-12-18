@@ -106,7 +106,7 @@ export default async function Page({ params }: PageProps<'/[lang]/[slug]'>) {
             <div className="grid" style={{ marginTop: 28 }}>
               <div className="card"><h3>{t(lang, 'pages.booking.title')}</h3><p>{t(lang, 'pages.booking.lead')}</p><Link className="btn small" href={href(lang, 'booking')}>{t(lang, 'ui.nav.booking')}</Link></div>
               <div className="card"><h3>{t(lang, 'ui.contactDirect')}</h3>
-                <p>{t(lang, 'ui.email')}: <a href="mailto:haniahammoud@aus.edu">haniahammoud@aus.edu</a></p>
+                <p>{t(lang, 'ui.email')}: <a href="mailto:hh@haniahammoud.com">hh@haniahammoud.com</a></p>
                 <p>{t(lang, 'ui.linkedin')}: <a href="https://www.linkedin.com/in/haniahammoud" rel="noopener">linkedin.com/in/haniahammoud</a></p>
               </div>
               <div className="card"><h3>{t(lang, 'ui.firmContact')}</h3>
